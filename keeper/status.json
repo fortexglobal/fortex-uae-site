@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T16:38+04:00",
+ "at": "2026-11-28T16:53+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -219,6 +219,6 @@
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
-  "openrouter_http": 6
+  "openrouter_http": 3
  }
 }
