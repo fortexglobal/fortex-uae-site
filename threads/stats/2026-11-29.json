@@ -1,21 +1,6 @@
 {
- "generated": "2026-11-29T08:20+04:00",
+ "generated": "2026-11-29T16:24+04:00",
  "posts": [
-  {
-   "slug": "t-1115-tipy-resepshen",
-   "at": "2026-11-15T12:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DfwWx7slVkc",
-   "kind": "юмор",
-   "text": "ТИПЫ ЛЮДЕЙ на ресепшене дубайского бизнес-центра:\n\n1. Турист: роется в рюкзаке в поисках ПАСПОРТА\n2. Новичок: показывает",
-   "views": 64,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1115-sport-padel",
    "at": "2026-11-15T19:00+04:00",
@@ -577,14 +562,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgQOJsYib-W",
    "kind": "знакомства",
    "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: чем занимаетесь и в КАКОМ РАЙОНЕ живёте?\n\nЯ начну: Алексей, с командой помогаю полу",
-   "views": 56,
+   "views": 57,
    "likes": 1,
    "replies": 6,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 6,
-   "actions_per_1k": 107.1
+   "actions_per_1k": 105.3
   },
   {
    "slug": "t-1128-tipy-plyazh",
@@ -592,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgR1Ih3lsbB",
    "kind": "юмор",
    "text": "ТИПЫ ЛЮДЕЙ на пляже в Дубае зимой:\n\n1. Турист: плавает и кричит «ВОДА КАК ПАРНОЕ МОЛОКО»\n2. Новичок: загорает в полдень ",
-   "views": 32,
+   "views": 34,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -607,7 +592,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgShxrHlIXq",
    "kind": "вопрос",
    "text": "Дубайчане, вы больше ГОТОВИТЕ ДОМА или живёте на ДОСТАВКЕ?\n\nНачну: кухня есть, но курьер знает дорогу лучше меня 👀",
-   "views": 37,
+   "views": 39,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -622,7 +607,22 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgSy8LqlSlk",
    "kind": "консультация",
    "text": "Меня часто спрашивают: как пройти ВЕРИФИКАЦИЮ НА КРИПТОБИРЖЕ, если на руках только российский паспорт?\n\n• С Emirates ID ",
-   "views": 29,
+   "views": 32,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1129-stadii-vyhodnyh",
+   "at": "2026-11-29T12:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DgUZ7oEljMM",
+   "kind": "юмор",
+   "text": "СТАДИИ ВЫХОДНЫХ в Дубае:\n\n1. Первый месяц: пустыня, яхта, бранч и ДВА МОЛЛА за день\n2. Полгода: «может, просто на пляж?»",
+   "views": 27,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -634,7 +634,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 1012,
+  "views": 559,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -642,18 +642,14 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1819,
+  "views": 1715,
   "likes": 8,
-  "replies": 28,
+  "replies": 26,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-11-21",
-   "views": 148
-  },
   {
    "date": "2026-11-22",
    "views": 186
@@ -680,7 +676,11 @@
   },
   {
    "date": "2026-11-28",
-   "views": 515
+   "views": 517
+  },
+  {
+   "date": "2026-11-29",
+   "views": 42
   }
  ],
  "link_clicks_7d": [
@@ -708,17 +708,9 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 515,
+ "views_1d": 42,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "юмор": {
-   "posts": 14,
-   "views": 809,
-   "replies": 16,
-   "likes": 3,
-   "avg_views": 57.8,
-   "avg_replies": 1.14
-  },
   "фото": {
    "posts": 4,
    "views": 498,
@@ -729,26 +721,34 @@
   },
   "консультация": {
    "posts": 12,
-   "views": 589,
+   "views": 592,
    "replies": 2,
    "likes": 0,
-   "avg_views": 49.1,
+   "avg_views": 49.3,
    "avg_replies": 0.17
+  },
+  "юмор": {
+   "posts": 14,
+   "views": 774,
+   "replies": 16,
+   "likes": 3,
+   "avg_views": 55.3,
+   "avg_replies": 1.14
   },
   "вопрос": {
    "posts": 10,
-   "views": 1189,
+   "views": 1191,
    "replies": 29,
    "likes": 2,
-   "avg_views": 118.9,
+   "avg_views": 119.1,
    "avg_replies": 2.9
   },
   "знакомства": {
    "posts": 2,
-   "views": 86,
+   "views": 87,
    "replies": 6,
    "likes": 1,
-   "avg_views": 43.0,
+   "avg_views": 43.5,
    "avg_replies": 3.0
   }
  }
