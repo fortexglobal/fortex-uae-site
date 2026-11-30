@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:30+04:00",
+ "updated": "2026-11-30T17:30+04:00",
  "leads": {
   "fortexglobal.otc@gmail.com": {
    "step": 1,
@@ -11,121 +11,121 @@
    "next_at": 1796026066.3016253
   },
   "info@playkot.com": {
-   "step": 1,
-   "last_at": 1795681517.5503683,
+   "step": 2,
+   "last_at": 1796027213.3154929,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a216f57d4b8865f",
    "status": "active",
    "id": "I0001",
-   "next_at": 1796027117.550377
+   "next_at": 1796545613.3155634
   },
   "partner@selzy.com": {
-   "step": 1,
-   "last_at": 1795682133.6990058,
+   "step": 2,
+   "last_at": 1796027951.663757,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a216fee4f93179f",
    "status": "active",
    "id": "I0002",
-   "next_at": 1796027733.6990104
+   "next_at": 1796546351.6637678
   },
   "support@elephant-games.com": {
-   "step": 1,
-   "last_at": 1795682991.8272207,
+   "step": 2,
+   "last_at": 1796028635.2518318,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a2170bfae7e9f82",
    "status": "active",
    "id": "I0004",
-   "next_at": 1796028591.8272283
+   "next_at": 1796547035.2518437
   },
   "marketing@alteg.io": {
-   "step": 1,
-   "last_at": 1795683795.4194236,
+   "step": 2,
+   "last_at": 1796029620.7969508,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a217183eae7b38e",
    "status": "active",
    "id": "I0005",
-   "next_at": 1796029395.4194317
+   "next_at": 1796548020.7969625
   },
   "info@albato.com": {
-   "step": 1,
-   "last_at": 1795684411.3014126,
+   "step": 2,
+   "last_at": 1796030727.0033376,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a21721a555ad88a",
    "status": "active",
    "id": "I0006",
-   "next_at": 1796030011.3014183
+   "next_at": 1796549127.0033464
   },
   "hello@sibers.com": {
-   "step": 1,
-   "last_at": 1795685275.9616172,
+   "step": 2,
+   "last_at": 1796031655.0522995,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a2172ed5aa99fb0",
    "status": "active",
    "id": "I0007",
-   "next_at": 1796030875.961621
+   "next_at": 1796550055.052312
   },
   "oleg@evrone.com": {
-   "step": 1,
-   "last_at": 1795686151.0812626,
+   "step": 2,
+   "last_at": 1796032646.9499495,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a2173c30933d249",
    "status": "active",
    "id": "I0008",
-   "next_at": 1796031751.0812685
+   "next_at": 1796551046.9499664
   },
   "eager2develop@forasoft.com": {
-   "step": 1,
-   "last_at": 1795687197.292171,
+   "step": 2,
+   "last_at": 1796033446.1724355,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a2174c26e710fe7",
    "status": "active",
    "id": "I0009",
-   "next_at": 1796032797.2921772
+   "next_at": 1796551846.172449
   },
   "hello@bidease.com": {
-   "step": 1,
-   "last_at": 1795687761.5028741,
+   "step": 2,
+   "last_at": 1796034559.84625,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a21754c11776afe",
    "status": "active",
    "id": "I0011",
-   "next_at": 1796033361.502881
+   "next_at": 1796552959.8462577
   },
   "sales@ishosting.com": {
-   "step": 1,
-   "last_at": 1795688380.2434583,
+   "step": 2,
+   "last_at": 1796035356.9917629,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a2175e325c3a340",
    "status": "active",
    "id": "I0012",
-   "next_at": 1796033980.2434642
+   "next_at": 1796553756.9917731
   },
   "leonmfo@leonmfo.com": {
-   "step": 1,
-   "last_at": 1795689426.6937819,
+   "step": 2,
+   "last_at": 1796036218.7108457,
    "subject": "Счета в ОАЭ для ваших клиентов\n",
    "mid": "1a2176e2b983ea93",
    "status": "active",
    "id": "I0015",
-   "next_at": 1796035026.6937878
+   "next_at": 1796554618.7108586
   },
   "svakula@sergan.biz": {
-   "step": 1,
-   "last_at": 1795690476.9944654,
+   "step": 2,
+   "last_at": 1796037206.587287,
    "subject": "Счета в ОАЭ для ваших клиентов\n",
    "mid": "1a2177e33dd5f70d",
    "status": "active",
    "id": "I0016",
-   "next_at": 1796036076.994471
+   "next_at": 1796555606.587297
   },
   "office@antaras-group.ch": {
-   "step": 1,
-   "last_at": 1795691213.3747482,
+   "step": 2,
+   "last_at": 1796038318.2661972,
    "subject": "Счета в ОАЭ для ваших клиентов\n",
    "mid": "1a217896f789c8c7",
    "status": "active",
    "id": "I0017",
-   "next_at": 1796036813.3747542
+   "next_at": 1796556718.2662055
   },
   "smartgen@smartgenisrael.com": {
    "step": 1,
@@ -414,6 +414,114 @@
    "status": "active",
    "id": "I0058",
    "next_at": 1796125354.893665
+  },
+  "info@kplex.es": {
+   "step": 1,
+   "last_at": 1796018449.5165124,
+   "subject": "Клиентам с российским паспортом закрывают счета?\n",
+   "mid": "1a22b0aa99e07768",
+   "status": "active",
+   "id": "I0060",
+   "next_at": 1796364049.5165179
+  },
+  "nikolai.tyukhay@tyukhay.legal": {
+   "step": 1,
+   "last_at": 1796019066.7915037,
+   "subject": "Клиентам с российским паспортом закрывают счета?\n",
+   "mid": "1a22b1415cca0f35",
+   "status": "active",
+   "id": "I0061",
+   "next_at": 1796364666.7915118
+  },
+  "office@gilkarov.at": {
+   "step": 1,
+   "last_at": 1796019616.1921682,
+   "subject": "Клиентам с российским паспортом закрывают счета?\n",
+   "mid": "1a22b1c76e86ceb9",
+   "status": "active",
+   "id": "I0062",
+   "next_at": 1796365216.192177
+  },
+  "avocat@lesyabel.com": {
+   "step": 1,
+   "last_at": 1796020172.5368032,
+   "subject": "Клиентам с российским паспортом закрывают счета?\n",
+   "mid": "1a22b24f231bab2e",
+   "status": "active",
+   "id": "I0063",
+   "next_at": 1796365772.5368097
+  },
+  "support@apptica.com": {
+   "step": 1,
+   "last_at": 1796020977.0192266,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a22b313b6555682",
+   "status": "active",
+   "id": "I0065",
+   "next_at": 1796366577.019458
+  },
+  "info@yourserver.se": {
+   "step": 1,
+   "last_at": 1796021715.571337,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a22b3c7d8ae22bb",
+   "status": "active",
+   "id": "I0066",
+   "next_at": 1796367315.5713444
+  },
+  "sales@host4.biz": {
+   "step": 1,
+   "last_at": 1796022457.466982,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a22b47d1fe722cf",
+   "status": "active",
+   "id": "I0067",
+   "next_at": 1796368057.4669888
+  },
+  "sales@melbicom.net": {
+   "step": 1,
+   "last_at": 1796023262.2762353,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a22b5419461ccda",
+   "status": "active",
+   "id": "I0068",
+   "next_at": 1796368862.2762432
+  },
+  "hi@apphud.com": {
+   "step": 1,
+   "last_at": 1796023940.2257886,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a22b5e70ce49505",
+   "status": "active",
+   "id": "I0069",
+   "next_at": 1796369540.2257953
+  },
+  "site@allcorrectgames.com": {
+   "step": 1,
+   "last_at": 1796025055.6956139,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a22b6f77f3a2835",
+   "status": "active",
+   "id": "I0072",
+   "next_at": 1796370655.6956182
+  },
+  "dakolsnkv@herocraft.com": {
+   "step": 1,
+   "last_at": 1796025792.4474263,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a22b7ab4e715aa0",
+   "status": "active",
+   "id": "I0073",
+   "next_at": 1796371392.447431
+  },
+  "consulting@kf-finance.me": {
+   "step": 1,
+   "last_at": 1796026534.8476748,
+   "subject": "Счета в ОАЭ для ваших клиентов\n",
+   "mid": "1a22b8609dc50dde",
+   "status": "active",
+   "id": "I0078",
+   "next_at": 1796372134.847682
   }
  }
 }
