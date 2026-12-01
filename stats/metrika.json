@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T04:41Z",
+ "generated": "2026-12-01T20:58Z",
  "period": "последние 7 дней",
  "totals": {
   "визиты": 22.0,
@@ -236,13 +236,13 @@
    }
   ]
  },
- "date_yesterday": "2026-11-30",
+ "date_yesterday": "2026-12-01",
  "today": {
   "totals": {
-   "визиты": 0.0,
-   "посетители": 0.0,
-   "отказы_%": 0.0,
-   "время_на_сайте_сек": 0.0
+   "визиты": 9.0,
+   "посетители": 7.0,
+   "отказы_%": 22.22222222,
+   "время_на_сайте_сек": 29.11111111
   },
   "goals": {
    "Заявка с сайта": 0.0,
@@ -253,21 +253,81 @@
    "Автоцель: переход в соц.сеть": 0.0,
    "Автоцель: отправка формы заявки": 0.0
   },
-  "sources": [],
-  "source_details": [],
-  "utm": [],
-  "pages": []
+  "sources": [
+   {
+    "name": "Direct traffic",
+    "values": [
+     6.0,
+     5.0
+    ]
+   },
+   {
+    "name": "Social network traffic",
+    "values": [
+     3.0,
+     2.0
+    ]
+   }
+  ],
+  "source_details": [
+   {
+    "name": "Other social network: identified by tags",
+    "values": [
+     3.0,
+     2.0
+    ]
+   }
+  ],
+  "utm": [
+   {
+    "name": "threads / None",
+    "values": [
+     3.0,
+     2.0
+    ]
+   }
+  ],
+  "pages": [
+   {
+    "name": "/ipoteka/",
+    "values": [
+     5.0,
+     4.0
+    ]
+   },
+   {
+    "name": "/lp/vw/",
+    "values": [
+     2.0,
+     1.0
+    ]
+   },
+   {
+    "name": "/",
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "name": "/virtual-work/",
+    "values": [
+     1.0,
+     1.0
+    ]
+   }
+  ]
  },
  "audience": {
   "pixel_from": "2026-11-09",
-  "since_pixel": 259,
-  "d30": 304,
-  "d90": 405,
-  "d180": 405,
-  "ipoteka_30d": 58,
-  "ipoteka_since_pixel": 54,
-  "virtual_work_30d": 15,
-  "virtual_work_since_pixel": 13,
+  "since_pixel": 265,
+  "d30": 310,
+  "d90": 411,
+  "d180": 411,
+  "ipoteka_30d": 62,
+  "ipoteka_since_pixel": 58,
+  "virtual_work_30d": 16,
+  "virtual_work_since_pixel": 14,
   "gid_30d": 7,
   "gid_since_pixel": 7,
   "goal_users_30d:Заявка с сайта": 1,

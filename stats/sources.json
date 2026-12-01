@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T04:41Z",
+ "generated": "2026-12-01T20:58Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,10 +10,10 @@
   {
    "name": "Direct traffic",
    "v": [
-    125.0,
-    57.0,
-    33.6,
-    147.3
+    131.0,
+    61.0,
+    32.8,
+    141.8
    ]
   },
   {
@@ -37,10 +37,10 @@
   {
    "name": "Social network traffic",
    "v": [
-    34.0,
-    33.0,
-    14.7,
-    20.4
+    37.0,
+    35.0,
+    16.2,
+    21.5
    ]
   },
   {
@@ -84,10 +84,10 @@
   {
    "name": "Other social network: identified by tags",
    "v": [
-    6.0,
-    5.0,
-    0.0,
-    21.2
+    9.0,
+    7.0,
+    11.1,
+    25.4
    ]
   },
   {
@@ -140,10 +140,10 @@
   {
    "name": "threads / social / None",
    "v": [
-    6.0,
-    5.0,
-    0.0,
-    21.2
+    9.0,
+    7.0,
+    11.1,
+    25.4
    ]
   },
   {
@@ -248,21 +248,21 @@
    ]
   },
   {
+   "name": "https://l.threads.com/",
+   "v": [
+    7.0,
+    6.0,
+    0.0,
+    20.3
+   ]
+  },
+  {
    "name": "https://dzen.ru/media/id/6ad91fc01796c105c296d0fd/6af484db8ab6d56177727074",
    "v": [
     6.0,
     6.0,
     83.3,
     4.0
-   ]
-  },
-  {
-   "name": "https://l.threads.com/",
-   "v": [
-    6.0,
-    5.0,
-    0.0,
-    21.2
    ]
   },
   {
@@ -441,10 +441,10 @@
   {
    "name": "l.threads.com",
    "v": [
+    7.0,
     6.0,
-    5.0,
     0.0,
-    21.2
+    20.3
    ]
   },
   {
@@ -479,10 +479,19 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    82.0,
-    50.0,
-    36.6,
-    129.4
+    83.0,
+    51.0,
+    36.1,
+    128.8
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/vw/",
+   "v": [
+    17.0,
+    1.0,
+    23.5,
+    75.6
    ]
   },
   {
@@ -504,21 +513,21 @@
    ]
   },
   {
-   "name": "https://fortex-uae.com/lp/vw/",
-   "v": [
-    15.0,
-    1.0,
-    26.7,
-    83.3
-   ]
-  },
-  {
    "name": "https://fortex-uae.com/articles/skolko-svoih-deneg-nuzhno-na-ipoteku-v-dubae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6afc6dae8273846d47e2f226",
    "v": [
     13.0,
     13.0,
     100.0,
     0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/ipoteka/",
+   "v": [
+    13.0,
+    9.0,
+    23.1,
+    57.8
    ]
   },
   {
@@ -537,15 +546,6 @@
     10.0,
     50.0,
     12.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/ipoteka/",
-   "v": [
-    10.0,
-    6.0,
-    20.0,
-    70.7
    ]
   },
   {
@@ -681,6 +681,15 @@
     2.0,
     100.0,
     0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/ipoteka/?fbclid=ZgZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZBAxNTQ2MzA2NTA5MjExNDYxAEOoxhcBczifbgZtXf1jT25nFikHKtMZ2Me-WrgGL2AccLCV0ayIkBpe4H8cQNAle5U_aem_p7Z1LAoQs6JlhiS23mZ4lg",
+   "v": [
+    2.0,
+    1.0,
+    50.0,
+    43.5
    ]
   },
   {
@@ -1006,25 +1015,16 @@
     0.0,
     15.0
    ]
-  },
-  {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSTUStNKT8KU7orO1fi7UFJY7Q8ewmFkaWQBqzkZD4nj-HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpzUQCoYCmRRbluR9RBrTyUUVE2XTLKmees6Z2J0rDn6PdOyftRSfEGxSM9FR_aem_HL1AaeL_9uyBKlcon4IIxQ&utm_id=120252594724350776",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
   }
  ],
  "country_city": [
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    144.0,
-    106.0,
-    61.1,
-    71.6
+    150.0,
+    111.0,
+    60.0,
+    69.7
    ]
   },
   {
@@ -1046,6 +1046,15 @@
    ]
   },
   {
+   "name": "United Arab Emirates / Sharjah",
+   "v": [
+    22.0,
+    5.0,
+    27.3,
+    218.3
+   ]
+  },
+  {
    "name": "United Arab Emirates / Abu Dhabi",
    "v": [
     21.0,
@@ -1055,21 +1064,12 @@
    ]
   },
   {
-   "name": "United Arab Emirates / Sharjah",
-   "v": [
-    20.0,
-    5.0,
-    30.0,
-    238.3
-   ]
-  },
-  {
    "name": "Russia / Moscow",
    "v": [
-    13.0,
-    8.0,
-    23.1,
-    48.9
+    14.0,
+    9.0,
+    21.4,
+    51.2
    ]
   },
   {
@@ -1392,10 +1392,10 @@
   {
    "name": "Direct traffic / Dubai",
    "v": [
-    56.0,
-    23.0,
-    30.4,
-    162.8
+    59.0,
+    26.0,
+    30.5,
+    155.3
    ]
   },
   {
@@ -1410,10 +1410,10 @@
   {
    "name": "Direct traffic / Sharjah",
    "v": [
-    17.0,
+    19.0,
     2.0,
-    17.6,
-    280.4
+    15.8,
+    252.7
    ]
   },
   {
@@ -1426,6 +1426,15 @@
    ]
   },
   {
+   "name": "Direct traffic / Moscow",
+   "v": [
+    13.0,
+    8.0,
+    23.1,
+    54.0
+   ]
+  },
+  {
    "name": "Direct traffic / None",
    "v": [
     12.0,
@@ -1435,21 +1444,12 @@
    ]
   },
   {
-   "name": "Direct traffic / Moscow",
-   "v": [
-    12.0,
-    7.0,
-    25.0,
-    51.8
-   ]
-  },
-  {
    "name": "Social network traffic / Dubai",
    "v": [
-    6.0,
-    5.0,
-    0.0,
-    50.5
+    9.0,
+    7.0,
+    11.1,
+    45.0
    ]
   },
   {
@@ -1736,19 +1736,19 @@
   {
    "name": "Smartphones / Mobile Safari",
    "v": [
-    147.0,
-    76.0,
-    38.8,
-    126.3
+    153.0,
+    80.0,
+    37.3,
+    122.5
    ]
   },
   {
    "name": "PC / Google Chrome",
    "v": [
-    125.0,
-    125.0,
-    89.6,
-    8.9
+    126.0,
+    126.0,
+    89.7,
+    8.8
    ]
   },
   {
@@ -1785,6 +1785,15 @@
     2.0,
     50.0,
     7.0
+   ]
+  },
+  {
+   "name": "Smartphones / Edge",
+   "v": [
+    2.0,
+    1.0,
+    50.0,
+    43.5
    ]
   },
   {
@@ -1988,6 +1997,15 @@
    ]
   },
   {
+   "name": "2026-12-01 / Direct traffic",
+   "v": [
+    6.0,
+    5.0,
+    16.7,
+    26.7
+   ]
+  },
+  {
    "name": "2026-11-03 / Recommendation system traffic",
    "v": [
     5.0,
@@ -2093,6 +2111,15 @@
     3.0,
     0.0,
     143.7
+   ]
+  },
+  {
+   "name": "2026-12-01 / Social network traffic",
+   "v": [
+    3.0,
+    2.0,
+    33.3,
+    34.0
    ]
   },
   {
@@ -2487,19 +2514,19 @@
   {
    "name": "New users",
    "v": [
-    299.0,
-    299.0,
-    75.6,
-    12.3
+    305.0,
+    305.0,
+    74.8,
+    12.6
    ]
   },
   {
    "name": "Returning users",
    "v": [
-    79.0,
-    15.0,
-    22.8,
-    209.8
+    82.0,
+    16.0,
+    22.0,
+    203.6
    ]
   }
  ]
