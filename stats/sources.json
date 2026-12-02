@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T04:41Z",
+ "generated": "2026-12-02T09:55Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,10 +10,10 @@
   {
    "name": "Direct traffic",
    "v": [
-    109.0,
-    57.0,
-    35.8,
-    146.3
+    111.0,
+    59.0,
+    36.0,
+    143.8
    ]
   },
   {
@@ -461,10 +461,10 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    61.0,
-    45.0,
-    42.6,
-    131.8
+    62.0,
+    46.0,
+    43.5,
+    129.7
    ]
   },
   {
@@ -495,21 +495,21 @@
    ]
   },
   {
+   "name": "https://fortex-uae.com/ipoteka/",
+   "v": [
+    14.0,
+    10.0,
+    21.4,
+    54.7
+   ]
+  },
+  {
    "name": "https://fortex-uae.com/articles/skolko-svoih-deneg-nuzhno-na-ipoteku-v-dubae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6afc6dae8273846d47e2f226",
    "v": [
     13.0,
     13.0,
     100.0,
     0.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/ipoteka/",
-   "v": [
-    13.0,
-    9.0,
-    23.1,
-    57.8
    ]
   },
   {
@@ -1003,10 +1003,10 @@
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    140.0,
-    109.0,
-    64.3,
-    67.8
+    141.0,
+    110.0,
+    63.8,
+    67.4
    ]
   },
   {
@@ -1199,6 +1199,15 @@
    ]
   },
   {
+   "name": "Israel / Tel Aviv",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "Italy / Milan",
    "v": [
     1.0,
@@ -1350,15 +1359,6 @@
     100.0,
     0.0
    ]
-  },
-  {
-   "name": "United States / New York",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    15.0
-   ]
   }
  ],
  "source_city": [
@@ -1383,10 +1383,10 @@
   {
    "name": "Direct traffic / Dubai",
    "v": [
-    51.0,
-    25.0,
-    35.3,
-    174.7
+    52.0,
+    26.0,
+    34.6,
+    171.7
    ]
   },
   {
@@ -1579,6 +1579,15 @@
    ]
   },
   {
+   "name": "Direct traffic / Tel Aviv",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "Direct traffic / Warsaw",
    "v": [
     1.0,
@@ -1712,32 +1721,23 @@
     100.0,
     2.0
    ]
-  },
-  {
-   "name": "Social network traffic / Moscow",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    15.0
-   ]
   }
  ],
  "device": [
   {
    "name": "Smartphones / Mobile Safari",
    "v": [
-    130.0,
-    76.0,
-    42.3,
-    123.1
+    131.0,
+    77.0,
+    42.0,
+    122.3
    ]
   },
   {
    "name": "PC / Google Chrome",
    "v": [
-    114.0,
-    114.0,
+    115.0,
+    115.0,
     93.0,
     3.0
    ]
@@ -2195,6 +2195,15 @@
    ]
   },
   {
+   "name": "2026-12-02 / Direct traffic",
+   "v": [
+    2.0,
+    2.0,
+    50.0,
+    7.5
+   ]
+  },
+  {
    "name": "2026-11-02 / None",
    "v": [
     1.0,
@@ -2478,9 +2487,9 @@
   {
    "name": "New users",
    "v": [
-    287.0,
-    287.0,
-    76.3,
+    289.0,
+    289.0,
+    76.1,
     12.2
    ]
   },
