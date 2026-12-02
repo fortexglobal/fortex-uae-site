@@ -4,7 +4,7 @@ on:
     - cron: "17 3 * * *"   # каждый день 07:17 по Дубаю (утренняя сводка)
   workflow_dispatch:
   push:
-    paths: ["stats/refresh"]
+    paths: ["stats/refresh", "stats/wm_refresh"]
 permissions:
   contents: write
 jobs:
@@ -16,6 +16,11 @@ jobs:
         env:
           METRIKA_TOKEN: ${{ secrets.METRIKA_TOKEN }}
         run: python3 tools/metrika.py && python3 tools/metrika_sources.py
+      - name: Yandex Webmaster
+        env:
+          METRIKA_TOKEN: ${{ secrets.METRIKA_TOKEN }}
+          WEBMASTER_TOKEN: ${{ secrets.WEBMASTER_TOKEN }}
+        run: python3 tools/webmaster.py || true
       - name: Commit
         run: |
           git config user.name "Claude"
