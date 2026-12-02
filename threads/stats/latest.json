@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T01:51+04:00",
+ "generated": "2026-12-02T08:19+04:00",
  "posts": [
   {
    "slug": "t-1118-tipy-noyabr",
@@ -442,14 +442,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgQOJsYib-W",
    "kind": "знакомства",
    "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: чем занимаетесь и в КАКОМ РАЙОНЕ живёте?\n\nЯ начну: Алексей, с командой помогаю полу",
-   "views": 63,
+   "views": 64,
    "likes": 1,
    "replies": 6,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 6,
-   "actions_per_1k": 95.2
+   "actions_per_1k": 93.8
   },
   {
    "slug": "t-1128-tipy-plyazh",
@@ -622,7 +622,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgahU9OlGM-",
    "kind": "консультация",
    "text": "Стадии получения EMIRATES ID с Virtual Work:\n\n1. Отправляешь ПАСПОРТ И ФОТО\n2. С фастрэком медосмотр и отпечатки ЗА ОДИН",
-   "views": 42,
+   "views": 45,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -634,7 +634,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 296,
+  "views": 301,
   "likes": 3,
   "replies": 4,
   "reposts": 0,
@@ -642,7 +642,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1896,
+  "views": 1901,
   "likes": 12,
   "replies": 18,
   "reposts": 0,
@@ -680,7 +680,7 @@
   },
   {
    "date": "2026-12-01",
-   "views": 142
+   "views": 147
   }
  ],
  "link_clicks_7d": [
@@ -708,7 +708,7 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 142,
+ "views_1d": 147,
  "link_clicks_7d_total": 1,
  "by_kind": {
   "юмор": {
@@ -729,10 +729,10 @@
   },
   "консультация": {
    "posts": 12,
-   "views": 580,
+   "views": 583,
    "replies": 2,
    "likes": 1,
-   "avg_views": 48.3,
+   "avg_views": 48.6,
    "avg_replies": 0.17
   },
   "фото": {
@@ -745,10 +745,10 @@
   },
   "знакомства": {
    "posts": 2,
-   "views": 93,
+   "views": 94,
    "replies": 6,
    "likes": 1,
-   "avg_views": 46.5,
+   "avg_views": 47.0,
    "avg_replies": 3.0
   }
  }
