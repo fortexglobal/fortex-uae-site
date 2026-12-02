@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:30+04:00",
+ "updated": "2026-12-02T17:30+04:00",
  "leads": {
   "fortexglobal.otc@gmail.com": {
    "step": 1,
@@ -353,67 +353,67 @@
    "next_at": 1796643547.2125657
   },
   "hello@asodesk.com": {
-   "step": 1,
-   "last_at": 1795775124.9363055,
+   "step": 2,
+   "last_at": 1796191256.3265693,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a21c89d335e29ca",
    "status": "active",
    "id": "I0052",
-   "next_at": 1796120724.9363108
+   "next_at": 1796709656.3265805
   },
   "info@sumatosoft.com": {
-   "step": 1,
-   "last_at": 1795776184.1388931,
+   "step": 2,
+   "last_at": 1796191807.224566,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a21c99fd6cf84ab",
    "status": "active",
    "id": "I0053",
-   "next_at": 1796121784.1389
+   "next_at": 1796710207.2245758
   },
   "bizdev@moonmana.com": {
-   "step": 1,
-   "last_at": 1795777290.0289204,
+   "step": 2,
+   "last_at": 1796192371.2321467,
    "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
    "mid": "1a21caadb260327d",
    "status": "active",
    "id": "I0054",
-   "next_at": 1796122890.0289273
+   "next_at": 1796710771.2321575
   },
   "pitteloud@spi-management.ch": {
-   "step": 1,
-   "last_at": 1795777844.5220034,
+   "step": 2,
+   "last_at": 1796192997.0642521,
    "subject": "Счета в ОАЭ для ваших клиентов\n",
    "mid": "1a21cb35096d8c54",
    "status": "active",
    "id": "I0055",
-   "next_at": 1796123444.5220098
+   "next_at": 1796711397.064265
   },
   "info@premium-helvetic.ch": {
-   "step": 1,
-   "last_at": 1795778400.9908938,
+   "step": 2,
+   "last_at": 1796193923.630803,
    "subject": "Счета в ОАЭ для ваших клиентов\n",
    "mid": "1a21cbbce0826988",
    "status": "active",
    "id": "I0056",
-   "next_at": 1796124000.9909015
+   "next_at": 1796712323.6308138
   },
   "info@custodiawm.ch": {
-   "step": 1,
-   "last_at": 1795779199.3444285,
+   "step": 2,
+   "last_at": 1796194609.923656,
    "subject": "Счета в ОАЭ для ваших клиентов\n",
    "mid": "1a21cc7fdb0eaaa9",
    "status": "active",
    "id": "I0057",
-   "next_at": 1796124799.3444347
+   "next_at": 1796713009.9236677
   },
   "info@tauro-investments.ch": {
-   "step": 1,
-   "last_at": 1795779754.8936582,
+   "step": 2,
+   "last_at": 1796195357.144862,
    "subject": "Счета в ОАЭ для ваших клиентов\n",
    "mid": "1a21cd078cafa360",
    "status": "active",
    "id": "I0058",
-   "next_at": 1796125354.893665
+   "next_at": 1796713757.1448731
   },
   "info@kplex.es": {
    "step": 1,
@@ -522,6 +522,168 @@
    "status": "active",
    "id": "I0078",
    "next_at": 1796372134.847682
+  },
+  "information@almanovalaw.cy": {
+   "step": 1,
+   "last_at": 1796196160.8817742,
+   "subject": "Клиентам с российским паспортом закрывают счета?\n",
+   "mid": "1a235a2513be480f",
+   "status": "active",
+   "id": "I0080",
+   "next_at": 1796541760.8817816
+  },
+  "jannafachiridou@cytanet.com.cy": {
+   "step": 1,
+   "last_at": 1796197281.316179,
+   "subject": "Клиентам с российским паспортом закрывают счета?\n",
+   "mid": "1a235b368a5092ef",
+   "status": "active",
+   "id": "I0081",
+   "next_at": 1796542881.316186
+  },
+  "office@churcev.cz": {
+   "step": 1,
+   "last_at": 1796198140.304092,
+   "subject": "Клиентам с российским паспортом закрывают счета?\n",
+   "mid": "1a235c08430b3150",
+   "status": "active",
+   "id": "I0082",
+   "next_at": 1796543740.3040984
+  },
+  "mail@finlabconsult.com": {
+   "step": 1,
+   "last_at": 1796198828.2019775,
+   "subject": "Клиентам с российским паспортом закрывают счета?\n",
+   "mid": "1a235cb049a13a61",
+   "status": "active",
+   "id": "I0083",
+   "next_at": 1796544428.2019856
+  },
+  "sales@icons8.com": {
+   "step": 1,
+   "last_at": 1796199934.1156409,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a235dbe51abf08b",
+   "status": "active",
+   "id": "I0084",
+   "next_at": 1796545534.1156454
+  },
+  "partners@nekki.com": {
+   "step": 1,
+   "last_at": 1796200551.1806984,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a235e54f67005ea",
+   "status": "active",
+   "id": "I0085",
+   "next_at": 1796546151.1807046
+  },
+  "support@planner5d.com": {
+   "step": 1,
+   "last_at": 1796201107.946286,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a235edcf2fc91e4",
+   "status": "active",
+   "id": "I0086",
+   "next_at": 1796546707.9462917
+  },
+  "contact@msp360.com": {
+   "step": 1,
+   "last_at": 1796201784.9613767,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a235f8224489362",
+   "status": "active",
+   "id": "I0087",
+   "next_at": 1796547384.9613824
+  },
+  "kontakt@rexus-recht.de": {
+   "step": 1,
+   "last_at": 1796202835.9770832,
+   "subject": "Клиентам с российским паспортом закрывают счета?\n",
+   "mid": "1a236082c829bd78",
+   "status": "active",
+   "id": "I0090",
+   "next_at": 1796548435.9770901
+  },
+  "partnerships@zimad.com": {
+   "step": 1,
+   "last_at": 1796203880.7696052,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a236181dc8c9970",
+   "status": "active",
+   "id": "I0093",
+   "next_at": 1796549480.7696111
+  },
+  "nick@valiotti.com": {
+   "step": 1,
+   "last_at": 1796204557.1651466,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a23622719c0f53d",
+   "status": "active",
+   "id": "I0094",
+   "next_at": 1796550157.1651511
+  },
+  "sales@dbeaver.com": {
+   "step": 1,
+   "last_at": 1796205615.465142,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a2363294c912fba",
+   "status": "active",
+   "id": "I0095",
+   "next_at": 1796551215.4651496
+  },
+  "dmitrii@dashly.io": {
+   "step": 1,
+   "last_at": 1796206539.4910073,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a23640af1a7fc74",
+   "status": "active",
+   "id": "I0096",
+   "next_at": 1796552139.4910395
+  },
+  "info@ivelum.com": {
+   "step": 1,
+   "last_at": 1796207523.5325878,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a2364fb2ac364d2",
+   "status": "active",
+   "id": "I0097",
+   "next_at": 1796553123.5325954
+  },
+  "info@paragon-software.com": {
+   "step": 1,
+   "last_at": 1796208079.105782,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a236582de1b1942",
+   "status": "active",
+   "id": "I0099",
+   "next_at": 1796553679.1057885
+  },
+  "hello@qameta.io": {
+   "step": 1,
+   "last_at": 1796208936.9316626,
+   "subject": "Приём платежей от зарубежных клиентов через Дубай\n",
+   "mid": "1a236654287f75cd",
+   "status": "active",
+   "id": "I0100",
+   "next_at": 1796554536.9316716
+  },
+  "sb@beyer-petrow.at": {
+   "step": 1,
+   "last_at": 1796209993.929526,
+   "subject": "Счета в ОАЭ для ваших клиентов\n",
+   "mid": "1a23675642575fe5",
+   "status": "active",
+   "id": "I0101",
+   "next_at": 1796555593.9295306
+  },
+  "info@br-finance.co.il": {
+   "step": 1,
+   "last_at": 1796210611.2203536,
+   "subject": "Счета в ОАЭ для ваших клиентов\n",
+   "mid": "1a2367ed1cf01b1f",
+   "status": "active",
+   "id": "I0102",
+   "next_at": 1796556211.2205024
   }
  }
 }
