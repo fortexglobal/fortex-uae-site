@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T09:55Z",
+ "generated": "2026-12-03T02:10Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,17 +10,17 @@
   {
    "name": "Direct traffic",
    "v": [
-    111.0,
-    59.0,
-    36.0,
-    143.8
+    106.0,
+    57.0,
+    37.7,
+    122.7
    ]
   },
   {
    "name": "Recommendation system traffic",
    "v": [
-    102.0,
-    102.0,
+    103.0,
+    103.0,
     97.1,
     0.7
    ]
@@ -57,8 +57,8 @@
   {
    "name": "Yandex Zen",
    "v": [
-    102.0,
-    102.0,
+    103.0,
+    103.0,
     97.1,
     0.7
    ]
@@ -113,9 +113,9 @@
   {
    "name": "telegram / None / channel",
    "v": [
-    77.0,
-    77.0,
-    96.1,
+    78.0,
+    78.0,
+    96.2,
     0.9
    ]
   },
@@ -383,6 +383,15 @@
    ]
   },
   {
+   "name": "https://dzen.ru/media/id/6ad91fc01796c105c296d0fd/6b10343a75e4c97df1a06acd",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "https://fortex-uae.com/articles/kak-platit-za-kvartiru-v-dubae/",
    "v": [
     1.0,
@@ -396,8 +405,8 @@
   {
    "name": "dzen.ru",
    "v": [
-    102.0,
-    102.0,
+    103.0,
+    103.0,
     97.1,
     0.7
    ]
@@ -461,10 +470,10 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    62.0,
-    46.0,
-    43.5,
-    129.7
+    55.0,
+    42.0,
+    47.3,
+    92.1
    ]
   },
   {
@@ -531,6 +540,15 @@
    ]
   },
   {
+   "name": "https://fortex-uae.com/virtual-work/",
+   "v": [
+    8.0,
+    7.0,
+    25.0,
+    441.8
+   ]
+  },
+  {
    "name": "https://fortex-uae.com/articles/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6afb1c2c5e7abc68b0135216",
    "v": [
     7.0,
@@ -546,15 +564,6 @@
     7.0,
     100.0,
     0.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/virtual-work/",
-   "v": [
-    7.0,
-    6.0,
-    28.6,
-    502.7
    ]
   },
   {
@@ -721,6 +730,15 @@
   },
   {
    "name": "https://fortex-uae.com/articles/chto-mozhno-kupit-v-ipoteku-v-dubae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6b06f99b8ab6d56177746f0e",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/articles/chto-takoe-wps-v-oae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6b10343a75e4c97df1a06acd",
    "v": [
     1.0,
     1.0,
@@ -988,32 +1006,23 @@
     100.0,
     0.0
    ]
-  },
-  {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSVd8iD5rdOXsSn-agEy963kSucK_GFkaWQBqzkdAXRASHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp8aX6TzxAimJnwXWrRST1slbQZASTov5zSmccKEfLIYddurA-LjhBV5gJ4hQ_aem_g_c4zHAW3hRqlRCpP_yVkw&utm_id=120252594724350776",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
   }
  ],
  "country_city": [
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    141.0,
-    110.0,
-    63.8,
-    67.4
+    139.0,
+    109.0,
+    64.0,
+    55.5
    ]
   },
   {
    "name": "Russia / None",
    "v": [
-    102.0,
-    102.0,
+    103.0,
+    103.0,
     97.1,
     0.7
    ]
@@ -1030,10 +1039,10 @@
   {
    "name": "United Arab Emirates / Abu Dhabi",
    "v": [
-    19.0,
-    9.0,
-    42.1,
-    191.5
+    17.0,
+    8.0,
+    47.1,
+    153.6
    ]
   },
   {
@@ -1048,10 +1057,10 @@
   {
    "name": "Russia / Moscow",
    "v": [
-    10.0,
+    9.0,
     8.0,
-    10.0,
-    56.3
+    11.1,
+    60.9
    ]
   },
   {
@@ -1079,15 +1088,6 @@
     2.0,
     100.0,
     0.0
-   ]
-  },
-  {
-   "name": "Sweden / Falkenberg",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    58.5
    ]
   },
   {
@@ -1316,6 +1316,15 @@
    ]
   },
   {
+   "name": "Sweden / Falkenberg",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "Thailand / Bangkok",
    "v": [
     1.0,
@@ -1365,8 +1374,8 @@
   {
    "name": "Recommendation system traffic / None",
    "v": [
-    102.0,
-    102.0,
+    103.0,
+    103.0,
     97.1,
     0.7
    ]
@@ -1383,10 +1392,10 @@
   {
    "name": "Direct traffic / Dubai",
    "v": [
-    52.0,
+    51.0,
     26.0,
-    34.6,
-    171.7
+    35.3,
+    139.8
    ]
   },
   {
@@ -1399,21 +1408,21 @@
    ]
   },
   {
-   "name": "Direct traffic / Abu Dhabi",
-   "v": [
-    13.0,
-    4.0,
-    15.4,
-    279.8
-   ]
-  },
-  {
    "name": "Direct traffic / Sharjah",
    "v": [
     13.0,
     2.0,
     23.1,
     200.6
+   ]
+  },
+  {
+   "name": "Direct traffic / Abu Dhabi",
+   "v": [
+    11.0,
+    2.0,
+    18.2,
+    237.5
    ]
   },
   {
@@ -1426,21 +1435,21 @@
    ]
   },
   {
-   "name": "Direct traffic / Moscow",
-   "v": [
-    9.0,
-    7.0,
-    11.1,
-    60.9
-   ]
-  },
-  {
    "name": "Social network traffic / Dubai",
    "v": [
     9.0,
     7.0,
     11.1,
     45.0
+   ]
+  },
+  {
+   "name": "Direct traffic / Moscow",
+   "v": [
+    8.0,
+    7.0,
+    12.5,
+    66.6
    ]
   },
   {
@@ -1468,15 +1477,6 @@
     2.0,
     100.0,
     0.0
-   ]
-  },
-  {
-   "name": "Direct traffic / Falkenberg",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    58.5
    ]
   },
   {
@@ -1535,6 +1535,15 @@
   },
   {
    "name": "Direct traffic / Basildon",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Direct traffic / Falkenberg",
    "v": [
     1.0,
     1.0,
@@ -1727,18 +1736,18 @@
   {
    "name": "Smartphones / Mobile Safari",
    "v": [
-    131.0,
-    77.0,
-    42.0,
-    122.3
+    125.0,
+    74.0,
+    43.2,
+    104.5
    ]
   },
   {
    "name": "PC / Google Chrome",
    "v": [
-    115.0,
-    115.0,
-    93.0,
+    116.0,
+    116.0,
+    93.1,
     3.0
    ]
   },
@@ -1925,15 +1934,6 @@
    ]
   },
   {
-   "name": "2026-11-02 / Direct traffic",
-   "v": [
-    6.0,
-    5.0,
-    0.0,
-    495.3
-   ]
-  },
-  {
    "name": "2026-11-07 / Direct traffic",
    "v": [
     6.0,
@@ -2096,6 +2096,15 @@
    ]
   },
   {
+   "name": "2026-12-02 / Direct traffic",
+   "v": [
+    3.0,
+    3.0,
+    33.3,
+    10.0
+   ]
+  },
+  {
    "name": "2026-11-03 / Internal traffic",
    "v": [
     2.0,
@@ -2192,24 +2201,6 @@
     2.0,
     0.0,
     14.5
-   ]
-  },
-  {
-   "name": "2026-12-02 / Direct traffic",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    7.5
-   ]
-  },
-  {
-   "name": "2026-11-02 / None",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -2481,25 +2472,34 @@
     0.0,
     15.0
    ]
+  },
+  {
+   "name": "2026-12-02 / Recommendation system traffic",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
   }
  ],
  "new_vs_return": [
   {
    "name": "New users",
    "v": [
-    289.0,
-    289.0,
-    76.1,
-    12.2
+    288.0,
+    288.0,
+    76.4,
+    11.8
    ]
   },
   {
    "name": "Returning users",
    "v": [
-    65.0,
-    14.0,
-    27.7,
-    207.8
+    61.0,
+    13.0,
+    29.5,
+    174.9
    ]
   }
  ]
