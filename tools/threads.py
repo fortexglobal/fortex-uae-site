@@ -125,9 +125,14 @@ def publish():
     for f in sorted(glob.glob(os.path.join(D, "src", "*.json"))):
         slug = os.path.basename(f)[:-5]
         src = json.load(open(f, encoding="utf-8"))
-        if src.get("status") != "approved" or st.get(slug, {}).get("id"):
+        if src.get("status") != "approved" or st.get(slug, {}).get("id") or st.get(slug, {}).get("skipped"):
             continue
         if datetime.fromisoformat(src["publish_at"]) > now:
+            continue
+        if now - datetime.fromisoformat(src["publish_at"]) > timedelta(hours=6):  # 03.12: опоздавший больше чем на 6 часов пост не выпускаем в случайное время
+            st[slug] = {"skipped": "late", "at": now.isoformat(timespec="minutes")}
+            json.dump(st, open(status_p, "w"), ensure_ascii=False, indent=1)
+            print("skip stale", slug)
             continue
         if done >= 1:  # не больше одного поста за запуск
             break

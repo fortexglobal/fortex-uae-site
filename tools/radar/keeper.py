@@ -232,7 +232,7 @@ def due_posts():
     th, ig = [], []
     for f in glob.glob(os.path.join(SITE, "threads", "src", "*.json")):
         s, slug = load(f), os.path.basename(f)[:-5]
-        if s.get("status") == "approved" and s.get("publish_at") and not st.get(slug, {}).get("id"):
+        if s.get("status") == "approved" and s.get("publish_at") and not st.get(slug, {}).get("id") and not st.get(slug, {}).get("skipped"):
             at = datetime.fromisoformat(s["publish_at"])
             if now - timedelta(days=1) < at <= now:
                 th.append((slug, at))
@@ -247,9 +247,26 @@ def due_posts():
     return th, ig
 
 
+def due_alex():
+    """Личный Threads Александра (threads-alex): что пора выпускать, не старше суток."""
+    now = datetime.now(timezone.utc)
+    st = load(os.path.join(SITE, "threads-alex", "status.json"))
+    out = []
+    for f in glob.glob(os.path.join(SITE, "threads-alex", "src", "*.json")):
+        s, slug = load(f), os.path.basename(f)[:-5]
+        if s.get("status") == "approved" and s.get("publish_at") and not st.get(slug, {}).get("id") and not st.get(slug, {}).get("skipped"):
+            at = datetime.fromisoformat(s["publish_at"])
+            if now - timedelta(days=1) < at <= now:
+                out.append((slug, at))
+    return out
+
+
 def publications():
     th, ig = due_posts()
+    al = due_alex()
     now = datetime.now(timezone.utc)
+    if al and every("al-due", 10):  # 03.12: расписание GitHub срабатывало раз в 5–9 часов, посты Александра выходили с опозданием
+        dispatch("threads-alex-fast.yml")
     if th and every("th-due", 4):
         dispatch("threads-fast.yml")
     if ig and every("ig-due", 6):
@@ -266,6 +283,8 @@ def replies():
     h = datetime.now(DUBAI).hour
     if every("replies", 5 if (h >= 8 or h < 1) else 20):
         dispatch("threads-fast.yml")
+    if every("replies-alex", 15 if (h >= 8 or h < 1) else 60):  # ответы на комментарии под постами Александра
+        dispatch("threads-alex-fast.yml")
 
 
 def balances():

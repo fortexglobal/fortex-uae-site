@@ -1,0 +1,34 @@
+name: Threads Alex fast
+# Личный Threads Александра: быстрый прогон без статистики (публикация по publish_at и ответы на комментарии).
+# Расписание GitHub срабатывает раз в несколько часов, поэтому запускает смотритель на сервере (tools/radar/keeper.py), решение 03.12.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: threads-alex
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN_ALEX }}
+      THREADS_DIR: threads-alex
+      MIN_GAP_MIN: "90"
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Publish
+        if: env.THREADS_TOKEN != ''
+        continue-on-error: true
+        run: python3 tools/threads.py publish
+      - name: Reply to comments (sarcasm) and hide ads
+        if: env.THREADS_TOKEN != ''
+        continue-on-error: true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python3 tools/threads.py replies
+      - name: Commit
+        if: env.THREADS_TOKEN != ''
+        run: bash tools/threads_commit.sh threads-alex
