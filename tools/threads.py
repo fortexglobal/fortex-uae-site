@@ -408,8 +408,14 @@ def replies():
         items = conv.get("data", [])
         by_id = {c["id"]: c for c in items}
         ours = {c["id"] for c in items if c.get("username") == me}
+        # 04.12: комментарии, на которые уже есть наш ответ (в т.ч. написанный вручную владельцем), второй раз не отвечаем
+        answered = {(c.get("replied_to") or {}).get("id") for c in items if c.get("username") == me}
         for c in items:
             if c["id"] in done or c.get("username") == me or not c.get("text") or c.get("hide_status", "NOT_HUSHED") != "NOT_HUSHED":
+                continue
+            if c["id"] in answered:
+                done[c["id"]] = {"skip": c["text"][:120], "user": c.get("username", ""), "why": "уже ответили вручную"}
+                print("skip manual-answered", c.get("username"), c["text"][:60])
                 continue
             parent = (c.get("replied_to") or {}).get("id")
             if parent and parent != info["id"] and parent not in ours:
