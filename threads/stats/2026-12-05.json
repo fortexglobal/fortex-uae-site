@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-05T08:20+04:00",
+ "generated": "2026-12-05T16:28+04:00",
  "posts": [
-  {
-   "slug": "t-1121-tipy-prilet",
-   "at": "2026-11-21T12:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/Df_zlWTliis",
-   "kind": "юмор",
-   "text": "ТИПЫ ЛЮДЕЙ на прилёте в Дубай:\n\n1. Турист: стоит в ДЛИННОЙ ОЧЕРЕДИ и снимает табло\n2. Новичок: проверяет, точно ли в тел",
-   "views": 22,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1121-udivilo",
    "at": "2026-11-21T19:00+04:00",
@@ -577,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgfq-6CG_W2",
    "kind": "консультация",
    "text": "Непопулярное мнение: чтобы быть РЕЗИДЕНТОМ ОАЭ, не обязательно жить в Дубае круглый год.\n\nС Virtual Work условие простое",
-   "views": 23,
+   "views": 25,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -592,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DghR9-2GzDg",
    "kind": "юмор",
    "text": "СЛОВАРЬ ЖИТЕЛЯ ДУБАЯ:\n\n«Скоро буду» = уже стою в пробке\n«Зима» = +24 и плед на террасе\n«Давай на выходных» = где-то чере",
-   "views": 13,
+   "views": 16,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -607,14 +592,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgh-mYCFa8U",
    "kind": "вопрос",
    "text": "Дубайчане, на чём вы в Дубае ЭКОНОМИТЕ, а на чём НИКОГДА?\n\nОтвет одной строкой 👀",
-   "views": 63,
+   "views": 68,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 2,
-   "actions_per_1k": 31.7
+   "actions_per_1k": 29.4
   },
   {
    "slug": "t-1204-znakomstva",
@@ -622,38 +607,49 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgiPwu-GnYq",
    "kind": "знакомства",
    "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто чем занимается и ГДЕ РАБОТАЕТЕ, в офисе или на удалёнке?\n\nЯ начну: Алексей, с к",
-   "views": 19,
+   "views": 37,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 4,
-   "actions_per_1k": 210.5
+   "actions_per_1k": 108.1
+  },
+  {
+   "slug": "t-1205-stadii-domovoy-chat",
+   "at": "2026-12-05T12:31+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/Dgj2wpzm5tr",
+   "kind": "юмор",
+   "text": "СТАДИИ ЖИЗНИ В ДОМОВОМ ЧАТЕ в Дубае:\n\n1. Первая неделя: читаешь ВСЁ и даже здороваешься\n2. Месяц: выключил звук, но чита",
+   "views": 16,
+   "likes": 2,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 266,
-  "likes": 0,
-  "replies": 8,
+  "views": 205,
+  "likes": 2,
+  "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1967,
-  "likes": 8,
+  "views": 1531,
+  "likes": 10,
   "replies": 20,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-11-27",
-   "views": 497
-  },
   {
    "date": "2026-11-28",
    "views": 517
@@ -680,7 +676,11 @@
   },
   {
    "date": "2026-12-04",
-   "views": 144
+   "views": 157
+  },
+  {
+   "date": "2026-12-05",
+   "views": 48
   }
  ],
  "link_clicks_7d": [
@@ -708,32 +708,32 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 144,
+ "views_1d": 48,
  "link_clicks_7d_total": 2,
  "by_kind": {
-  "юмор": {
-   "posts": 14,
-   "views": 471,
-   "replies": 8,
-   "likes": 3,
-   "avg_views": 33.6,
-   "avg_replies": 0.57
-  },
   "вопрос": {
    "posts": 12,
-   "views": 674,
+   "views": 679,
    "replies": 16,
    "likes": 3,
-   "avg_views": 56.2,
+   "avg_views": 56.6,
    "avg_replies": 1.33
   },
   "консультация": {
    "posts": 12,
-   "views": 502,
+   "views": 504,
    "replies": 0,
    "likes": 1,
-   "avg_views": 41.8,
+   "avg_views": 42.0,
    "avg_replies": 0.0
+  },
+  "юмор": {
+   "posts": 14,
+   "views": 468,
+   "replies": 8,
+   "likes": 5,
+   "avg_views": 33.4,
+   "avg_replies": 0.57
   },
   "фото": {
    "posts": 2,
@@ -745,10 +745,10 @@
   },
   "знакомства": {
    "posts": 2,
-   "views": 85,
+   "views": 103,
    "replies": 10,
    "likes": 1,
-   "avg_views": 42.5,
+   "avg_views": 51.5,
    "avg_replies": 5.0
   }
  }
