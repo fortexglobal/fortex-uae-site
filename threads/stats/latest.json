@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-06T08:20+04:00",
+ "generated": "2026-12-06T16:25+04:00",
  "posts": [
-  {
-   "slug": "t-1122-kak-ponyat-davno",
-   "at": "2026-11-22T12:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DgCYYiqkWfb",
-   "kind": "юмор",
-   "text": "Как понять, что ты живёшь в Дубае ДАВНО:\n\n1. +24 называешь «свежо» и достаёшь КОФТУ\n2. «Пять минут пешком» для тебя уже ",
-   "views": 46,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1122-kvartira-proverka",
    "at": "2026-11-22T19:00+04:00",
@@ -592,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgj2wpzm5tr",
    "kind": "юмор",
    "text": "СТАДИИ ЖИЗНИ В ДОМОВОМ ЧАТЕ в Дубае:\n\n1. Первая неделя: читаешь ВСЁ и даже здороваешься\n2. Месяц: выключил звук, но чита",
-   "views": 25,
+   "views": 27,
    "likes": 2,
    "replies": 0,
    "reposts": 0,
@@ -607,7 +592,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgkjZCQEVWN",
    "kind": "фото",
    "text": "Дубайчане, ВАША ПЕРВАЯ МАШИНА в Дубае: купили, взяли в аренду помесячно или до сих пор НА ТАКСИ?\n\nНачну: смотреть машины",
-   "views": 14,
+   "views": 17,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -622,7 +607,22 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgk0jlsEVWn",
    "kind": "консультация",
    "text": "Как понять, что тебе пора делать EMIRATES ID:\n\n• Паспорт в кармане уже ПОТЁРТЫЙ от жары\n• На каждом входе снова спрашива",
-   "views": 14,
+   "views": 18,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1206-stadii-kondicioner",
+   "at": "2026-12-06T12:31+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DgmbjkZkb2K",
+   "kind": "юмор",
+   "text": "СТАДИИ ОТНОШЕНИЙ С КОНДИЦИОНЕРОМ в Дубае:\n\n1. Первая неделя: ставишь +18 и счастлив\n2. Месяц: замёрз в такси, когда на у",
+   "views": 34,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -634,15 +634,15 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 296,
-  "likes": 2,
-  "replies": 10,
+  "views": 185,
+  "likes": 0,
+  "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1622,
+  "views": 1151,
   "likes": 10,
   "replies": 30,
   "reposts": 0,
@@ -650,10 +650,6 @@
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-11-28",
-   "views": 517
-  },
   {
    "date": "2026-11-29",
    "views": 245
@@ -680,7 +676,11 @@
   },
   {
    "date": "2026-12-05",
-   "views": 139
+   "views": 141
+  },
+  {
+   "date": "2026-12-06",
+   "views": 44
   }
  ],
  "link_clicks_7d": [
@@ -708,32 +708,32 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 139,
+ "views_1d": 44,
  "link_clicks_7d_total": 4,
  "by_kind": {
-  "юмор": {
-   "posts": 14,
-   "views": 480,
-   "replies": 8,
-   "likes": 5,
-   "avg_views": 34.3,
-   "avg_replies": 0.57
-  },
   "фото": {
    "posts": 3,
-   "views": 138,
+   "views": 141,
    "replies": 2,
    "likes": 1,
-   "avg_views": 46.0,
+   "avg_views": 47.0,
    "avg_replies": 0.67
   },
   "консультация": {
    "posts": 12,
-   "views": 462,
+   "views": 466,
    "replies": 0,
    "likes": 1,
-   "avg_views": 38.5,
+   "avg_views": 38.8,
    "avg_replies": 0.0
+  },
+  "юмор": {
+   "posts": 14,
+   "views": 470,
+   "replies": 8,
+   "likes": 5,
+   "avg_views": 33.6,
+   "avg_replies": 0.57
   },
   "вопрос": {
    "posts": 11,
