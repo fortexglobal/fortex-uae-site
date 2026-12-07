@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T15:22+04:00",
+ "at": "2026-12-07T15:37+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -96,7 +96,9 @@
   "limited": true,
   "text": "Hello Alexey!\n\nI’m very sorry that you had to contact me. Unfortunately, some actions can trigger a harsh response from our anti-spam systems. If you think your account was limited by mistake, you can submit a complaint to our moderators.\n\nWhile the account is limited, you will not be able to send messages to people who do not have your number in their phone contacts or add them to groups and channels. Of course, when people contact you first, you can always reply to them."
  },
- "radar_errors": [],
+ "radar_errors": [
+  "2026-12-07T11:37:35+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-07 11:37:35,942 WARNING imap: HTTP Error 403: Forbidden"
+ ],
  "survival": {
   "checked": "29.10 19:06",
   "by_day": {
@@ -257,7 +259,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2288,
+  "lines": 2293,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
