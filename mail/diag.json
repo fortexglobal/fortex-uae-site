@@ -1,4 +1,4 @@
 {
- "at": "2026-12-07T16:58+04:00",
- "error": "IMAP: HTTP Error 403: Forbidden"
+ "at": "2026-12-07T17:04+04:00",
+ "error": "IMAP: Expecting value: line 1 column 1 (char 0)"
 }
