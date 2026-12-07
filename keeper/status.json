@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T11:30+04:00",
+ "at": "2026-12-07T11:46+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -191,6 +191,9 @@
   },
   "2026-12-03": {
    "напрямую": 1
+  },
+  "2026-12-07": {
+   "напрямую": 1
   }
  },
  "openrouter_key": {
@@ -254,7 +257,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2217,
+  "lines": 2223,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
