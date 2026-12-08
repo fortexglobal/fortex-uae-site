@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-08T08:22+04:00",
+ "generated": "2026-12-08T18:48+04:00",
  "posts": [
-  {
-   "slug": "t-1124-tipy-zal",
-   "at": "2026-11-24T12:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DgHh-WNm5lF",
-   "kind": "юмор",
-   "text": "ТИПЫ ЛЮДЕЙ в спортзале дубайского дома:\n\n1. Новичок: пришёл в 7 утра, а там уже ТРИ СТАРОЖИЛА\n2. Сосед: сначала селфи у ",
-   "views": 43,
-   "likes": 0,
-   "replies": 2,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 2,
-   "actions_per_1k": 46.5
-  },
   {
    "slug": "t-1124-deshevle",
    "at": "2026-11-24T19:00+04:00",
@@ -487,14 +472,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgiPwu-GnYq",
    "kind": "знакомства",
    "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто чем занимается и ГДЕ РАБОТАЕТЕ, в офисе или на удалёнке?\n\nЯ начну: Алексей, с к",
-   "views": 48,
+   "views": 49,
    "likes": 0,
    "replies": 7,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 7,
-   "actions_per_1k": 145.8
+   "actions_per_1k": 142.9
   },
   {
    "slug": "t-1205-stadii-domovoy-chat",
@@ -592,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgpAWpYljba",
    "kind": "юмор",
    "text": "ТИПЫ ЛЮДЕЙ в дубайской кофейне с ноутбуком:\n\n1. Турист: снимает ЛАТТЕ НА ФОНЕ БАШЕН\n2. Новичок: спрашивает пароль от вай",
-   "views": 18,
+   "views": 20,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -607,7 +592,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgps_bMFui2",
    "kind": "фото",
    "text": "Дубайчане, куда вы первым делом ведёте ГОСТЕЙ, которые прилетели в Дубай ВПЕРВЫЕ?\n\nОтвет ОДНИМ МЕСТОМ 👀",
-   "views": 11,
+   "views": 19,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -622,7 +607,22 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgp-KUWINfw",
    "kind": "консультация",
    "text": "Меня часто спрашивают: зачем EMIRATES ID, если есть туристическая симка и всё вроде работает?\n\n• Местный номер оформляеш",
-   "views": 29,
+   "views": 34,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1208-tipy-probezhka",
+   "at": "2026-12-08T12:31+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DgrlJnfldEH",
+   "kind": "юмор",
+   "text": "ТИПЫ ЛЮДЕЙ на пробежке в Дубае зимой:\n\n1. Турист: бежит В ПОЛДЕНЬ и не понимает, почему вокруг никого\n2. Новичок: купил ",
+   "views": 17,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -634,26 +634,22 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 257,
-  "likes": 1,
+  "views": 126,
+  "likes": 0,
   "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1119,
-  "likes": 9,
-  "replies": 28,
+  "views": 1004,
+  "likes": 6,
+  "replies": 24,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-11-30",
-   "views": 154
-  },
   {
    "date": "2026-12-01",
    "views": 161
@@ -680,7 +676,11 @@
   },
   {
    "date": "2026-12-07",
-   "views": 87
+   "views": 93
+  },
+  {
+   "date": "2026-12-08",
+   "views": 33
   }
  ],
  "link_clicks_7d": [
@@ -708,17 +708,9 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 87,
+ "views_1d": 33,
  "link_clicks_7d_total": 4,
  "by_kind": {
-  "юмор": {
-   "posts": 14,
-   "views": 470,
-   "replies": 8,
-   "likes": 5,
-   "avg_views": 33.6,
-   "avg_replies": 0.57
-  },
   "вопрос": {
    "posts": 11,
    "views": 579,
@@ -729,26 +721,34 @@
   },
   "консультация": {
    "posts": 12,
-   "views": 533,
+   "views": 538,
    "replies": 0,
    "likes": 1,
-   "avg_views": 44.4,
+   "avg_views": 44.8,
    "avg_replies": 0.0
+  },
+  "юмор": {
+   "posts": 14,
+   "views": 446,
+   "replies": 6,
+   "likes": 5,
+   "avg_views": 31.9,
+   "avg_replies": 0.43
   },
   "фото": {
    "posts": 3,
-   "views": 64,
+   "views": 72,
    "replies": 0,
    "likes": 2,
-   "avg_views": 21.3,
+   "avg_views": 24.0,
    "avg_replies": 0.0
   },
   "знакомства": {
    "posts": 2,
-   "views": 114,
+   "views": 115,
    "replies": 13,
    "likes": 1,
-   "avg_views": 57.0,
+   "avg_views": 57.5,
    "avg_replies": 6.5
   }
  }
