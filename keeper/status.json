@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T12:28+04:00",
+ "at": "2026-12-08T12:44+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -97,10 +97,6 @@
   "text": "Hello Alexey!\n\nI’m very sorry that you had to contact me. Unfortunately, some actions can trigger a harsh response from our anti-spam systems. If you think your account was limited by mistake, you can submit a complaint to our moderators.\n\nWhile the account is limited, you will not be able to send messages to people who do not have your number in their phone contacts or add them to groups and channels. Of course, when people contact you first, you can always reply to them."
  },
  "radar_errors": [
-  "2026-12-08T06:40:43+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 06:40:43,194 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-08T06:45:45+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 06:45:45,936 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-08T06:50:48+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 06:50:48,380 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-08T06:55:53+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 06:55:53,073 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-08T07:00:55+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 07:00:55,661 WARNING mail send sales@simtechdev.org: HTTP Error 403: Forbidden",
   "2026-12-08T07:00:58+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 07:00:58,196 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-08T07:06:02+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 07:06:02,734 WARNING imap: HTTP Error 403: Forbidden",
@@ -121,7 +117,11 @@
   "2026-12-08T08:11:49+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 08:11:49,091 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-08T08:16:51+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 08:16:51,986 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-08T08:21:54+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 08:21:54,509 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-08T08:26:58+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 08:26:58,854 WARNING imap: HTTP Error 403: Forbidden"
+  "2026-12-08T08:26:58+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 08:26:58,854 WARNING imap: HTTP Error 403: Forbidden",
+  "2026-12-08T08:32:01+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 08:32:01,644 WARNING mail send sales@simtechdev.org: HTTP Error 403: Forbidden",
+  "2026-12-08T08:32:04+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 08:32:04,080 WARNING imap: HTTP Error 403: Forbidden",
+  "2026-12-08T08:37:08+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 08:37:08,644 WARNING imap: HTTP Error 403: Forbidden",
+  "2026-12-08T08:42:11+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 08:42:11,318 WARNING imap: HTTP Error 403: Forbidden"
  ],
  "survival": {
   "checked": "29.10 19:06",
@@ -283,7 +283,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2591,
+  "lines": 2598,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
