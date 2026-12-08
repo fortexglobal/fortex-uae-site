@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-08",
+ "queries": [
+  "аренда Дубай",
+  "цены Дубай"
+ ],
+ "note": "Apify вернул 5 постов, по 'цены Дубай' пусто; большинство реклама аренды. Отобраны релевантные.",
+ "posts": [
+  {
+   "username": "jika_kanatbekova",
+   "followers": 799,
+   "url": "https://www.threads.com/@jika_kanatbekova/post/Dgm7YOLkTPz",
+   "gist": "Вопрос тем, кто вернулся домой из эмиграции: как себя чувствуете",
+   "technique": "личный вопрос к тем, кто прошёл тот же путь",
+   "format": "вопрос",
+   "length": 230,
+   "views": 35237,
+   "replies": 153
+  },
+  {
+   "username": "sergeysheps",
+   "followers": 146,
+   "url": "https://www.threads.com/@sergeysheps/post/Dgos5WWiExj",
+   "gist": "Советы для первой зимовки за границей, нумерованный список с юмором",
+   "technique": "практичный список с ироничным пунктом",
+   "format": "список",
+   "length": 480,
+   "views": 50764,
+   "replies": 42
+  },
+  {
+   "username": "vlasova.lz",
+   "followers": 329,
+   "url": "https://www.threads.com/@vlasova.lz/post/DghrRXHiBmf",
+   "gist": "Реклама студий: отдельной строкой 'можно без Emirates ID'",
+   "technique": "наблюдение: в аренде отсутствие Emirates ID это барьер, его снимают как выгоду",
+   "format": "объявление",
+   "length": 420,
+   "views": 145,
+   "replies": 0
+  }
+ ]
+}
