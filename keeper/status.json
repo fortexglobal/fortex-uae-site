@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T04:39+04:00",
+ "at": "2026-12-08T04:55+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -97,9 +97,6 @@
   "text": "Hello Alexey!\n\nI’m very sorry that you had to contact me. Unfortunately, some actions can trigger a harsh response from our anti-spam systems. If you think your account was limited by mistake, you can submit a complaint to our moderators.\n\nWhile the account is limited, you will not be able to send messages to people who do not have your number in their phone contacts or add them to groups and channels. Of course, when people contact you first, you can always reply to them."
  },
  "radar_errors": [
-  "2026-12-07T22:35:31+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-07 22:35:31,694 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-07T22:40:35+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-07 22:40:35,934 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-07T22:45:38+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-07 22:45:38,269 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-07T22:50:41+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-07 22:50:41,018 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-07T22:55:43+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-07 22:55:43,426 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-07T23:00:48+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-07 23:00:48,235 WARNING imap: HTTP Error 403: Forbidden",
@@ -121,7 +118,10 @@
   "2026-12-08T00:21:40+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 00:21:40,711 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-08T00:26:43+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 00:26:43,139 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-08T00:31:46+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 00:31:46,215 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-08T00:36:48+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 00:36:48,667 WARNING imap: HTTP Error 403: Forbidden"
+  "2026-12-08T00:36:48+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 00:36:48,667 WARNING imap: HTTP Error 403: Forbidden",
+  "2026-12-08T00:41:53+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 00:41:53,523 WARNING imap: HTTP Error 403: Forbidden",
+  "2026-12-08T00:46:55+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 00:46:55,951 WARNING imap: HTTP Error 403: Forbidden",
+  "2026-12-08T00:51:58+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1442768]: 2026-12-08 00:51:58,943 WARNING imap: HTTP Error 403: Forbidden"
  ],
  "survival": {
   "checked": "29.10 19:06",
@@ -283,7 +283,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2426,
+  "lines": 2428,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
