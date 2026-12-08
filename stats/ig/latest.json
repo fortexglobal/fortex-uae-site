@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T08:40+04:00",
+ "generated": "2026-12-08T18:15+04:00",
  "period": "последние 7 дней",
  "account": {
   "username": "ronin.dubai",
@@ -19,11 +19,6 @@
   }
  },
  "followers_history": [
-  {
-   "date": "2026-12-01",
-   "followers": 1,
-   "media": 22
-  },
   {
    "date": "2026-12-02",
    "followers": 1,
@@ -58,6 +53,11 @@
    "date": "2026-12-08",
    "followers": 1,
    "media": 22
+  },
+  {
+   "date": "2026-12-08",
+   "followers": 1,
+   "media": 22
   }
  ],
  "media": [
@@ -78,8 +78,8 @@
     "likes": 0,
     "comments": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6043,
-    "ig_reels_video_view_total_time": 18131
+    "ig_reels_avg_watch_time": 4919,
+    "ig_reels_video_view_total_time": 19676
    },
    "unavailable": [
     "profile_visits",
