@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T13:17Z",
+ "generated": "2026-12-08T04:50Z",
  "period": "последние 7 дней",
  "totals": {
-  "визиты": 38.0,
-  "посетители": 34.0,
-  "отказы_%": 34.21052632,
-  "время_на_сайте_сек": 93.07894737
+  "визиты": 43.0,
+  "посетители": 36.0,
+  "отказы_%": 37.20930233,
+  "время_на_сайте_сек": 111.44186047
  },
  "goals": {
   "Заявка с сайта": 0.0,
@@ -20,15 +20,22 @@
   {
    "name": "Direct traffic",
    "values": [
-    27.0,
-    24.0
+    29.0,
+    23.0
    ]
   },
   {
    "name": "Social network traffic",
    "values": [
-    8.0,
-    7.0
+    9.0,
+    8.0
+   ]
+  },
+  {
+   "name": "Link traffic",
+   "values": [
+    1.0,
+    1.0
    ]
   },
   {
@@ -43,8 +50,15 @@
   {
    "name": "Other social network: identified by tags",
    "values": [
-    6.0,
-    5.0
+    7.0,
+    6.0
+   ]
+  },
+  {
+   "name": "mail.zoho.com",
+   "values": [
+    1.0,
+    1.0
    ]
   },
   {
@@ -73,8 +87,8 @@
   {
    "name": "threads / None",
    "values": [
-    6.0,
-    5.0
+    7.0,
+    6.0
    ]
   },
   {
@@ -89,21 +103,21 @@
   {
    "name": "/ipoteka/",
    "values": [
-    19.0,
-    18.0
+    22.0,
+    21.0
    ]
   },
   {
    "name": "/",
    "values": [
-    12.0,
-    12.0
+    11.0,
+    11.0
    ]
   },
   {
    "name": "/lp/vw/",
    "values": [
-    4.0,
+    7.0,
     1.0
    ]
   },
@@ -146,6 +160,94 @@
   "Автоцель: отправка формы заявки"
  ],
  "yesterday": {
+  "totals": {
+   "визиты": 7.0,
+   "посетители": 5.0,
+   "отказы_%": 42.85714286,
+   "время_на_сайте_сек": 183.42857143
+  },
+  "goals": {
+   "Заявка с сайта": 0.0,
+   "Клик в Telegram": 0.0,
+   "Запись на звонок": 0.0,
+   "Автоцель: отправка формы": 0.0,
+   "Автоцель: переход в мессенджер": 0.0,
+   "Автоцель: переход в соц.сеть": 0.0,
+   "Автоцель: отправка формы заявки": 0.0
+  },
+  "sources": [
+   {
+    "name": "Direct traffic",
+    "values": [
+     4.0,
+     2.0
+    ]
+   },
+   {
+    "name": "Link traffic",
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Social network traffic",
+    "values": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "source_details": [
+   {
+    "name": "mail.zoho.com",
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "name": "Other social network: identified by tags",
+    "values": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "utm": [
+   {
+    "name": "threads / None",
+    "values": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "pages": [
+   {
+    "name": "/ipoteka/",
+    "values": [
+     3.0,
+     3.0
+    ]
+   },
+   {
+    "name": "/lp/vw/",
+    "values": [
+     3.0,
+     1.0
+    ]
+   },
+   {
+    "name": "/",
+    "values": [
+     1.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ "day_before": {
   "totals": {
    "визиты": 5.0,
    "посетители": 4.0,
@@ -196,80 +298,13 @@
    }
   ]
  },
- "day_before": {
-  "totals": {
-   "визиты": 2.0,
-   "посетители": 2.0,
-   "отказы_%": 50.0,
-   "время_на_сайте_сек": 7.5
-  },
-  "goals": {
-   "Заявка с сайта": 0.0,
-   "Клик в Telegram": 0.0,
-   "Запись на звонок": 0.0,
-   "Автоцель: отправка формы": 0.0,
-   "Автоцель: переход в мессенджер": 0.0,
-   "Автоцель: переход в соц.сеть": 0.0,
-   "Автоцель: отправка формы заявки": 0.0
-  },
-  "sources": [
-   {
-    "name": "Social network traffic",
-    "values": [
-     2.0,
-     2.0
-    ]
-   }
-  ],
-  "source_details": [
-   {
-    "name": "Facebook",
-    "values": [
-     1.0,
-     1.0
-    ]
-   },
-   {
-    "name": "Other social network: identified by tags",
-    "values": [
-     1.0,
-     1.0
-    ]
-   }
-  ],
-  "utm": [
-   {
-    "name": "threads / None",
-    "values": [
-     1.0,
-     1.0
-    ]
-   }
-  ],
-  "pages": [
-   {
-    "name": "/",
-    "values": [
-     1.0,
-     1.0
-    ]
-   },
-   {
-    "name": "/ipoteka/",
-    "values": [
-     1.0,
-     1.0
-    ]
-   }
-  ]
- },
- "date_yesterday": "2026-12-06",
+ "date_yesterday": "2026-12-07",
  "today": {
   "totals": {
-   "визиты": 5.0,
-   "посетители": 4.0,
-   "отказы_%": 40.0,
-   "время_на_сайте_сек": 253.8
+   "визиты": 1.0,
+   "посетители": 1.0,
+   "отказы_%": 0.0,
+   "время_на_сайте_сек": 16.0
   },
   "goals": {
    "Заявка с сайта": 0.0,
@@ -284,45 +319,16 @@
    {
     "name": "Direct traffic",
     "values": [
-     3.0,
-     2.0
-    ]
-   },
-   {
-    "name": "Link traffic",
-    "values": [
      1.0,
      1.0
     ]
    }
   ],
-  "source_details": [
-   {
-    "name": "mail.zoho.com",
-    "values": [
-     1.0,
-     1.0
-    ]
-   }
-  ],
+  "source_details": [],
   "utm": [],
   "pages": [
    {
     "name": "/ipoteka/",
-    "values": [
-     2.0,
-     2.0
-    ]
-   },
-   {
-    "name": "/lp/vw/",
-    "values": [
-     2.0,
-     1.0
-    ]
-   },
-   {
-    "name": "/",
     "values": [
      1.0,
      1.0
@@ -332,18 +338,18 @@
  },
  "audience": {
   "pixel_from": "2026-11-09",
-  "since_pixel": 293,
-  "d30": 302,
-  "d90": 439,
-  "d180": 439,
-  "ipoteka_30d": 78,
-  "ipoteka_since_pixel": 74,
-  "virtual_work_30d": 17,
-  "virtual_work_since_pixel": 15,
-  "gid_30d": 7,
+  "since_pixel": 295,
+  "d30": 301,
+  "d90": 441,
+  "d180": null,
+  "ipoteka_30d": null,
+  "ipoteka_since_pixel": null,
+  "virtual_work_30d": null,
+  "virtual_work_since_pixel": null,
+  "gid_30d": null,
   "gid_since_pixel": 7,
   "goal_users_30d:Заявка с сайта": 0,
-  "goal_users_30d:Клик в Telegram": 4,
+  "goal_users_30d:Клик в Telegram": 3,
   "goal_users_30d:Автоцель: отправка формы заявки": 2
  }
 }
