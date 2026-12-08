@@ -1,11 +1,11 @@
 {
- "enabled": true,
+ "enabled": false,
  "daily_limit": 25,
  "window": [
   10,
   17
  ],
- "note": "Рассылка с alexey@fortex-uae.com напрямую через Google (решение Александра 26.11). enabled включается после одобрения текстов и пароля приложения.",
+ "note": "Рассылка с alexey@fortex-uae.com напрямую через Google (решение Александра 26.11). enabled включается после одобрения текстов и пароля приложения. | 08.12 пауза: Google Workspace (alexey@fortex-uae.com) приостановлен из-за неоплаты, веб-хук отвечает 403.",
  "steps": {
   "IT": [
    {
