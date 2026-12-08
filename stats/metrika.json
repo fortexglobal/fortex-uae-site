@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:50Z",
+ "generated": "2026-12-08T14:21Z",
  "period": "последние 7 дней",
  "totals": {
   "визиты": 43.0,
@@ -301,10 +301,10 @@
  "date_yesterday": "2026-12-07",
  "today": {
   "totals": {
-   "визиты": 1.0,
-   "посетители": 1.0,
-   "отказы_%": 0.0,
-   "время_на_сайте_сек": 16.0
+   "визиты": 3.0,
+   "посетители": 2.0,
+   "отказы_%": 33.33333333,
+   "время_на_сайте_сек": 10.0
   },
   "goals": {
    "Заявка с сайта": 0.0,
@@ -319,14 +319,21 @@
    {
     "name": "Direct traffic",
     "values": [
-     1.0,
-     1.0
+     3.0,
+     2.0
     ]
    }
   ],
   "source_details": [],
   "utm": [],
   "pages": [
+   {
+    "name": "/lp/vw/",
+    "values": [
+     2.0,
+     1.0
+    ]
+   },
    {
     "name": "/ipoteka/",
     "values": [
@@ -341,12 +348,12 @@
   "since_pixel": 295,
   "d30": 301,
   "d90": 441,
-  "d180": null,
-  "ipoteka_30d": null,
-  "ipoteka_since_pixel": null,
-  "virtual_work_30d": null,
-  "virtual_work_since_pixel": null,
-  "gid_30d": null,
+  "d180": 441,
+  "ipoteka_30d": 78,
+  "ipoteka_since_pixel": 76,
+  "virtual_work_30d": 17,
+  "virtual_work_since_pixel": 15,
+  "gid_30d": 7,
   "gid_since_pixel": 7,
   "goal_users_30d:Заявка с сайта": 0,
   "goal_users_30d:Клик в Telegram": 3,
