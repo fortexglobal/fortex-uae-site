@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-09T18:55+04:00",
+ "generated": "2026-12-09T21:13+04:00",
  "posts": [
-  {
-   "slug": "t-1125-udalenka-vremya",
-   "at": "2026-11-25T19:00+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DgKzaAUFrWv",
-   "kind": "фото",
-   "text": "Дубайчане на удалёнке, вы живёте ПО ДУБАЙСКОМУ ВРЕМЕНИ или по времени своей команды?\n\nНачну: кофе по Дубаю, а в календар",
-   "views": 30,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1125-vw-prava",
    "at": "2026-11-25T21:30+04:00",
@@ -577,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgrlJnfldEH",
    "kind": "юмор",
    "text": "ТИПЫ ЛЮДЕЙ на пробежке в Дубае зимой:\n\n1. Турист: бежит В ПОЛДЕНЬ и не понимает, почему вокруг никого\n2. Новичок: купил ",
-   "views": 29,
+   "views": 30,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -592,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgsRyLrFvUH",
    "kind": "вопрос",
    "text": "Дубайчане, кто УЕЗЖАЛ из Дубая и потом ВЕРНУЛСЯ: что потянуло обратно?\n\nОтвет одним словом 👀",
-   "views": 33,
+   "views": 35,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -607,7 +592,22 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgsi80-FDnT",
    "kind": "консультация",
    "text": "Непопулярное мнение: машина в Дубае начинается НЕ С АВТОСАЛОНА, а с EMIRATES ID.\n\nПока ты на туристической визе, машина ",
-   "views": 30,
+   "views": 34,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1209-novyi-god",
+   "at": "2026-12-09T19:11+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/Dgu3slrlA5n",
+   "kind": "вопрос",
+   "text": "Дубайчане, НОВЫЙ ГОД встречаете в Дубае или летите ДОМОЙ?\n\nНачну: ОСТАЮСЬ, ёлка на +25 тоже традиция 👀",
+   "views": 13,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -619,7 +619,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 172,
+  "views": 197,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -627,7 +627,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 982,
+  "views": 1007,
   "likes": 6,
   "replies": 24,
   "reposts": 0,
@@ -665,7 +665,7 @@
   },
   {
    "date": "2026-12-09",
-   "views": 32
+   "views": 57
   }
  ],
  "link_clicks_7d": [
@@ -693,40 +693,32 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 32,
+ "views_1d": 57,
  "link_clicks_7d_total": 3,
  "by_kind": {
-  "фото": {
-   "posts": 3,
-   "views": 81,
-   "replies": 0,
-   "likes": 2,
-   "avg_views": 27.0,
-   "avg_replies": 0.0
-  },
   "консультация": {
    "posts": 12,
-   "views": 537,
+   "views": 541,
    "replies": 0,
    "likes": 1,
-   "avg_views": 44.8,
+   "avg_views": 45.1,
    "avg_replies": 0.0
   },
   "юмор": {
    "posts": 13,
-   "views": 422,
+   "views": 423,
    "replies": 6,
    "likes": 5,
    "avg_views": 32.5,
    "avg_replies": 0.46
   },
   "вопрос": {
-   "posts": 11,
-   "views": 547,
+   "posts": 12,
+   "views": 562,
    "replies": 10,
    "likes": 3,
-   "avg_views": 49.7,
-   "avg_replies": 0.91
+   "avg_views": 46.8,
+   "avg_replies": 0.83
   },
   "знакомства": {
    "posts": 2,
@@ -735,6 +727,14 @@
    "likes": 1,
    "avg_views": 57.5,
    "avg_replies": 6.5
+  },
+  "фото": {
+   "posts": 2,
+   "views": 51,
+   "replies": 0,
+   "likes": 1,
+   "avg_views": 25.5,
+   "avg_replies": 0.0
   }
  }
 }
