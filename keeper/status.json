@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T18:48+04:00",
+ "at": "2026-12-09T19:04+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -84,7 +84,7 @@
   "content.py": "28.10 12:23",
   "igdm.py": "26.11 15:27",
   "reactions.py": "24.10 22:02",
-  "newsfeed.py": "26.11 11:38",
+  "newsfeed.py": "09.12 18:53",
   "kb.md": "08.12 13:52",
   "server/radar.py": "23.11 18:46",
   "leadbot.py": "26.10 09:36",
@@ -97,7 +97,6 @@
   "text": "Hello Alexey!\n\nI’m very sorry that you had to contact me. Unfortunately, some actions can trigger a harsh response from our anti-spam systems. If you think your account was limited by mistake, you can submit a complaint to our moderators.\n\nWhile the account is limited, you will not be able to send messages to people who do not have your number in their phone contacts or add them to groups and channels. Of course, when people contact you first, you can always reply to them."
  },
  "radar_errors": [
-  "2026-12-09T12:42:49+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 12:42:49,405 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-09T12:47:52+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 12:47:52,457 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-09T12:52:55+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 12:52:55,084 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-09T12:57:59+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 12:57:59,982 WARNING imap: HTTP Error 403: Forbidden",
@@ -121,7 +120,8 @@
   "2026-12-09T14:29:04+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 14:29:04,046 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-09T14:34:07+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 14:34:07,119 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-09T14:39:12+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 14:39:12,626 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-09T14:44:15+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 14:44:15,308 WARNING imap: HTTP Error 403: Forbidden"
+  "2026-12-09T14:44:15+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 14:44:15,308 WARNING imap: HTTP Error 403: Forbidden",
+  "2026-12-09T14:49:18+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 14:49:18,563 WARNING imap: HTTP Error 403: Forbidden"
  ],
  "survival": {
   "checked": "29.10 19:06",
@@ -228,7 +228,7 @@
   "is_provisioning_key": false,
   "limit": 100,
   "limit_reset": null,
-  "limit_remaining": 55.27606305,
+  "limit_remaining": 55.23731085,
   "include_byok_in_limit": false,
   "budgets": [
    {
@@ -236,8 +236,8 @@
     "guardrail_id": null,
     "budget_id": null,
     "limit_usd": 100,
-    "spend_usd": 44.72393695,
-    "remaining_usd": 55.27606305,
+    "spend_usd": 44.76268915,
+    "remaining_usd": 55.23731085,
     "reset_interval": null,
     "resets_at": null,
     "include_byok": false
@@ -248,16 +248,16 @@
    "guardrail_id": null,
    "budget_id": null,
    "limit_usd": 100,
-   "spend_usd": 44.72393695,
-   "remaining_usd": 55.27606305,
+   "spend_usd": 44.76268915,
+   "remaining_usd": 55.23731085,
    "reset_interval": null,
    "resets_at": null,
    "include_byok": false
   },
-  "usage": 44.72393695,
-  "usage_daily": 0.00279,
-  "usage_weekly": 0.505108,
-  "usage_monthly": 1.0155072,
+  "usage": 44.76268915,
+  "usage_daily": 0.0415422,
+  "usage_weekly": 0.5438602,
+  "usage_monthly": 1.0542594,
   "byok_usage": 0,
   "byok_usage_daily": 0,
   "byok_usage_weekly": 0,
@@ -283,7 +283,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2643,
+  "lines": 2654,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
