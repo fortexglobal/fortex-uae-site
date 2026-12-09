@@ -339,7 +339,7 @@ def _imap_fetch(since_uid_list):
 
 
 async def mail_imap_tick():
-    if not mail_hook() or time.time() - MS["last_imap"] < 300:
+    if not mail_hook() or not (MS.get("queue") or {}).get("enabled") or time.time() - MS["last_imap"] < 300:
         return
     MS["last_imap"] = time.time()
     try:
