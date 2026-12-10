@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-09T21:13+04:00",
+ "generated": "2026-12-10T08:19+04:00",
  "posts": [
-  {
-   "slug": "t-1125-vw-prava",
-   "at": "2026-11-25T21:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DgLEkf6HYn3",
-   "kind": "консультация",
-   "text": "Что меняется в Дубае, когда у тебя есть EMIRATES ID:\n\n• Без него: паспорт с собой на каждом шагу. С ним показываешь ОДНУ",
-   "views": 53,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1126-tipy-lift",
    "at": "2026-11-26T12:30+04:00",
@@ -412,14 +397,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgiPwu-GnYq",
    "kind": "знакомства",
    "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто чем занимается и ГДЕ РАБОТАЕТЕ, в офисе или на удалёнке?\n\nЯ начну: Алексей, с к",
-   "views": 49,
+   "views": 50,
    "likes": 0,
    "replies": 7,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 7,
-   "actions_per_1k": 142.9
+   "actions_per_1k": 140.0
   },
   {
    "slug": "t-1205-stadii-domovoy-chat",
@@ -577,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgsRyLrFvUH",
    "kind": "вопрос",
    "text": "Дубайчане, кто УЕЗЖАЛ из Дубая и потом ВЕРНУЛСЯ: что потянуло обратно?\n\nОтвет одним словом 👀",
-   "views": 35,
+   "views": 36,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -592,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgsi80-FDnT",
    "kind": "консультация",
    "text": "Непопулярное мнение: машина в Дубае начинается НЕ С АВТОСАЛОНА, а с EMIRATES ID.\n\nПока ты на туристической визе, машина ",
-   "views": 34,
+   "views": 37,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -607,7 +592,37 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgu3slrlA5n",
    "kind": "вопрос",
    "text": "Дубайчане, НОВЫЙ ГОД встречаете в Дубае или летите ДОМОЙ?\n\nНачну: ОСТАЮСЬ, ёлка на +25 тоже традиция 👀",
-   "views": 13,
+   "views": 19,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1209-vw-semya-sponsor",
+   "at": "2026-12-09T21:31+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DgvHuDNG-3T",
+   "kind": "консультация",
+   "text": "Переезд в Дубай С СЕМЬЁЙ обычно начинается не со школы и не с района, а с вопроса: КТО БУДЕТ СПОНСОРОМ.\n\nС Virtual Work ",
+   "views": 43,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1209-stadii-kvartira",
+   "at": "2026-12-09T23:31+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DgvVc7CGG0S",
+   "kind": "юмор",
+   "text": "СТАДИИ ПОИСКА КВАРТИРЫ в Дубае:\n\n1. «Посмотрю пять вариантов и выберу»\n2. Двадцатый просмотр, риелтор уже знает, КАКОЙ К",
+   "views": 12,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -619,7 +634,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 197,
+  "views": 273,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -627,7 +642,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1007,
+  "views": 1083,
   "likes": 6,
   "replies": 24,
   "reposts": 0,
@@ -665,7 +680,7 @@
   },
   {
    "date": "2026-12-09",
-   "views": 57
+   "views": 133
   }
  ],
  "link_clicks_7d": [
@@ -677,7 +692,7 @@
    "description": "The number of times users clicked on a link",
    "link_total_values": [
     {
-     "value": 3,
+     "value": 4,
      "link_url": "http://fortex-uae.com/virtual-work"
     },
     {
@@ -693,39 +708,39 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 57,
- "link_clicks_7d_total": 3,
+ "views_1d": 133,
+ "link_clicks_7d_total": 4,
  "by_kind": {
-  "консультация": {
-   "posts": 12,
-   "views": 541,
-   "replies": 0,
-   "likes": 1,
-   "avg_views": 45.1,
-   "avg_replies": 0.0
-  },
   "юмор": {
-   "posts": 13,
-   "views": 423,
+   "posts": 14,
+   "views": 435,
    "replies": 6,
    "likes": 5,
-   "avg_views": 32.5,
-   "avg_replies": 0.46
+   "avg_views": 31.1,
+   "avg_replies": 0.43
   },
   "вопрос": {
    "posts": 12,
-   "views": 562,
+   "views": 569,
    "replies": 10,
    "likes": 3,
-   "avg_views": 46.8,
+   "avg_views": 47.4,
    "avg_replies": 0.83
+  },
+  "консультация": {
+   "posts": 12,
+   "views": 534,
+   "replies": 0,
+   "likes": 1,
+   "avg_views": 44.5,
+   "avg_replies": 0.0
   },
   "знакомства": {
    "posts": 2,
-   "views": 115,
+   "views": 116,
    "replies": 13,
    "likes": 1,
-   "avg_views": 57.5,
+   "avg_views": 58.0,
    "avg_replies": 6.5
   },
   "фото": {
