@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T13:39+04:00",
+ "at": "2026-12-10T13:54+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -68,7 +68,7 @@
    "Traceback (most recent call last):\n  File \"/opt/keeper/keeper.py\", line 416, in step\n    fn()\n  File \"/opt/keeper/keeper.py\", line 481, in push_status\n    raise RuntimeError(f\"status push {code}: {str(r)[:200]}\")\nRuntimeError: status push 422: {\"message\":\"Invalid request.\\n\\n\\\"sha\\\" wasn't supplied.\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"422\"}\n"
   ]
  ],
- "openrouter_left": 9.82,
+ "openrouter_left": 9.78,
  "apify_left": null,
  "alerts": {
   "llm": "26.10 21:11"
@@ -85,7 +85,7 @@
   "igdm.py": "26.11 15:27",
   "reactions.py": "24.10 22:02",
   "newsfeed.py": "09.12 18:53",
-  "kb.md": "08.12 13:52",
+  "kb.md": "10.12 13:47",
   "server/radar.py": "23.11 18:46",
   "leadbot.py": "26.10 09:36",
   "habibi.py": "18.11 21:06",
@@ -232,7 +232,7 @@
   "is_provisioning_key": false,
   "limit": 100,
   "limit_reset": null,
-  "limit_remaining": 54.82500885,
+  "limit_remaining": 54.78625335,
   "include_byok_in_limit": false,
   "budgets": [
    {
@@ -240,8 +240,8 @@
     "guardrail_id": null,
     "budget_id": null,
     "limit_usd": 100,
-    "spend_usd": 45.17499115,
-    "remaining_usd": 54.82500885,
+    "spend_usd": 45.21374665,
+    "remaining_usd": 54.78625335,
     "reset_interval": null,
     "resets_at": null,
     "include_byok": false
@@ -252,16 +252,16 @@
    "guardrail_id": null,
    "budget_id": null,
    "limit_usd": 100,
-   "spend_usd": 45.17499115,
-   "remaining_usd": 54.82500885,
+   "spend_usd": 45.21374665,
+   "remaining_usd": 54.78625335,
    "reset_interval": null,
    "resets_at": null,
    "include_byok": false
   },
-  "usage": 45.17499115,
-  "usage_daily": 0.082158,
-  "usage_weekly": 0.9561622,
-  "usage_monthly": 1.4665614,
+  "usage": 45.21374665,
+  "usage_daily": 0.1209135,
+  "usage_weekly": 0.9949177,
+  "usage_monthly": 1.5053169,
   "byok_usage": 0,
   "byok_usage_daily": 0,
   "byok_usage_weekly": 0,
@@ -287,7 +287,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2314,
+  "lines": 2326,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
