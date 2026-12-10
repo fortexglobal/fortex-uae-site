@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:40Z",
+ "generated": "2026-12-10T18:04Z",
  "period": "последние 7 дней",
  "totals": {
   "визиты": 42.0,
@@ -245,10 +245,10 @@
  "date_yesterday": "2026-12-09",
  "today": {
   "totals": {
-   "визиты": 2.0,
-   "посетители": 2.0,
+   "визиты": 6.0,
+   "посетители": 4.0,
    "отказы_%": 50.0,
-   "время_на_сайте_сек": 50.5
+   "время_на_сайте_сек": 41.5
   },
   "goals": {
    "Заявка с сайта": 0.0,
@@ -263,16 +263,53 @@
    {
     "name": "Direct traffic",
     "values": [
-     2.0,
+     4.0,
      2.0
+    ]
+   },
+   {
+    "name": "Recommendation system traffic",
+    "values": [
+     1.0,
+     1.0
     ]
    }
   ],
-  "source_details": [],
-  "utm": [],
+  "source_details": [
+   {
+    "name": "Yandex Zen",
+    "values": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "utm": [
+   {
+    "name": "telegram / channel",
+    "values": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
   "pages": [
    {
     "name": "/lp/vw/",
+    "values": [
+     3.0,
+     1.0
+    ]
+   },
+   {
+    "name": "/",
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "name": "/articles/chto-takoe-asp-e-invoicing-oae/",
     "values": [
      1.0,
      1.0
@@ -289,10 +326,10 @@
  },
  "audience": {
   "pixel_from": "2026-11-09",
-  "since_pixel": 301,
-  "d30": 295,
-  "d90": 447,
-  "d180": 447,
+  "since_pixel": 303,
+  "d30": 297,
+  "d90": 449,
+  "d180": 449,
   "ipoteka_30d": 78,
   "ipoteka_since_pixel": 79,
   "virtual_work_30d": 16,
