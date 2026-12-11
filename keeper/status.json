@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T16:44+04:00",
+ "at": "2026-12-11T17:00+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -97,9 +97,6 @@
   "text": "Hello Alexey!\n\nI’m very sorry that you had to contact me. Unfortunately, some actions can trigger a harsh response from our anti-spam systems. If you think your account was limited by mistake, you can submit a complaint to our moderators.\n\nWhile the account is limited, you will not be able to send messages to people who do not have your number in their phone contacts or add them to groups and channels. Of course, when people contact you first, you can always reply to them."
  },
  "radar_errors": [
-  "2026-12-09T12:47:52+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 12:47:52,457 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-09T12:52:55+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 12:52:55,084 WARNING imap: HTTP Error 403: Forbidden",
-  "2026-12-09T12:57:59+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 12:57:59,982 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-09T13:03:02+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 13:03:02,872 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-09T13:08:06+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 13:08:06,353 WARNING imap: HTTP Error 403: Forbidden",
   "2026-12-09T13:13:09+00:00 ubuntu-s-1vcpu-1gb-fra1 python[1507270]: 2026-12-09 13:13:09,236 WARNING imap: HTTP Error 403: Forbidden",
