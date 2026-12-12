@@ -8,7 +8,12 @@ export default async (req) => {
   const task = clip(form.get("task"), 1500), page = clip(form.get("page"), 200), src = clip(form.get("src"), 200);
   if (!name || !tg) return new Response("Заполните имя и Telegram", { status: 400 });
   const handle = tg.startsWith("@") ? tg.slice(1) : (/^[A-Za-z0-9_]{5,}$/.test(tg) ? tg : "");
-  const text = `🔥 Заявка с сайта fortex-uae.com\n\nИмя: ${name}\nTelegram: ${tg}${handle ? `\nhttps://t.me/${handle}` : ""}\nЗадача: ${task || "не указана"}\nСтраница: ${page || "/"}\nИсточник: ${src || "не определён"}`;
+  // 12.12: ссылки кликабельные: страница полным адресом, телефон ссылками на Telegram и WhatsApp
+  const digits = tg.replace(/[^0-9]/g, "");
+  const phone = !handle && digits.length >= 9 ? digits : "";
+  const pageUrl = "https://fortex-uae.com" + (page.startsWith("/") ? page : "/" + page);
+  const contact = handle ? `\nhttps://t.me/${handle}` : phone ? `\nTelegram: https://t.me/+${phone}\nWhatsApp: https://wa.me/${phone}` : "";
+  const text = `🔥 Заявка с сайта fortex-uae.com\n\nИмя: ${name}\nКонтакт: ${tg}${contact}\nЗадача: ${task || "не указана"}\nСтраница: ${pageUrl}\nИсточник: ${src || "не определён"}`;
   const r = await fetch(`https://api.telegram.org/bot${process.env.BOT_TOKEN}/sendMessage`, {
     method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ chat_id: process.env.CHAT_ID, text, disable_web_page_preview: true }),
