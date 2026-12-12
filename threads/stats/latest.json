@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T23:59+04:00",
+ "generated": "2026-12-12T08:19+04:00",
  "posts": [
   {
    "slug": "t-1128-tipy-plyazh",
@@ -517,7 +517,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgvHuDNG-3T",
    "kind": "консультация",
    "text": "Переезд в Дубай С СЕМЬЁЙ обычно начинается не со школы и не с района, а с вопроса: КТО БУДЕТ СПОНСОРОМ.\n\nС Virtual Work ",
-   "views": 66,
+   "views": 68,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -547,7 +547,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgwuqp6mwuY",
    "kind": "юмор",
    "text": "Как понять по телефону, что ты ДАВНО в Дубае:\n\n1. Навигатор знает дорогу, но ты ЕДЕШЬ ПО-СВОЕМУ\n2. Половина чатов про до",
-   "views": 32,
+   "views": 33,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -562,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgxbTXlISP7",
    "kind": "вопрос",
    "text": "Дубайчане, какую ВЕЩЬ ИЗ ДОМА вы зря привезли в Дубай?\n\nНачну: ЗИМНЮЮ КУРТКУ, висит в шкафу третий год 👀",
-   "views": 39,
+   "views": 40,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgxsd0Rmhq-",
    "kind": "консультация",
    "text": "Криптобиржа и российский паспорт, коротко:\n\n• Без Emirates ID верификация часто упирается в ПАСПОРТ\n• С Emirates ID ты Р",
-   "views": 24,
+   "views": 25,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -592,7 +592,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgzTduHnBO_",
    "kind": "юмор",
    "text": "Дубайский чек-лист перед выходом из дома:\n\n• Телефон\n• Ключи от машины\n• EMIRATES ID, паспорт давно ЛЕЖИТ В ЯЩИКЕ\n• ТОЛС",
-   "views": 37,
+   "views": 38,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -607,7 +607,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg0AH5DlhtE",
    "kind": "вопрос",
    "text": "Дубайчане, СКОЛЬКО МИНУТ у вас занимает дорога на работу?\n\nОтвет цифрой, удалёнщики честно пишут «0» 👀",
-   "views": 14,
+   "views": 16,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -622,7 +622,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg0RQdwlnQx",
    "kind": "знакомства",
    "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто вы, чем занимаетесь и чем можете быть ПОЛЕЗНЫ другим в Дубае?\n\nЯ начну: Алексей",
-   "views": 15,
+   "views": 17,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -634,7 +634,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 263,
+  "views": 274,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -642,7 +642,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1105,
+  "views": 1116,
   "likes": 3,
   "replies": 10,
   "reposts": 0,
@@ -680,7 +680,7 @@
   },
   {
    "date": "2026-12-11",
-   "views": 128
+   "views": 139
   }
  ],
  "link_clicks_7d": [
@@ -708,39 +708,39 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 128,
+ "views_1d": 139,
  "link_clicks_7d_total": 3,
  "by_kind": {
   "юмор": {
    "posts": 14,
-   "views": 461,
+   "views": 463,
    "replies": 4,
    "likes": 4,
-   "avg_views": 32.9,
+   "avg_views": 33.1,
    "avg_replies": 0.29
   },
   "вопрос": {
    "posts": 12,
-   "views": 520,
+   "views": 523,
    "replies": 8,
    "likes": 2,
-   "avg_views": 43.3,
+   "avg_views": 43.6,
    "avg_replies": 0.67
   },
   "консультация": {
    "posts": 12,
-   "views": 545,
+   "views": 548,
    "replies": 0,
    "likes": 1,
-   "avg_views": 45.4,
+   "avg_views": 45.7,
    "avg_replies": 0.0
   },
   "знакомства": {
    "posts": 2,
-   "views": 65,
+   "views": 67,
    "replies": 7,
    "likes": 0,
-   "avg_views": 32.5,
+   "avg_views": 33.5,
    "avg_replies": 3.5
   },
   "фото": {
