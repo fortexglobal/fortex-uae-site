@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:48+04:00",
+ "generated": "2026-12-13T08:19+04:00",
  "posts": [
   {
    "slug": "t-1129-stadii-vyhodnyh",
@@ -457,7 +457,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgu3slrlA5n",
    "kind": "вопрос",
    "text": "Дубайчане, НОВЫЙ ГОД встречаете в Дубае или летите ДОМОЙ?\n\nНачну: ОСТАЮСЬ, ёлка на +25 тоже традиция 👀",
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -532,7 +532,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dgxsd0Rmhq-",
    "kind": "консультация",
    "text": "Криптобиржа и российский паспорт, коротко:\n\n• Без Emirates ID верификация часто упирается в ПАСПОРТ\n• С Emirates ID ты Р",
-   "views": 28,
+   "views": 29,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -547,7 +547,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgzTduHnBO_",
    "kind": "юмор",
    "text": "Дубайский чек-лист перед выходом из дома:\n\n• Телефон\n• Ключи от машины\n• EMIRATES ID, паспорт давно ЛЕЖИТ В ЯЩИКЕ\n• ТОЛС",
-   "views": 48,
+   "views": 50,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -562,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg0AH5DlhtE",
    "kind": "вопрос",
    "text": "Дубайчане, СКОЛЬКО МИНУТ у вас занимает дорога на работу?\n\nОтвет цифрой, удалёнщики честно пишут «0» 👀",
-   "views": 27,
+   "views": 35,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg0RQdwlnQx",
    "kind": "знакомства",
    "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто вы, чем занимаетесь и чем можете быть ПОЛЕЗНЫ другим в Дубае?\n\nЯ начну: Алексей",
-   "views": 34,
+   "views": 43,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -589,7 +589,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 266,
+  "views": 299,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -597,7 +597,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1086,
+  "views": 1119,
   "likes": 1,
   "replies": 0,
   "reposts": 0,
@@ -635,7 +635,7 @@
   },
   {
    "date": "2026-12-12",
-   "views": 114
+   "views": 147
   }
  ],
  "link_clicks_7d": [
@@ -663,39 +663,39 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 114,
+ "views_1d": 147,
  "link_clicks_7d_total": 3,
  "by_kind": {
   "юмор": {
    "posts": 13,
-   "views": 447,
+   "views": 449,
    "replies": 4,
    "likes": 4,
-   "avg_views": 34.4,
+   "avg_views": 34.5,
    "avg_replies": 0.31
   },
   "вопрос": {
    "posts": 11,
-   "views": 499,
+   "views": 508,
    "replies": 8,
    "likes": 2,
-   "avg_views": 45.4,
+   "avg_views": 46.2,
    "avg_replies": 0.73
   },
   "консультация": {
    "posts": 11,
-   "views": 518,
+   "views": 519,
    "replies": 0,
    "likes": 1,
-   "avg_views": 47.1,
+   "avg_views": 47.2,
    "avg_replies": 0.0
   },
   "знакомства": {
    "posts": 2,
-   "views": 85,
+   "views": 94,
    "replies": 7,
    "likes": 0,
-   "avg_views": 42.5,
+   "avg_views": 47.0,
    "avg_replies": 3.5
   },
   "фото": {
