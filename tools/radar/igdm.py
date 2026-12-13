@@ -477,6 +477,33 @@ async def tell(cid, text, is_html=False, resume_btn=False):
     return m
 
 
+def bot_questions(cv):
+    """Вопросы, которые Алексей уже задавал в этом диалоге (13.12: не спрашивать одно и то же дважды)."""
+    out = []
+    for h in cv["history"]:
+        if h["role"] == "bot":
+            out += [q.strip() for q in re.findall(r"[^.!?)\n]*\?", h.get("text", "")) if len(q.strip()) > 6]
+    return out
+
+
+def _norm_q(q):
+    return re.sub(r"[^а-яёa-z0-9 ]", "", q.lower()).strip()
+
+
+def repeated_q(text, asked):
+    """Вопрос из нового ответа, который по смыслу уже задавали (похожесть формулировки), или None."""
+    import difflib
+    old = [_norm_q(a) for a in asked]
+    for q in re.findall(r"[^.!?)\n]*\?", text):
+        n = _norm_q(q)
+        if len(n) < 6:
+            continue
+        for o in old:
+            if n == o or (len(o) >= 10 and (o in n or n in o)) or difflib.SequenceMatcher(None, n, o).ratio() > 0.62:
+                return q.strip()
+    return None
+
+
 def last_ts(cv, role):
     return max([h.get("ts", 0) for h in cv["history"] if h["role"] == role] or [0])
 
@@ -649,6 +676,8 @@ async def reply_to(cid):
 async def _reply_to(cid):
     cv = S["convs"][cid]
     cv["next_at"] = 0
+    if last_ts(cv, "bot") >= last_ts(cv, "user") > 0:  # 13.12: на последнее сообщение клиента уже ответили, второй ответ не шлём
+        return
     # в живой переписке время считаем от сообщения клиента, иначе от начала ответа
     t0 = cv.get("last_user_ts", time.time()) if cv.get("fast") else time.time()
     is_tg = str(cv.get("uid", "")).startswith("tg:")
@@ -707,6 +736,14 @@ async def _reply_to(cid):
         extra += ("\n\nМы не знаем, откуда клиент о нас узнал. В этом сообщении, если это к месту (не в разгар важного вопроса), "
                   "между делом один раз спроси, где он нас нашёл («Кстати, подскажите, где вы нас нашли?»). Больше этот вопрос не задавай.")
         cv["asked_src"] = time.time()
+    asked = bot_questions(cv)
+    if asked:
+        extra += ("\n\nВопросы, которые ты УЖЕ задавал в этом диалоге (не задавай их снова ни дословно, ни другими словами; "
+                  "ответ клиента ищи в переписке и опирайся на него):\n" + "\n".join("- " + q for q in asked[-12:]))
+    extra += ("\n\nСТРОГО (13.12): пиши только от себя, никогда не пиши ответ за клиента и не отвечай на свой же вопрос. "
+              "Не переспрашивай то, что клиент уже сказал. Если клиент ответил коротко, принимай ответ и двигайся дальше. "
+              "Если клиент прощается, говорит «спасибо, дорого», раздражён или пишет, что ты бот или ИИ: одна короткая вежливая фраза "
+              "без вопроса (например «Понял, спасибо! Если будет актуально, пишите») и action \"close\".")
     size = pick_length(cv)
     extra += ("\n\nОбращение: вы уже на «ты», продолжай на «ты»." if cv.get("ty") else
               "\n\nОбращение: пока на «вы»" + (" (на «ты» уже предлагали, больше не предлагай, если клиент сам не перешёл)." if cv.get("ty_offered") else
@@ -734,6 +771,20 @@ async def _reply_to(cid):
         res = await llm(SYSTEM + kb(), f"Клиент: @{cv.get('username')}\nПереписка:\n{transcript(cv)}{kb_ref(recent_text(cv))}{extra}\n\n"
                                        f"Твой вариант «{res['reply']}» только обещает ответ. Дай сам ответ сейчас: {LENGTHS['detail']}.\n"
                                        f"Напиши следующее сообщение клиенту.") or res
+    if res and res.get("reply") and asked:
+        rq = repeated_q(res["reply"], asked)
+        if rq:
+            res2 = await llm(SYSTEM + kb(), f"Клиент: @{cv.get('username')}\nПереписка:\n{transcript(cv)}{kb_ref(recent_text(cv))}{extra}\n\n"
+                                            f"В твоём варианте «{res['reply']}» повторяется вопрос, который ты уже задавал: «{rq}». "
+                                            f"Клиент на него уже ответил или не хочет отвечать. Напиши ответ без этого вопроса, опираясь на то, что клиент уже сказал.\n"
+                                            f"Напиши следующее сообщение клиенту.")
+            if res2 and res2.get("reply") and not repeated_q(res2["reply"], asked):
+                res = res2
+            else:  # всё равно повтор: вырезаем повторный вопрос, если без него ничего не остаётся, молчим
+                cut = res["reply"].replace(rq, "").strip()
+                res["reply"] = cut if len(re.sub(r"\W", "", cut)) > 8 else ""
+    if last_ts(cv, "bot") >= last_ts(cv, "user") > 0:  # пока думали, ответ уже ушёл другим путём
+        res = None
     already = 0.0
     if typing:  # индикатор «печатает» шёл, пока думали: дальше его ведёт tg_human, а уже «напечатанное» время вычитаем
         try:
