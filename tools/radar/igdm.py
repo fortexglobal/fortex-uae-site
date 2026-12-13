@@ -1163,6 +1163,8 @@ async def command(ev):
     load_if_needed()
     parts = ev.raw_text.split()
     a = parts[1].lower() if len(parts) > 1 else ""
+    if a in ("dialogs", "dialog", "диалог", "диалоги", "chat"):
+        return await send_dialogs(ev, " ".join(["/dialogs"] + parts[2:]))
     if a in ("on", "off"):
         S["enabled"] = a == "on"
     elif a == "test":
