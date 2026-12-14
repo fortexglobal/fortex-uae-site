@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:19+04:00",
+ "generated": "2026-12-14T08:20+04:00",
  "posts": [
   {
    "slug": "t-1130-stadii-koshelka",
@@ -588,18 +588,11 @@
   }
  ],
  "errors": [
-  "account_7d: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"ArZVbBpc6mjHrGaNygYvVyO\"}}",
-  "views_by_day: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AEeIGCDe9pJry6SmjojEjXK\"}}",
-  "clicks: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AIx6zpoXU7_vxpdJKWCHECJ\"}}"
+  "account_1d: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AmCs5gQSWGcPMByDvil0VV6\"}}",
+  "account_7d: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AYmDw9C0pfiq5pa1Yv6ucEC\"}}",
+  "views_by_day: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AvFk4gEnVU_V7k32e2_XhNG\"}}",
+  "clicks: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AxxAa80sAFeZs9h-utWCpwB\"}}"
  ],
- "account_1d": {
-  "views": 295,
-  "likes": 1,
-  "replies": 2,
-  "reposts": 0,
-  "quotes": 0,
-  "followers_count": 6
- },
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
  "views_1d": null,
