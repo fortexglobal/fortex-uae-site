@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:34Z",
+ "generated": "2026-12-14T19:07Z",
  "cols": [
   "визиты",
   "посетители",
@@ -11,7 +11,7 @@
    "name": "Direct traffic",
    "v": [
     116.0,
-    64.0,
+    65.0,
     38.8,
     116.9
    ]
@@ -28,8 +28,8 @@
   {
    "name": "Recommendation system traffic",
    "v": [
-    71.0,
-    71.0,
+    56.0,
+    56.0,
     100.0,
     0.0
    ]
@@ -60,6 +60,15 @@
     100.0,
     0.0
    ]
+  },
+  {
+   "name": "Search engine traffic",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    16.0
+   ]
   }
  ],
  "engine": [
@@ -75,8 +84,8 @@
   {
    "name": "Yandex Zen",
    "v": [
-    71.0,
-    71.0,
+    56.0,
+    56.0,
     100.0,
     0.0
    ]
@@ -125,6 +134,15 @@
     100.0,
     0.0
    ]
+  },
+  {
+   "name": "Google",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    16.0
+   ]
   }
  ],
  "utm": [
@@ -140,8 +158,8 @@
   {
    "name": "telegram / None / channel",
    "v": [
-    46.0,
-    46.0,
+    31.0,
+    31.0,
     100.0,
     0.0
    ]
@@ -209,15 +227,6 @@
     20.0,
     15.0,
     13.3
-   ]
-  },
-  {
-   "name": "https://dzen.ru/media/id/6ad91fc01796c105c296d0fd/6af727cb5e7abc68b012d2e2",
-   "v": [
-    15.0,
-    15.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -356,6 +365,15 @@
    ]
   },
   {
+   "name": "https://google.com/",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    16.0
+   ]
+  },
+  {
    "name": "https://mail.zoho.com/",
    "v": [
     1.0,
@@ -378,8 +396,8 @@
   {
    "name": "dzen.ru",
    "v": [
-    71.0,
-    71.0,
+    56.0,
+    56.0,
     100.0,
     0.0
    ]
@@ -430,6 +448,15 @@
    ]
   },
   {
+   "name": "google.com",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    16.0
+   ]
+  },
+  {
    "name": "mail.zoho.com",
    "v": [
     1.0,
@@ -443,10 +470,10 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    52.0,
-    41.0,
-    53.8,
-    95.9
+    53.0,
+    42.0,
+    54.7,
+    94.1
    ]
   },
   {
@@ -465,15 +492,6 @@
     22.0,
     36.4,
     12.2
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/articles/skolko-nuzhno-zarabatyvat-dlya-ipoteki-v-oae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6af727cb5e7abc68b012d2e2",
-   "v": [
-    15.0,
-    15.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -729,12 +747,12 @@
    ]
   },
   {
-   "name": "https://fortex-uae.com/articles/skolko-nuzhno-zarabatyvat-dlya-ipoteki-v-oae/",
+   "name": "https://fortex-uae.com/articles/virtual-work-v-dubae-emirates-id/",
    "v": [
     1.0,
     1.0,
-    100.0,
-    0.0
+    0.0,
+    16.0
    ]
   },
   {
@@ -979,25 +997,34 @@
     100.0,
     0.0
    ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSat32r9OC0s8WtGYJBJiKfhJOPeIGFkaWQBqzkdAXwviHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp1lgzdvrYVw5NU-4KQGDd64jDIQ6RDqJtb_jxzmsgTpZchOcjN2As_GxMGev_aem_rhiIR126F7zMdeNIctI3RQ&utm_id=120252594724350776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
   }
  ],
  "country_city": [
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    139.0,
+    138.0,
     118.0,
-    66.9,
-    21.7
+    66.7,
+    21.9
    ]
   },
   {
    "name": "Russia / None",
    "v": [
-    72.0,
-    72.0,
-    98.6,
-    3.3
+    57.0,
+    57.0,
+    98.2,
+    4.2
    ]
   },
   {
@@ -1030,10 +1057,10 @@
   {
    "name": "Russia / Moscow",
    "v": [
+    8.0,
     7.0,
-    6.0,
-    28.6,
-    26.1
+    25.0,
+    24.9
    ]
   },
   {
@@ -1244,6 +1271,15 @@
    ]
   },
   {
+   "name": "Poland / Krakow",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "Poland / Warsaw",
    "v": [
     1.0,
@@ -1332,15 +1368,6 @@
     0.0,
     14.0
    ]
-  },
-  {
-   "name": "United Kingdom / None",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
   }
  ],
  "source_city": [
@@ -1356,8 +1383,8 @@
   {
    "name": "Recommendation system traffic / None",
    "v": [
-    71.0,
-    71.0,
+    56.0,
+    56.0,
     100.0,
     0.0
    ]
@@ -1365,10 +1392,10 @@
   {
    "name": "Direct traffic / Dubai",
    "v": [
-    48.0,
+    47.0,
     31.0,
-    39.6,
-    54.6
+    38.3,
+    55.7
    ]
   },
   {
@@ -1516,6 +1543,15 @@
    ]
   },
   {
+   "name": "Direct traffic / Krakow",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "Direct traffic / Milan",
    "v": [
     1.0,
@@ -1594,6 +1630,15 @@
     1.0,
     100.0,
     0.0
+   ]
+  },
+  {
+   "name": "Search engine traffic / Moscow",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    16.0
    ]
   },
   {
@@ -1685,43 +1730,16 @@
     100.0,
     0.0
    ]
-  },
-  {
-   "name": "Social network traffic / Bacolod",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    30.0
-   ]
-  },
-  {
-   "name": "Social network traffic / Berlin",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    15.0
-   ]
   }
  ],
  "device": [
   {
    "name": "Smartphones / Mobile Safari",
    "v": [
-    137.0,
+    136.0,
     85.0,
-    46.7,
-    104.8
-   ]
-  },
-  {
-   "name": "PC / Google Chrome",
-   "v": [
-    88.0,
-    88.0,
-    93.2,
-    4.0
+    46.3,
+    105.6
    ]
   },
   {
@@ -1731,6 +1749,15 @@
     75.0,
     83.3,
     8.1
+   ]
+  },
+  {
+   "name": "PC / Google Chrome",
+   "v": [
+    75.0,
+    75.0,
+    90.7,
+    4.9
    ]
   },
   {
@@ -1841,15 +1868,6 @@
     18.0,
     16.7,
     13.2
-   ]
-  },
-  {
-   "name": "2026-11-13 / Recommendation system traffic",
-   "v": [
-    15.0,
-    15.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -2168,15 +2186,6 @@
    ]
   },
   {
-   "name": "2026-11-13 / Direct traffic",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
    "name": "2026-11-15 / None",
    "v": [
     1.0,
@@ -2454,25 +2463,43 @@
     0.0,
     15.0
    ]
+  },
+  {
+   "name": "2026-12-14 / Direct traffic",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "2026-12-14 / Search engine traffic",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    16.0
+   ]
   }
  ],
  "new_vs_return": [
   {
    "name": "New users",
    "v": [
-    275.0,
-    275.0,
-    73.1,
-    14.9
+    262.0,
+    262.0,
+    71.4,
+    15.7
    ]
   },
   {
    "name": "Returning users",
    "v": [
-    58.0,
+    57.0,
     8.0,
-    34.5,
-    210.2
+    33.3,
+    213.9
    ]
   }
  ]
