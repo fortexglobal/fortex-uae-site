@@ -718,7 +718,8 @@
   "at": "2026-12-13T20:15+04:00"
  },
  "a-1214-novaya-kofeynya": {
-  "error": "500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AIQoevH2p9xcVah_06JVLwt\"}}",
-  "at": "2026-12-14T10:06+04:00"
+  "id": "18142925917651208",
+  "url": "https://www.threads.com/@aleks___ruso/post/Dg6yg2UjRAY",
+  "at": "2026-12-14T10:16+04:00"
  }
 }
