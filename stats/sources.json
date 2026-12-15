@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T04:41Z",
+ "generated": "2026-12-15T23:00Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,19 +10,19 @@
   {
    "name": "Direct traffic",
    "v": [
-    114.0,
+    111.0,
     65.0,
-    39.5,
-    115.4
+    39.6,
+    102.9
    ]
   },
   {
    "name": "Ad traffic",
    "v": [
-    92.0,
     90.0,
-    90.2,
-    1.7
+    89.0,
+    90.0,
+    1.8
    ]
   },
   {
@@ -37,10 +37,10 @@
   {
    "name": "Social network traffic",
    "v": [
-    38.0,
-    36.0,
-    18.4,
-    66.7
+    20.0,
+    18.0,
+    20.0,
+    114.8
    ]
   },
   {
@@ -75,10 +75,10 @@
   {
    "name": "Instagram",
    "v": [
-    92.0,
     90.0,
-    90.2,
-    1.7
+    89.0,
+    90.0,
+    1.8
    ]
   },
   {
@@ -91,21 +91,21 @@
    ]
   },
   {
-   "name": "Facebook",
+   "name": "Other social network: identified by tags",
    "v": [
-    21.0,
-    21.0,
-    19.0,
-    12.7
+    13.0,
+    11.0,
+    15.4,
+    169.7
    ]
   },
   {
-   "name": "Other social network: identified by tags",
+   "name": "Facebook",
    "v": [
-    14.0,
-    12.0,
-    14.3,
-    158.6
+    4.0,
+    4.0,
+    25.0,
+    11.2
    ]
   },
   {
@@ -167,19 +167,19 @@
   {
    "name": "ig / paid / 120252594724350776",
    "v": [
-    26.0,
-    25.0,
-    92.3,
+    24.0,
+    24.0,
+    91.7,
     1.2
    ]
   },
   {
    "name": "threads / social / None",
    "v": [
-    14.0,
-    12.0,
-    14.3,
-    158.6
+    13.0,
+    11.0,
+    15.4,
+    169.7
    ]
   },
   {
@@ -205,10 +205,10 @@
   {
    "name": "https://instagram.com/",
    "v": [
-    75.0,
+    74.0,
     73.0,
-    88.0,
-    2.1
+    87.8,
+    2.2
    ]
   },
   {
@@ -218,15 +218,6 @@
     26.0,
     100.0,
     0.0
-   ]
-  },
-  {
-   "name": "http://m.facebook.com",
-   "v": [
-    20.0,
-    20.0,
-    15.0,
-    13.3
    ]
   },
   {
@@ -241,10 +232,10 @@
   {
    "name": "https://l.threads.com/",
    "v": [
-    10.0,
     9.0,
-    10.0,
-    54.9
+    8.0,
+    11.1,
+    59.3
    ]
   },
   {
@@ -254,6 +245,15 @@
     8.0,
     100.0,
     0.0
+   ]
+  },
+  {
+   "name": "http://m.facebook.com",
+   "v": [
+    4.0,
+    4.0,
+    25.0,
+    11.2
    ]
   },
   {
@@ -281,15 +281,6 @@
     2.0,
     50.0,
     14.5
-   ]
-  },
-  {
-   "name": "http://m.facebook.com/",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -356,15 +347,6 @@
    ]
   },
   {
-   "name": "https://facebook.com/",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
    "name": "https://google.com/",
    "v": [
     1.0,
@@ -387,10 +369,10 @@
   {
    "name": "instagram.com",
    "v": [
-    75.0,
+    74.0,
     73.0,
-    88.0,
-    2.1
+    87.8,
+    2.2
    ]
   },
   {
@@ -403,21 +385,21 @@
    ]
   },
   {
-   "name": "m.facebook.com",
+   "name": "l.threads.com",
    "v": [
-    21.0,
-    21.0,
-    19.0,
-    12.7
+    9.0,
+    8.0,
+    11.1,
+    59.3
    ]
   },
   {
-   "name": "l.threads.com",
+   "name": "m.facebook.com",
    "v": [
-    10.0,
-    9.0,
-    10.0,
-    54.9
+    4.0,
+    4.0,
+    25.0,
+    11.2
    ]
   },
   {
@@ -436,15 +418,6 @@
     2.0,
     50.0,
     14.5
-   ]
-  },
-  {
-   "name": "facebook.com",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -470,28 +443,28 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    50.0,
-    41.0,
-    58.0,
-    91.1
+    47.0,
+    39.0,
+    57.4,
+    66.2
    ]
   },
   {
    "name": "https://fortex-uae.com/lp/vw/",
    "v": [
-    37.0,
+    36.0,
     1.0,
-    27.0,
-    205.9
+    27.8,
+    210.8
    ]
   },
   {
    "name": "https://fortex-uae.com/ipoteka/",
    "v": [
-    22.0,
-    22.0,
-    36.4,
-    12.2
+    23.0,
+    23.0,
+    34.8,
+    20.9
    ]
   },
   {
@@ -506,10 +479,10 @@
   {
    "name": "https://fortex-uae.com/lp/ipoteka/",
    "v": [
-    11.0,
-    11.0,
-    72.7,
-    47.9
+    10.0,
+    10.0,
+    80.0,
+    5.1
    ]
   },
   {
@@ -765,15 +738,6 @@
    ]
   },
   {
-   "name": "https://fortex-uae.com/ipoteka/?fbclid=ZgZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZBAxNTQ2MzA2NTA5MjExNDYxAEOoxhcBynMPqThVd1jE3CIyS-qm6XkSIC8O4rpqB-V_wPh5Ju37ouxP8cvWgNVmVgQ_aem_obqXXod_PHTZdoU_UOTW4w",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    15.0
-   ]
-  },
-  {
    "name": "https://fortex-uae.com/ipoteka/?fbclid=ZgZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZBAzNDE5NjI4MzA1MDI1OTE3AEOoxhcBJ2VsxbH1sSzb2RYCZ2yaRAvlJnmqHGFKCKcA4KcjwIRr1R8FkoRL9t2SI8Y_aem_XDR7OAmHkdFZqRlOncsJJA",
    "v": [
     1.0,
@@ -792,79 +756,7 @@
    ]
   },
   {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-VleKjHQ6aX9idfET-gNlG8vqpUAP-grPOLvkt5eiRi2ixjmEvZPNxkJkhww_aem_yWJKAHgwnzHvY5dqMQrIpA",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    14.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8RuOmzhpPOwglaDkyK2vuC39I7-HJ6uCR0aQyFOx2wupyAIGxN3ohaOMJxjg_aem_xCUGxVGQsJOn90PCHyUjXA",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    12.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8smbrsBpL2GIOS2Nbp4HYlfFzhWXyZ5IZph3fsyDaRT-nGa9OCM2AoQfyyDQ_aem_l1weEvwk3-8e-HQjAsgIRg",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    15.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9b9qXrSvofJBUSelWZsbekgRh0z3uM4W1rfEIVeGI6iRRcbGhIB6mVc7gKLA_aem_Y1S8WYA60fA_sAEe76SI2w",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    14.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9seTNqmWxw9VR-4ZOAfBNF_1pwGYXfhl13o2qT_Mryx_iieURj8P6QDAwO5Q_aem_5NCvvqk_aUv0TpWpEvvY6g",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    14.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_oi0_0G5Z6XXHYuYTiwDB2yBuj5qhISPHcdKmxnwijk-yl17l-H-ml3S_Zbw_aem_U9HMpg8S1jpHLR9rcuW5FQ",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    16.0
-   ]
-  },
-  {
    "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmFkaWQBqzkZD4nj-HNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp10et9V0Zzbg3vmkV0n7UnrhDEZovVdbX4SPthI76p--FqgJFsg_OypDJOSf_aem_RhuCYM1ilLf77i36Ki6b5Q&utm_id=120252594724350776",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmFkaWQBqzkZD4nj-HNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp1YxSFY2u7T7SrkNk_DFovkypGNE2vheJ4TRSAeohk09aST6KDxyKsT6XiSR_aem_f3cFgW339mZ1Ysjws_01Tg&utm_id=120252594724350776",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmFkaWQBqzkZD4x8CHNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp1ngjdWV0Jew7zv7udc-nPrLrT3Ai2Aei1uRgrg7k-EbKEqo9of_s5o5ryTE_aem_t_RrBj51rVdQ-u5cEtWZ2A&utm_id=120252594724350776",
    "v": [
     1.0,
     1.0,
@@ -1006,16 +898,97 @@
     100.0,
     0.0
    ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSctP5mQjg4O7sDBZszpP3wZjFI0wmFkaWQBqzki6z85-HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp_60tOVdvA8aP_zhK22cLdd4yJuBy7HzwHPWgpzxsl2BuG52wNMzcRzSuH_q_aem_OZKerHDPgnhsA1ba_QW0hw&utm_id=120252594724350776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUScxgg33SMEXd5Rn-_UjmLTQ3rowQ2FkaWQBqzki6z85-HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpwSSt--xcsNO4WFmp9Cy61fc8yDcVYuAuwGnE5BAWpygnT1Mgtf_Yjg9ZSVa_aem_3rALI_fkzP7Oz9xZgBtuug&utm_id=120252594724350776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSdj1qLCll4599YJsL8CWfwuGjp1CGFkaWQBqzki6zyh6HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp5Cdi7YDw9aNV9mDvkGbSRnppTzsOcaAx6U5DcVDxrFV4BiGQFjlIGYNUO-I_aem_LrG491EfzYklMgP4X5tBhg&utm_id=120252594724350776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSeTBS7ecRJ5OAzr3xU1zw3f56WRYGFkaWQBqzki6z85-HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp8Uk4sbWYaeqrCeXeCQVsNTIxSW27O1TKlYxdCtrolKoWX8sQbHAMOWtU4Qc_aem_0FDmPW91eNuTOLKzhk6neQ&utm_id=120252594724350776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSeYxACLNjCDGGMr_Z8eJ5YhabJANmFkaWQBqzki6zyh6HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9ULsz0j50vubEVgdbCpAJ_d_3jV8eQiZMLomqjFGKZqCPfxxad9UoMCJev7_aem_u7ylrnNqvnFV9hvdkCn4Yw&utm_id=120252594724350776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSf4efuNYjmDuAD8x3pTrxxBCIrTAWFkaWQBqzki6z85-HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpznSpb3wFtA1RzjYZ4psdfWyDWoQMokkV4pqX2Hvaks13osZ1Xpy6uL-eyUO_aem_lm5DV8dIgcH0AwbMfiFXFA&utm_id=120252594724350776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSfspOnH0o47EbH-wsdCUSEDdFpz32FkaWQBqzki6z85-HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp-6sMuGZrkWrQETtpok8KwJWCBNBHl7EFdXTg3PrkqVUoeWLPXEOhc2jatps_aem_9xhz94Y3CSlPDfAPqvFgpw&utm_id=120252594724350776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/ipoteka/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmZkaWQWUSfxtwNui7AM63Pvqs4L621kkJlRaWFkaWQBqzki6z85-HNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2OEF4yuO7i2vGS_WMhXH9rOpGDGEHCuHgsGdEtBiQ-zQcPFgqSmDWS66UDo_aem_t0VjXWf7bnh183S0rk6RvQ&utm_id=120252594724350776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/lp/vw/?fbclid=PAZXh0bgNhZW0BMABwZG9mAmFkaWQBqzkZFFkfSHNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp-5aELVZ-F17RRBKz1vbb_3G35K0hkVOfaHjmvRCGDVcMBHe1I3WFOtTfltr_aem_QqGdnl6ALGLBP9jywEqEXQ&utm_id=120252594854050776",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
   }
  ],
  "country_city": [
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    136.0,
-    117.0,
-    67.6,
-    19.2
+    133.0,
+    115.0,
+    67.7,
+    19.5
    ]
   },
   {
@@ -1030,46 +1003,46 @@
   {
    "name": "United Arab Emirates / Abu Dhabi",
    "v": [
-    26.0,
-    9.0,
-    42.3,
-    272.7
+    24.0,
+    8.0,
+    41.7,
+    294.1
    ]
   },
   {
    "name": "United Arab Emirates / Sharjah",
    "v": [
-    21.0,
+    19.0,
     6.0,
-    42.9,
-    204.4
-   ]
-  },
-  {
-   "name": "Ireland / None",
-   "v": [
-    19.0,
-    19.0,
-    15.8,
-    13.2
+    47.4,
+    124.9
    ]
   },
   {
    "name": "Russia / Moscow",
    "v": [
-    8.0,
-    8.0,
-    25.0,
-    26.8
+    7.0,
+    7.0,
+    14.3,
+    30.6
    ]
   },
   {
    "name": "United States / None",
    "v": [
-    6.0,
-    6.0,
-    83.3,
-    2.7
+    5.0,
+    5.0,
+    80.0,
+    42.4
+   ]
+  },
+  {
+   "name": "Ireland / None",
+   "v": [
+    4.0,
+    4.0,
+    25.0,
+    11.2
    ]
   },
   {
@@ -1374,10 +1347,10 @@
   {
    "name": "Ad traffic / Dubai",
    "v": [
-    75.0,
     73.0,
-    89.3,
-    1.9
+    72.0,
+    89.0,
+    2.0
    ]
   },
   {
@@ -1399,57 +1372,57 @@
    ]
   },
   {
-   "name": "Social network traffic / None",
-   "v": [
-    23.0,
-    23.0,
-    17.4,
-    51.3
-   ]
-  },
-  {
    "name": "Direct traffic / Abu Dhabi",
    "v": [
-    18.0,
+    17.0,
     1.0,
-    16.7,
-    393.8
-   ]
-  },
-  {
-   "name": "Direct traffic / Sharjah",
-   "v": [
-    16.0,
-    1.0,
-    31.2,
-    201.7
+    17.6,
+    415.2
    ]
   },
   {
    "name": "Direct traffic / None",
    "v": [
-    13.0,
-    13.0,
-    69.2,
-    22.1
+    14.0,
+    14.0,
+    64.3,
+    35.6
+   ]
+  },
+  {
+   "name": "Direct traffic / Sharjah",
+   "v": [
+    14.0,
+    1.0,
+    35.7,
+    93.4
    ]
   },
   {
    "name": "Social network traffic / Dubai",
    "v": [
-    9.0,
-    7.0,
-    11.1,
-    25.4
+    8.0,
+    6.0,
+    12.5,
+    26.8
    ]
   },
   {
    "name": "Direct traffic / Moscow",
    "v": [
-    7.0,
-    7.0,
-    28.6,
-    28.3
+    6.0,
+    6.0,
+    16.7,
+    33.0
+   ]
+  },
+  {
+   "name": "Social network traffic / None",
+   "v": [
+    6.0,
+    6.0,
+    16.7,
+    159.5
    ]
   },
   {
@@ -1736,19 +1709,10 @@
   {
    "name": "Smartphones / Mobile Safari",
    "v": [
-    134.0,
-    85.0,
-    47.0,
-    104.1
-   ]
-  },
-  {
-   "name": "Smartphones / Android Browser",
-   "v": [
-    78.0,
-    75.0,
-    83.3,
-    8.1
+    125.0,
+    79.0,
+    48.8,
+    97.1
    ]
   },
   {
@@ -1761,12 +1725,21 @@
    ]
   },
   {
+   "name": "Smartphones / Android Browser",
+   "v": [
+    76.0,
+    74.0,
+    82.9,
+    8.3
+   ]
+  },
+  {
    "name": "Smartphones / Chrome Mobile",
    "v": [
-    19.0,
-    19.0,
-    26.3,
-    38.3
+    6.0,
+    6.0,
+    33.3,
+    94.3
    ]
   },
   {
@@ -1859,15 +1832,6 @@
     21.0,
     76.2,
     4.0
-   ]
-  },
-  {
-   "name": "2026-11-15 / Social network traffic",
-   "v": [
-    18.0,
-    18.0,
-    16.7,
-    13.2
    ]
   },
   {
@@ -1979,15 +1943,6 @@
    ]
   },
   {
-   "name": "2026-11-15 / Direct traffic",
-   "v": [
-    4.0,
-    2.0,
-    25.0,
-    487.2
-   ]
-  },
-  {
    "name": "2026-11-18 / Social network traffic",
    "v": [
     4.0,
@@ -2066,15 +2021,6 @@
     1.0,
     66.7,
     535.3
-   ]
-  },
-  {
-   "name": "2026-11-15 / Ad traffic",
-   "v": [
-    2.0,
-    2.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -2177,12 +2123,12 @@
    ]
   },
   {
-   "name": "2026-11-15 / None",
+   "name": "2026-12-15 / Direct traffic",
    "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
+    2.0,
+    2.0,
+    0.0,
+    121.0
    ]
   },
   {
@@ -2472,34 +2418,25 @@
     0.0,
     16.0
    ]
-  },
-  {
-   "name": "2026-12-15 / Direct traffic",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    30.0
-   ]
   }
  ],
  "new_vs_return": [
   {
    "name": "New users",
    "v": [
-    260.0,
-    260.0,
-    71.9,
-    14.3
+    240.0,
+    240.0,
+    75.4,
+    15.3
    ]
   },
   {
    "name": "Returning users",
    "v": [
-    57.0,
-    8.0,
-    33.3,
-    213.9
+    53.0,
+    7.0,
+    34.0,
+    193.2
    ]
   }
  ]
