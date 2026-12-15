@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T23:55+04:00",
+ "generated": "2026-12-15T08:19+04:00",
  "posts": [
   {
    "slug": "t-1201-tipy-taksi",
@@ -562,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg7ue16lFHG",
    "kind": "фото",
    "text": "Дубайчане, где вы ТРЕНИРУЕТЕСЬ зимой: зал, пляж, парк или ДИВАН?\n\nНачну: беговая дорожка С ВИДОМ НА ЯХТЫ, иначе не бежит",
-   "views": 22,
+   "views": 25,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg7_pqgo5qD",
    "kind": "консультация",
    "text": "Меня часто спрашивают: СКОЛЬКО ДНЕЙ нужно провести в Дубае, чтобы получить Emirates ID?\n\nС фастрэком так:\n• Медосмотр и ",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -589,7 +589,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 259,
+  "views": 264,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -597,7 +597,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1075,
+  "views": 1080,
   "likes": 1,
   "replies": 2,
   "reposts": 0,
@@ -635,7 +635,7 @@
   },
   {
    "date": "2026-12-14",
-   "views": 111
+   "views": 116
   }
  ],
  "link_clicks_7d": [
@@ -663,7 +663,7 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 111,
+ "views_1d": 116,
  "link_clicks_7d_total": 1,
  "by_kind": {
   "юмор": {
@@ -684,10 +684,10 @@
   },
   "консультация": {
    "posts": 11,
-   "views": 448,
+   "views": 449,
    "replies": 0,
    "likes": 1,
-   "avg_views": 40.7,
+   "avg_views": 40.8,
    "avg_replies": 0.0
   },
   "знакомства": {
@@ -700,10 +700,10 @@
   },
   "фото": {
    "posts": 3,
-   "views": 77,
+   "views": 80,
    "replies": 0,
    "likes": 1,
-   "avg_views": 25.7,
+   "avg_views": 26.7,
    "avg_replies": 0.0
   }
  }
