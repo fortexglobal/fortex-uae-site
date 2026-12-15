@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T10:43+04:00",
+ "at": "2026-12-15T10:59+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -74,7 +74,7 @@
    "Traceback (most recent call last):\n  File \"/opt/keeper/keeper.py\", line 416, in step\n    fn()\n  File \"/opt/keeper/keeper.py\", line 481, in push_status\n    raise RuntimeError(f\"status push {code}: {str(r)[:200]}\")\nRuntimeError: status push 422: {\"message\":\"Invalid request.\\n\\n\\\"sha\\\" wasn't supplied.\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"422\"}\n"
   ]
  ],
- "openrouter_left": 9.09,
+ "openrouter_left": 9.05,
  "apify_left": null,
  "alerts": {
   "llm": "26.10 21:11"
@@ -219,7 +219,7 @@
   "is_provisioning_key": false,
   "limit": 100,
   "limit_reset": null,
-  "limit_remaining": 54.05805375,
+  "limit_remaining": 54.05464875,
   "include_byok_in_limit": false,
   "budgets": [
    {
@@ -227,8 +227,8 @@
     "guardrail_id": null,
     "budget_id": null,
     "limit_usd": 100,
-    "spend_usd": 45.94194625,
-    "remaining_usd": 54.05805375,
+    "spend_usd": 45.94535125,
+    "remaining_usd": 54.05464875,
     "reset_interval": null,
     "resets_at": null,
     "include_byok": false
@@ -239,16 +239,16 @@
    "guardrail_id": null,
    "budget_id": null,
    "limit_usd": 100,
-   "spend_usd": 45.94194625,
-   "remaining_usd": 54.05805375,
+   "spend_usd": 45.94535125,
+   "remaining_usd": 54.05464875,
    "reset_interval": null,
    "resets_at": null,
    "include_byok": false
   },
-  "usage": 45.94194625,
-  "usage_daily": 0.1992012,
-  "usage_weekly": 0.5965475,
-  "usage_monthly": 2.2335165,
+  "usage": 45.94535125,
+  "usage_daily": 0.2026062,
+  "usage_weekly": 0.5999525,
+  "usage_monthly": 2.2369215,
   "byok_usage": 0,
   "byok_usage_daily": 0,
   "byok_usage_weekly": 0,
@@ -274,7 +274,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2240,
+  "lines": 2242,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
