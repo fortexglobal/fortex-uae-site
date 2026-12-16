@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-16",
+ "queries": [
+  "жизнь в Дубае",
+  "Emirates ID"
+ ],
+ "note": "Apify вернул 40 постов, по-русски про Дубай отобрано 9, реклама и нерелевантное убраны. Лучше всего идут короткие вопросы с просьбой о совете.",
+ "posts": [
+  {
+   "username": "marisha_viardo",
+   "followers": 67,
+   "url": "https://www.threads.com/@marisha_viardo/post/Dg1nFO8iPcI",
+   "gist": "Вопрос к вернувшимся из эмиграции: какие ощущения",
+   "technique": "открытый вопрос в одну строку к людям с общим опытом",
+   "format": "вопрос",
+   "length": 58,
+   "views": 262583,
+   "replies": 691
+  },
+  {
+   "username": "esmiradxb",
+   "followers": 278,
+   "url": "https://www.threads.com/@esmiradxb/post/Dg_FrFNDeZN",
+   "gist": "Где в Дубае сдавать анализы: адекватные цены и умелые руки",
+   "technique": "просьба о бытовом совете с двумя критериями, второй смешной",
+   "format": "вопрос",
+   "length": 110,
+   "views": 1801,
+   "replies": 25
+  },
+  {
+   "username": "pavel_estovo",
+   "followers": 11,
+   "url": "https://www.threads.com/@pavel_estovo/post/Dg94_ZUmI7R",
+   "gist": "Пародия на историю успеха в крипте с домом в Дубае",
+   "technique": "хвастовство, а в конце признание, что всё неправда",
+   "format": "история",
+   "length": 370,
+   "views": 2136,
+   "replies": 26
+  },
+  {
+   "username": "aleks___ruso",
+   "followers": 1748,
+   "url": "https://www.threads.com/@aleks___ruso/post/Dgu415mlRL0",
+   "gist": "Какую дубайскую привычку увезёте с собой (аккаунт Александра, тему не берём)",
+   "technique": "свой пример и вопрос",
+   "format": "вопрос",
+   "length": 170,
+   "views": 422,
+   "replies": 10
+  },
+  {
+   "username": "nastya_pokrovskaya0107",
+   "followers": 94,
+   "url": "https://www.threads.com/@nastya_pokrovskaya0107/post/Dg-pFk1DRUf",
+   "gist": "Как знакомятся в Дубае для души",
+   "technique": "вопрос обеим сторонам",
+   "format": "вопрос",
+   "length": 120,
+   "views": 882,
+   "replies": 5
+  },
+  {
+   "username": "juuuls.apenova",
+   "followers": 789,
+   "url": "https://www.threads.com/@juuuls.apenova/post/Dg-1s1jhYrG",
+   "gist": "Просьба посоветовать заведения в Дубае",
+   "technique": "просьба о совете в одну строку",
+   "format": "вопрос",
+   "length": 50,
+   "views": 541,
+   "replies": 5
+  },
+  {
+   "username": "denishive",
+   "followers": 141,
+   "url": "https://www.threads.com/@denishive/post/Dg-GM-nkcqm",
+   "gist": "Что в Дубае клялись не делать, а теперь делаете каждую неделю",
+   "technique": "вопрос и три узнаваемых примера",
+   "format": "вопрос",
+   "length": 190,
+   "views": 573,
+   "replies": 3
+  },
+  {
+   "username": "la_evgeniia_light",
+   "followers": 50,
+   "url": "https://www.threads.com/@la_evgeniia_light/post/Dg4IvX2jaBe",
+   "gist": "Сравнение жизни после возвращения с Дубаем",
+   "technique": "эмоциональная личная история",
+   "format": "история",
+   "length": 420,
+   "views": 1295,
+   "replies": 1
+  },
+  {
+   "username": "gone_with_the_childbook",
+   "followers": 656,
+   "url": "https://www.threads.com/@gone_with_the_childbook/post/DgxHtnxjfak",
+   "gist": "С Emirates ID открывается электронная библиотека Maktaba в приложении Libby",
+   "technique": "малоизвестная польза Emirates ID по шагам",
+   "format": "список",
+   "length": 330,
+   "views": 305,
+   "replies": 0
+  }
+ ]
+}
