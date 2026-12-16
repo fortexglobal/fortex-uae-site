@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:41+04:00",
+ "generated": "2026-12-16T08:20+04:00",
  "posts": [
   {
    "slug": "t-1202-kak-ponyat-dekabr",
@@ -532,7 +532,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg7_pqgo5qD",
    "kind": "консультация",
    "text": "Меня часто спрашивают: СКОЛЬКО ДНЕЙ нужно провести в Дубае, чтобы получить Emirates ID?\n\nС фастрэком так:\n• Медосмотр и ",
-   "views": 20,
+   "views": 22,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -547,7 +547,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg9mpLHFuEG",
    "kind": "юмор",
    "text": "СТАДИИ НОВОГОДНЕГО НАСТРОЕНИЯ в Дубае:\n\n1. «Какой праздник, люди в бассейне»\n2. Повесил ГИРЛЯНДУ на балкон, рядом с конд",
-   "views": 31,
+   "views": 34,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -562,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg-TR93FJzx",
    "kind": "вопрос",
    "text": "Дубайчане, вы до сих пор в той ПРОФЕССИИ, с которой приехали, или Дубай ВСЁ ПОМЕНЯЛ?\n\nОтвет в двух словах: КЕМ БЫЛИ и кт",
-   "views": 47,
+   "views": 50,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,19 +577,19 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dg-kcMgoL8M",
    "kind": "консультация",
    "text": "Аренда в Дубае БЕЗ EMIRATES ID и с ним:\n\n• Без него: живёшь помесячно, чемодан всегда наготове\n• С ним: снимаешь НА ГОД ",
-   "views": 31,
+   "views": 34,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 2,
-   "actions_per_1k": 64.5
+   "actions_per_1k": 58.8
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 255,
+  "views": 275,
   "likes": 1,
   "replies": 2,
   "reposts": 0,
@@ -597,7 +597,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1126,
+  "views": 1146,
   "likes": 2,
   "replies": 4,
   "reposts": 0,
@@ -635,7 +635,7 @@
   },
   {
    "date": "2026-12-15",
-   "views": 131
+   "views": 151
   }
  ],
  "link_clicks_7d": [
@@ -663,31 +663,31 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 131,
+ "views_1d": 151,
  "link_clicks_7d_total": 1,
  "by_kind": {
   "юмор": {
    "posts": 13,
-   "views": 424,
+   "views": 427,
    "replies": 0,
    "likes": 3,
-   "avg_views": 32.6,
+   "avg_views": 32.8,
    "avg_replies": 0.0
   },
   "вопрос": {
    "posts": 10,
-   "views": 470,
+   "views": 473,
    "replies": 8,
    "likes": 1,
-   "avg_views": 47.0,
+   "avg_views": 47.3,
    "avg_replies": 0.8
   },
   "консультация": {
    "posts": 11,
-   "views": 424,
+   "views": 429,
    "replies": 2,
    "likes": 0,
-   "avg_views": 38.5,
+   "avg_views": 39.0,
    "avg_replies": 0.18
   },
   "знакомства": {
