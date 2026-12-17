@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:19+04:00",
+ "generated": "2026-12-17T08:20+04:00",
  "posts": [
   {
    "slug": "t-1203-tipy-supermarket",
@@ -589,7 +589,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 313,
+  "views": 314,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -597,7 +597,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1168,
+  "views": 1169,
   "likes": 2,
   "replies": 4,
   "reposts": 0,
@@ -635,7 +635,7 @@
   },
   {
    "date": "2026-12-16",
-   "views": 156
+   "views": 157
   }
  ],
  "link_clicks_7d": [
@@ -663,7 +663,7 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 156,
+ "views_1d": 157,
  "link_clicks_7d_total": 1,
  "by_kind": {
   "юмор": {
