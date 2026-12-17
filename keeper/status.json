@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T21:26+04:00",
+ "at": "2026-12-17T21:42+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -231,7 +231,7 @@
   "is_provisioning_key": false,
   "limit": 100,
   "limit_reset": null,
-  "limit_remaining": 53.36742645,
+  "limit_remaining": 53.36401845,
   "include_byok_in_limit": false,
   "budgets": [
    {
@@ -239,8 +239,8 @@
     "guardrail_id": null,
     "budget_id": null,
     "limit_usd": 100,
-    "spend_usd": 46.63257355,
-    "remaining_usd": 53.36742645,
+    "spend_usd": 46.63598155,
+    "remaining_usd": 53.36401845,
     "reset_interval": null,
     "resets_at": null,
     "include_byok": false
@@ -251,16 +251,16 @@
    "guardrail_id": null,
    "budget_id": null,
    "limit_usd": 100,
-   "spend_usd": 46.63257355,
-   "remaining_usd": 53.36742645,
+   "spend_usd": 46.63598155,
+   "remaining_usd": 53.36401845,
    "reset_interval": null,
    "resets_at": null,
    "include_byok": false
   },
-  "usage": 46.63257355,
-  "usage_daily": 0.0589359,
-  "usage_weekly": 1.2871748,
-  "usage_monthly": 2.9241438,
+  "usage": 46.63598155,
+  "usage_daily": 0.0623439,
+  "usage_weekly": 1.2905828,
+  "usage_monthly": 2.9275518,
   "byok_usage": 0,
   "byok_usage_daily": 0,
   "byok_usage_weekly": 0,
@@ -273,6 +273,17 @@
   "allowed_data_regions": [
    "global"
   ],
+  "data_policy": {
+   "zdr_required": {
+    "anthropic": false,
+    "openai": false,
+    "google": false,
+    "xai": false,
+    "other": false
+   },
+   "free_model_training_disabled": false,
+   "paid_model_training_disabled": true
+  },
   "free_model_daily_requests": {
    "used": 0,
    "limit": 1000,
@@ -286,7 +297,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2223,
+  "lines": 2230,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
