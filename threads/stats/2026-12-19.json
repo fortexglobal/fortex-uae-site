@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-19T08:20+04:00",
+ "generated": "2026-12-19T13:34+04:00",
  "posts": [
-  {
-   "slug": "t-1205-stadii-domovoy-chat",
-   "at": "2026-12-05T12:31+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/Dgj2wpzm5tr",
-   "kind": "юмор",
-   "text": "СТАДИИ ЖИЗНИ В ДОМОВОМ ЧАТЕ в Дубае:\n\n1. Первая неделя: читаешь ВСЁ и даже здороваешься\n2. Месяц: выключил звук, но чита",
-   "views": 30,
-   "likes": 2,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1205-pervaya-mashina",
    "at": "2026-12-05T19:01+04:00",
@@ -487,14 +472,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhBJPYvIFmV",
    "kind": "консультация",
    "text": "Virtual Work или РАБОЧАЯ ВИЗА? Отвечаю коротко:\n\n• Фриланс, удалёнка, свой бизнес, и нужен EMIRATES ID: Virtual Work. Бе",
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 2,
-   "actions_per_1k": 60.6
+   "actions_per_1k": 58.8
   },
   {
    "slug": "t-1217-stadii-angliyskiy",
@@ -547,14 +532,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhFVGBEluyx",
    "kind": "юмор",
    "text": "Как понять, что ты в Дубае ДАВНО:\n\n1. Расстояние меряешь в МИНУТАХ, а не в километрах\n2. Дождь на 10 минут, и все планы ",
-   "views": 49,
+   "views": 55,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 2,
-   "actions_per_1k": 40.8
+   "actions_per_1k": 36.4
   },
   {
    "slug": "t-1218-klyalis-ne-delat",
@@ -562,7 +547,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhGBt6jkWp7",
    "kind": "вопрос",
    "text": "Дубайчане, что вы КЛЯЛИСЬ никогда не делать в Дубае, а теперь делаете КАЖДУЮ НЕДЕЛЮ?\n\nНачну: брать такси, чтобы проехать",
-   "views": 32,
+   "views": 39,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,38 +562,49 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhGSw78keIu",
    "kind": "знакомства",
    "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто чем занимается и СКОЛЬКО ВЫ уже в Дубае?\n\nЯ начну: Алексей, с командой помогаю ",
-   "views": 20,
+   "views": 29,
    "likes": 0,
    "replies": 3,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 3,
-   "actions_per_1k": 150.0
+   "actions_per_1k": 103.4
+  },
+  {
+   "slug": "t-1219-stadii-zima",
+   "at": "2026-12-19T12:31+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhH54J6Eb79",
+   "kind": "юмор",
+   "text": "СТАДИИ ЗИМЫ в Дубае:\n\n1. +28: «Наконец-то НЕ ЖАРКО»\n2. +24: достаёшь толстовку, которую привёз «на всякий случай»\n3. +21",
+   "views": 10,
+   "likes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 2,
+   "actions_per_1k": 200.0
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 243,
-  "likes": 3,
-  "replies": 6,
+  "views": 188,
+  "likes": 0,
+  "replies": 2,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1150,
+  "views": 1042,
   "likes": 6,
-  "replies": 14,
+  "replies": 16,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-12-11",
-   "views": 152
-  },
   {
    "date": "2026-12-12",
    "views": 155
@@ -635,7 +631,11 @@
   },
   {
    "date": "2026-12-18",
-   "views": 144
+   "views": 160
+  },
+  {
+   "date": "2026-12-19",
+   "views": 28
   }
  ],
  "link_clicks_7d": [
@@ -663,17 +663,9 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 144,
+ "views_1d": 28,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "юмор": {
-   "posts": 13,
-   "views": 478,
-   "replies": 2,
-   "likes": 3,
-   "avg_views": 36.8,
-   "avg_replies": 0.15
-  },
   "фото": {
    "posts": 3,
    "views": 88,
@@ -684,26 +676,34 @@
   },
   "консультация": {
    "posts": 11,
-   "views": 467,
+   "views": 468,
    "replies": 4,
    "likes": 0,
    "avg_views": 42.5,
    "avg_replies": 0.36
   },
+  "юмор": {
+   "posts": 13,
+   "views": 464,
+   "replies": 4,
+   "likes": 1,
+   "avg_views": 35.7,
+   "avg_replies": 0.31
+  },
   "вопрос": {
    "posts": 10,
-   "views": 399,
+   "views": 406,
    "replies": 4,
    "likes": 0,
-   "avg_views": 39.9,
+   "avg_views": 40.6,
    "avg_replies": 0.4
   },
   "знакомства": {
    "posts": 2,
-   "views": 73,
+   "views": 82,
    "replies": 3,
    "likes": 0,
-   "avg_views": 36.5,
+   "avg_views": 41.0,
    "avg_replies": 1.5
   }
  }
