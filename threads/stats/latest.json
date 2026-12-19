@@ -1,36 +1,6 @@
 {
- "generated": "2026-12-18T13:57+04:00",
+ "generated": "2026-12-19T08:19+04:00",
  "posts": [
-  {
-   "slug": "t-1204-ekonomiya",
-   "at": "2026-12-04T19:01+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/Dgh-mYCFa8U",
-   "kind": "вопрос",
-   "text": "Дубайчане, на чём вы в Дубае ЭКОНОМИТЕ, а на чём НИКОГДА?\n\nОтвет одной строкой 👀",
-   "views": 74,
-   "likes": 0,
-   "replies": 2,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 2,
-   "actions_per_1k": 27.0
-  },
-  {
-   "slug": "t-1204-znakomstva",
-   "at": "2026-12-04T21:31+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DgiPwu-GnYq",
-   "kind": "знакомства",
-   "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто чем занимается и ГДЕ РАБОТАЕТЕ, в офисе или на удалёнке?\n\nЯ начну: Алексей, с к",
-   "views": 53,
-   "likes": 0,
-   "replies": 7,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 7,
-   "actions_per_1k": 132.1
-  },
   {
    "slug": "t-1205-stadii-domovoy-chat",
    "at": "2026-12-05T12:31+04:00",
@@ -232,7 +202,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DgvHuDNG-3T",
    "kind": "консультация",
    "text": "Переезд в Дубай С СЕМЬЁЙ обычно начинается не со школы и не с района, а с вопроса: КТО БУДЕТ СПОНСОРОМ.\n\nС Virtual Work ",
-   "views": 72,
+   "views": 74,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -547,14 +517,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhDc50uGxHa",
    "kind": "вопрос",
    "text": "Дубайчане, какое ОДНО ПРИЛОЖЕНИЕ вы бы поставили новичку в Дубае ПЕРВЫМ?\n\nНачну: UAE PASS. А вы что посоветуете? 👀",
-   "views": 29,
+   "views": 31,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 2,
-   "actions_per_1k": 69.0
+   "actions_per_1k": 64.5
   },
   {
    "slug": "t-1217-vw-den-s-pasportom",
@@ -562,7 +532,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhDuEhUmgbB",
    "kind": "консультация",
    "text": "Один день в Дубае С ПАСПОРТОМ В КАРМАНЕ:\n\n• Утро, ресепшен: «Ваш документ?»\n• Обед, банк: «А EMIRATES ID есть?»\n• Вечер,",
-   "views": 13,
+   "views": 16,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,29 +547,59 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhFVGBEluyx",
    "kind": "юмор",
    "text": "Как понять, что ты в Дубае ДАВНО:\n\n1. Расстояние меряешь в МИНУТАХ, а не в километрах\n2. Дождь на 10 минут, и все планы ",
-   "views": 17,
+   "views": 49,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 2,
-   "actions_per_1k": 117.6
+   "actions_per_1k": 40.8
+  },
+  {
+   "slug": "t-1218-klyalis-ne-delat",
+   "at": "2026-12-18T19:01+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhGBt6jkWp7",
+   "kind": "вопрос",
+   "text": "Дубайчане, что вы КЛЯЛИСЬ никогда не делать в Дубае, а теперь делаете КАЖДУЮ НЕДЕЛЮ?\n\nНачну: брать такси, чтобы проехать",
+   "views": 32,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1218-znakomstva",
+   "at": "2026-12-18T21:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhGSw78keIu",
+   "kind": "знакомства",
+   "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто чем занимается и СКОЛЬКО ВЫ уже в Дубае?\n\nЯ начну: Алексей, с командой помогаю ",
+   "views": 20,
+   "likes": 0,
+   "replies": 3,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 3,
+   "actions_per_1k": 150.0
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 124,
-  "likes": 2,
-  "replies": 2,
+  "views": 243,
+  "likes": 3,
+  "replies": 6,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1031,
-  "likes": 5,
-  "replies": 10,
+  "views": 1150,
+  "likes": 6,
+  "replies": 14,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
@@ -635,7 +635,7 @@
   },
   {
    "date": "2026-12-18",
-   "views": 25
+   "views": 144
   }
  ],
  "link_clicks_7d": [
@@ -663,31 +663,15 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 25,
+ "views_1d": 144,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "вопрос": {
-   "posts": 10,
-   "views": 439,
-   "replies": 6,
-   "likes": 0,
-   "avg_views": 43.9,
-   "avg_replies": 0.6
-  },
-  "знакомства": {
-   "posts": 2,
-   "views": 106,
-   "replies": 7,
-   "likes": 0,
-   "avg_views": 53.0,
-   "avg_replies": 3.5
-  },
   "юмор": {
    "posts": 13,
-   "views": 446,
+   "views": 478,
    "replies": 2,
    "likes": 3,
-   "avg_views": 34.3,
+   "avg_views": 36.8,
    "avg_replies": 0.15
   },
   "фото": {
@@ -700,11 +684,27 @@
   },
   "консультация": {
    "posts": 11,
-   "views": 462,
+   "views": 467,
    "replies": 4,
    "likes": 0,
-   "avg_views": 42.0,
+   "avg_views": 42.5,
    "avg_replies": 0.36
+  },
+  "вопрос": {
+   "posts": 10,
+   "views": 399,
+   "replies": 4,
+   "likes": 0,
+   "avg_views": 39.9,
+   "avg_replies": 0.4
+  },
+  "знакомства": {
+   "posts": 2,
+   "views": 73,
+   "replies": 3,
+   "likes": 0,
+   "avg_views": 36.5,
+   "avg_replies": 1.5
   }
  }
 }
