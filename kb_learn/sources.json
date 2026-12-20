@@ -1,65 +1,93 @@
 [
-  {
-    "id": "ZOrE_-rWrd8",
-    "url": "https://www.youtube.com/watch?v=ZOrE_-rWrd8",
-    "added": "2026-11-29",
-    "title": "Как получить Emirates ID, визу фрилансера и резидентство ОАЭ без помогаторов? (Radim Musabirov)",
-    "views": 519
-  },
-  {
-    "id": "1qH32kBDo5M",
-    "url": "https://www.youtube.com/watch?v=1qH32kBDo5M",
-    "added": "2026-11-29",
-    "title": "ВНЖ в Европе для резидента ОАЭ: как сохранить налоги (NATLAN)",
-    "views": 446
-  },
-  {
-    "id": "MrOBUcdV4IM",
-    "url": "https://www.youtube.com/watch?v=MrOBUcdV4IM",
-    "added": "2026-11-29",
-    "title": "Налоги, визы и счета в Дубае: Ошибки предпринимателей (Nuria Production)",
-    "views": 65
-  },
-  {
-    "id": "NpqY1Hd2tCk",
-    "url": "https://www.youtube.com/watch?v=NpqY1Hd2tCk",
-    "added": "2026-12-06",
-    "title": "Ипотеку за вас платит арендатор? Как купить квартиру в Дубае (Константин Лютович, гость ипотечный брокер)",
-    "views": 242
-  },
-  {
-    "id": "_4pzAObKu20",
-    "url": "https://www.youtube.com/watch?v=_4pzAObKu20",
-    "added": "2026-12-06",
-    "title": "10 фактов об ипотеке в ОАЭ за 10 минут (Давай в Дубай, Александр Родионов)",
-    "views": 23163
-  },
-  {
-    "id": "BQM44el4la8",
-    "url": "https://www.youtube.com/watch?v=BQM44el4la8",
-    "added": "2026-12-06",
-    "title": "Ипотеки ОАЭ: исламская или обычная? Ставки, требования, расчёт на 1 000 000 AED (Салих Pro Дубай)",
-    "views": 120
-  },
-  {
-    "id": "_-ksmYH48sM",
-    "url": "https://www.youtube.com/watch?v=_-ksmYH48sM",
-    "added": "2026-12-13",
-    "title": "$200 000: депозит в банке ОАЭ или квартира в Дубае? (Салих Pro Дубай)",
-    "views": 169
-  },
-  {
-    "id": "kD3_bm8g60c",
-    "url": "https://www.youtube.com/watch?v=kD3_bm8g60c",
-    "added": "2026-12-13",
-    "title": "Криптовалюта и банки ОАЭ: откроют ли счёт и как подтвердить происхождение денег? (Jozi Temir)",
-    "views": 77
-  },
-  {
-    "id": "rYyaffifxJM",
-    "url": "https://www.youtube.com/watch?v=rYyaffifxJM",
-    "added": "2026-12-13",
-    "title": "Заблокировали счёт в ОАЭ? 5 ошибок, которые растягивают проверку на месяцы (YB Case)",
-    "views": 58
-  }
+ {
+  "id": "ZOrE_-rWrd8",
+  "url": "https://www.youtube.com/watch?v=ZOrE_-rWrd8",
+  "added": "2026-11-29",
+  "title": "Как получить Emirates ID, визу фрилансера и резидентство ОАЭ без помогаторов? (Radim Musabirov)",
+  "views": 519
+ },
+ {
+  "id": "1qH32kBDo5M",
+  "url": "https://www.youtube.com/watch?v=1qH32kBDo5M",
+  "added": "2026-11-29",
+  "title": "ВНЖ в Европе для резидента ОАЭ: как сохранить налоги (NATLAN)",
+  "views": 446
+ },
+ {
+  "id": "MrOBUcdV4IM",
+  "url": "https://www.youtube.com/watch?v=MrOBUcdV4IM",
+  "added": "2026-11-29",
+  "title": "Налоги, визы и счета в Дубае: Ошибки предпринимателей (Nuria Production)",
+  "views": 65
+ },
+ {
+  "id": "NpqY1Hd2tCk",
+  "url": "https://www.youtube.com/watch?v=NpqY1Hd2tCk",
+  "added": "2026-12-06",
+  "title": "Ипотеку за вас платит арендатор? Как купить квартиру в Дубае (Константин Лютович, гость ипотечный брокер)",
+  "views": 242
+ },
+ {
+  "id": "_4pzAObKu20",
+  "url": "https://www.youtube.com/watch?v=_4pzAObKu20",
+  "added": "2026-12-06",
+  "title": "10 фактов об ипотеке в ОАЭ за 10 минут (Давай в Дубай, Александр Родионов)",
+  "views": 23163
+ },
+ {
+  "id": "BQM44el4la8",
+  "url": "https://www.youtube.com/watch?v=BQM44el4la8",
+  "added": "2026-12-06",
+  "title": "Ипотеки ОАЭ: исламская или обычная? Ставки, требования, расчёт на 1 000 000 AED (Салих Pro Дубай)",
+  "views": 120
+ },
+ {
+  "id": "_-ksmYH48sM",
+  "url": "https://www.youtube.com/watch?v=_-ksmYH48sM",
+  "added": "2026-12-13",
+  "title": "$200 000: депозит в банке ОАЭ или квартира в Дубае? (Салих Pro Дубай)",
+  "views": 169
+ },
+ {
+  "id": "kD3_bm8g60c",
+  "url": "https://www.youtube.com/watch?v=kD3_bm8g60c",
+  "added": "2026-12-13",
+  "title": "Криптовалюта и банки ОАЭ: откроют ли счёт и как подтвердить происхождение денег? (Jozi Temir)",
+  "views": 77
+ },
+ {
+  "id": "rYyaffifxJM",
+  "url": "https://www.youtube.com/watch?v=rYyaffifxJM",
+  "added": "2026-12-13",
+  "title": "Заблокировали счёт в ОАЭ? 5 ошибок, которые растягивают проверку на месяцы (YB Case)",
+  "views": 58
+ },
+ {
+  "id": "sMONuCZA6ls",
+  "url": "https://www.youtube.com/watch?v=sMONuCZA6ls",
+  "added": "2026-12-20",
+  "title": "Как открыть криптокомпанию в Дубае | Нужна ли вам лицензия? (Natali Muravynets, AML ZONE)",
+  "views": 116
+ },
+ {
+  "id": "01dLfQ-JLI0",
+  "url": "https://www.youtube.com/watch?v=01dLfQ-JLI0",
+  "added": "2026-12-20",
+  "title": "Бизнес в ОАЭ: открытие компании, налоги, E-Invoicing | Вебинар Fin Accounting с ТПП Дубая (Olga Mashir)",
+  "views": 35
+ },
+ {
+  "id": "UoN_Pu1KOUA",
+  "url": "https://www.youtube.com/watch?v=UoN_Pu1KOUA",
+  "added": "2026-12-20",
+  "title": "Своё производство в Дубае: 20 лет в ОАЭ, три кризиса (Омар Аль-Табаа)",
+  "views": 804
+ },
+ {
+  "id": "tg:investgcc",
+  "url": "https://t.me/s/investgcc",
+  "added": "2026-12-20",
+  "title": "Telegram-канал автора видео UoN_Pu1KOUA (не прочитан: доступ к t.me не получен)",
+  "views": null
+ }
 ]
