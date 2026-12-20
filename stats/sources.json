@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T09:09Z",
+ "generated": "2026-12-20T09:20Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,26 +10,26 @@
   {
    "name": "Direct traffic",
    "v": [
-    88.0,
-    52.0,
-    36.4,
-    115.9
+    84.0,
+    51.0,
+    35.7,
+    120.5
    ]
   },
   {
    "name": "Social network traffic",
    "v": [
     16.0,
-    14.0,
-    18.8,
-    140.7
+    15.0,
+    25.0,
+    137.5
    ]
   },
   {
    "name": "Recommendation system traffic",
    "v": [
-    7.0,
-    7.0,
+    6.0,
+    6.0,
     100.0,
     0.0
    ]
@@ -66,17 +66,17 @@
   {
    "name": "Other social network: identified by tags",
    "v": [
-    12.0,
+    11.0,
     10.0,
-    16.7,
-    182.6
+    18.2,
+    194.5
    ]
   },
   {
    "name": "Yandex Zen",
    "v": [
-    7.0,
-    7.0,
+    6.0,
+    6.0,
     100.0,
     0.0
    ]
@@ -100,6 +100,15 @@
    ]
   },
   {
+   "name": "Facebook",
+   "v": [
+    2.0,
+    2.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "mail.zoho.com",
    "v": [
     1.0,
@@ -116,32 +125,23 @@
     0.0,
     16.0
    ]
-  },
-  {
-   "name": "Facebook",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
   }
  ],
  "utm": [
   {
    "name": "threads / social / None",
    "v": [
-    12.0,
+    11.0,
     10.0,
-    16.7,
-    182.6
+    18.2,
+    194.5
    ]
   },
   {
    "name": "telegram / None / channel",
    "v": [
-    8.0,
-    8.0,
+    7.0,
+    7.0,
     100.0,
     0.0
    ]
@@ -160,10 +160,10 @@
   {
    "name": "https://l.threads.com/",
    "v": [
-    8.0,
     7.0,
-    12.5,
-    64.9
+    7.0,
+    14.3,
+    66.9
    ]
   },
   {
@@ -176,30 +176,21 @@
    ]
   },
   {
+   "name": "http://m.facebook.com",
+   "v": [
+    2.0,
+    2.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "https://fortex-uae.com/",
    "v": [
     2.0,
     2.0,
     50.0,
     14.5
-   ]
-  },
-  {
-   "name": "http://m.facebook.com",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "https://dzen.ru/media/id/6ad91fc01796c105c296d0fd/6aff10d28273846d47e35657",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -279,17 +270,17 @@
   {
    "name": "l.threads.com",
    "v": [
-    8.0,
     7.0,
-    12.5,
-    64.9
+    7.0,
+    14.3,
+    66.9
    ]
   },
   {
    "name": "dzen.ru",
    "v": [
-    7.0,
-    7.0,
+    6.0,
+    6.0,
     100.0,
     0.0
    ]
@@ -313,21 +304,21 @@
    ]
   },
   {
+   "name": "m.facebook.com",
+   "v": [
+    2.0,
+    2.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "google.com",
    "v": [
     1.0,
     1.0,
     0.0,
     16.0
-   ]
-  },
-  {
-   "name": "m.facebook.com",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -344,19 +335,19 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    44.0,
-    36.0,
-    52.3,
-    71.3
+    43.0,
+    35.0,
+    51.2,
+    73.0
    ]
   },
   {
    "name": "https://fortex-uae.com/lp/vw/",
    "v": [
-    26.0,
+    23.0,
     1.0,
-    26.9,
-    247.8
+    26.1,
+    277.5
    ]
   },
   {
@@ -369,21 +360,21 @@
    ]
   },
   {
+   "name": "https://fortex-uae.com/kompaniya-v-dubae/",
+   "v": [
+    4.0,
+    4.0,
+    25.0,
+    20.5
+   ]
+  },
+  {
    "name": "https://fortex-uae.com/virtual-work/",
    "v": [
     4.0,
     4.0,
     50.0,
     29.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/kompaniya-v-dubae/",
-   "v": [
-    3.0,
-    3.0,
-    33.3,
-    19.0
    ]
   },
   {
@@ -423,6 +414,15 @@
    ]
   },
   {
+   "name": "https://fortex-uae.com/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9RWIOgwFneHWkKKBjDOYCr1vyuPcfkMUA6NwNtvqlllxyy_3jlVmWbzXtI5g_aem_W35AE6KcU2InUhCXA98VvA",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "https://fortex-uae.com/articles/chto-mozhno-kupit-v-ipoteku-v-dubae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6b06f99b8ab6d56177746f0e",
    "v": [
     1.0,
@@ -442,15 +442,6 @@
   },
   {
    "name": "https://fortex-uae.com/articles/chto-takoe-wps-v-oae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6b10343a75e4c97df1a06acd",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/articles/ipoteka-ili-arenda-v-dubae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6aff10d28273846d47e35657",
    "v": [
     1.0,
     1.0,
@@ -540,15 +531,6 @@
    ]
   },
   {
-   "name": "https://fortex-uae.com/lp/ipoteka/",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    36.0
-   ]
-  },
-  {
    "name": "https://fortex-uae.com/schet-v-banke-oae/#hard",
    "v": [
     1.0,
@@ -574,61 +556,52 @@
     0.0,
     15.0
    ]
-  },
-  {
-   "name": "https://fortex-uae.com/virtual-work/?fbclid=ZgZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZBAzNDE5NjI4MzA1MDI1OTE3AEOoxhcBbCdMk7YvD8VS2l2OMzItPwEXuBGsK54whXq-yKK6xA5-zzYqMZU-3PW43eQ_aem_3HMO1XRCn6RtQA4bMDWizQ",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    51.0
-   ]
   }
  ],
  "country_city": [
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    48.0,
-    34.0,
-    37.5,
-    37.5
+    45.0,
+    33.0,
+    40.0,
+    37.7
    ]
   },
   {
    "name": "United Arab Emirates / Abu Dhabi",
    "v": [
-    18.0,
+    17.0,
     5.0,
-    38.9,
-    389.8
+    35.3,
+    412.8
    ]
   },
   {
    "name": "United Arab Emirates / Sharjah",
    "v": [
-    12.0,
+    11.0,
     3.0,
-    25.0,
-    158.1
+    27.3,
+    168.5
    ]
   },
   {
    "name": "Russia / None",
    "v": [
-    8.0,
-    8.0,
-    87.5,
-    30.1
+    7.0,
+    7.0,
+    85.7,
+    34.4
    ]
   },
   {
    "name": "Russia / Moscow",
    "v": [
-    6.0,
-    6.0,
-    16.7,
-    28.0
+    7.0,
+    7.0,
+    14.3,
+    27.6
    ]
   },
   {
@@ -656,6 +629,15 @@
     2.0,
     0.0,
     456.0
+   ]
+  },
+  {
+   "name": "Ireland / None",
+   "v": [
+    2.0,
+    2.0,
+    100.0,
+    0.0
    ]
   },
   {
@@ -704,30 +686,12 @@
    ]
   },
   {
-   "name": "Canada / Montreal",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
    "name": "Germany / Berlin",
    "v": [
     1.0,
     1.0,
     0.0,
     15.0
-   ]
-  },
-  {
-   "name": "Ireland / None",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -843,19 +807,10 @@
   {
    "name": "Direct traffic / Dubai",
    "v": [
-    35.0,
-    23.0,
-    34.3,
-    44.9
-   ]
-  },
-  {
-   "name": "Direct traffic / Abu Dhabi",
-   "v": [
-    14.0,
-    1.0,
-    21.4,
-    501.2
+    33.0,
+    22.0,
+    36.4,
+    46.1
    ]
   },
   {
@@ -868,48 +823,57 @@
    ]
   },
   {
+   "name": "Direct traffic / Abu Dhabi",
+   "v": [
+    13.0,
+    1.0,
+    15.4,
+    539.8
+   ]
+  },
+  {
    "name": "Direct traffic / Sharjah",
    "v": [
-    10.0,
+    9.0,
     1.0,
-    20.0,
-    83.2
-   ]
-  },
-  {
-   "name": "Social network traffic / Dubai",
-   "v": [
-    7.0,
-    5.0,
-    14.3,
-    28.4
-   ]
-  },
-  {
-   "name": "Recommendation system traffic / None",
-   "v": [
-    7.0,
-    7.0,
-    100.0,
-    0.0
+    22.2,
+    87.6
    ]
   },
   {
    "name": "Direct traffic / Moscow",
    "v": [
+    6.0,
+    6.0,
+    16.7,
+    29.5
+   ]
+  },
+  {
+   "name": "Social network traffic / Dubai",
+   "v": [
+    6.0,
     5.0,
-    5.0,
-    20.0,
-    30.4
+    16.7,
+    24.7
+   ]
+  },
+  {
+   "name": "Recommendation system traffic / None",
+   "v": [
+    6.0,
+    6.0,
+    100.0,
+    0.0
    ]
   },
   {
    "name": "Social network traffic / None",
    "v": [
-    3.0,
-    3.0,
-    33.3,
-    304.0
+    4.0,
+    4.0,
+    50.0,
+    228.0
    ]
   },
   {
@@ -968,15 +932,6 @@
   },
   {
    "name": "Direct traffic / Milan",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "Direct traffic / Montreal",
    "v": [
     1.0,
     1.0,
@@ -1097,28 +1052,28 @@
   {
    "name": "Smartphones / Mobile Safari",
    "v": [
-    82.0,
+    79.0,
     46.0,
     35.4,
-    133.0
+    137.3
    ]
   },
   {
    "name": "PC / Google Chrome",
    "v": [
-    27.0,
-    27.0,
-    66.7,
-    15.2
+    26.0,
+    26.0,
+    65.4,
+    15.3
    ]
   },
   {
    "name": "Smartphones / Android Browser",
    "v": [
-    5.0,
     4.0,
-    20.0,
-    94.6
+    4.0,
+    25.0,
+    105.5
    ]
   },
   {
@@ -1140,6 +1095,15 @@
    ]
   },
   {
+   "name": "Smartphones / None",
+   "v": [
+    2.0,
+    2.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "Smartphones / Edge",
    "v": [
     2.0,
@@ -1149,30 +1113,12 @@
    ]
   },
   {
-   "name": "PC / None",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
    "name": "PC / Edge",
    "v": [
     1.0,
     1.0,
     0.0,
     30.0
-   ]
-  },
-  {
-   "name": "Smartphones / None",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -1202,15 +1148,6 @@
     5.0,
     16.7,
     26.7
-   ]
-  },
-  {
-   "name": "2026-11-19 / Direct traffic",
-   "v": [
-    5.0,
-    3.0,
-    40.0,
-    19.0
    ]
   },
   {
@@ -1418,24 +1355,6 @@
     2.0,
     50.0,
     7.5
-   ]
-  },
-  {
-   "name": "2026-11-19 / Social network traffic",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    51.0
-   ]
-  },
-  {
-   "name": "2026-11-19 / Recommendation system traffic",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -1707,25 +1626,43 @@
     100.0,
     0.0
    ]
+  },
+  {
+   "name": "2026-12-19 / Direct traffic",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    25.0
+   ]
+  },
+  {
+   "name": "2026-12-20 / Social network traffic",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
   }
  ],
  "new_vs_return": [
   {
    "name": "New users",
    "v": [
-    84.0,
-    84.0,
+    82.0,
+    82.0,
     47.6,
-    40.5
+    40.7
    ]
   },
   {
    "name": "Returning users",
    "v": [
-    40.0,
+    37.0,
     4.0,
-    32.5,
-    227.3
+    32.4,
+    244.1
    ]
   }
  ]
