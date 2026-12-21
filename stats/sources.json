@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:20Z",
+ "generated": "2026-12-21T10:29Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,10 +10,10 @@
   {
    "name": "Direct traffic",
    "v": [
-    84.0,
-    51.0,
-    35.7,
-    120.5
+    82.0,
+    49.0,
+    35.4,
+    122.9
    ]
   },
   {
@@ -28,8 +28,8 @@
   {
    "name": "Recommendation system traffic",
    "v": [
-    6.0,
-    6.0,
+    5.0,
+    5.0,
     100.0,
     0.0
    ]
@@ -37,10 +37,10 @@
   {
    "name": "Internal traffic",
    "v": [
-    2.0,
-    2.0,
-    50.0,
-    14.5
+    1.0,
+    1.0,
+    0.0,
+    29.0
    ]
   },
   {
@@ -75,8 +75,8 @@
   {
    "name": "Yandex Zen",
    "v": [
-    6.0,
-    6.0,
+    5.0,
+    5.0,
     100.0,
     0.0
    ]
@@ -91,21 +91,21 @@
    ]
   },
   {
-   "name": "fortex-uae.com",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    14.5
-   ]
-  },
-  {
    "name": "Facebook",
    "v": [
     2.0,
     2.0,
     100.0,
     0.0
+   ]
+  },
+  {
+   "name": "fortex-uae.com",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    29.0
    ]
   },
   {
@@ -140,8 +140,8 @@
   {
    "name": "telegram / None / channel",
    "v": [
-    7.0,
-    7.0,
+    6.0,
+    6.0,
     100.0,
     0.0
    ]
@@ -180,24 +180,6 @@
    "v": [
     2.0,
     2.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    14.5
-   ]
-  },
-  {
-   "name": "https://dzen.ru/media/id/6ad91fc01796c105c296d0fd/6b0062578273846d47e384b8",
-   "v": [
-    1.0,
-    1.0,
     100.0,
     0.0
    ]
@@ -248,6 +230,15 @@
    ]
   },
   {
+   "name": "https://fortex-uae.com/",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    29.0
+   ]
+  },
+  {
    "name": "https://google.com/",
    "v": [
     1.0,
@@ -279,8 +270,8 @@
   {
    "name": "dzen.ru",
    "v": [
-    6.0,
-    6.0,
+    5.0,
+    5.0,
     100.0,
     0.0
    ]
@@ -295,21 +286,21 @@
    ]
   },
   {
-   "name": "fortex-uae.com",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    14.5
-   ]
-  },
-  {
    "name": "m.facebook.com",
    "v": [
     2.0,
     2.0,
     100.0,
     0.0
+   ]
+  },
+  {
+   "name": "fortex-uae.com",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    29.0
    ]
   },
   {
@@ -335,10 +326,10 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    43.0,
-    35.0,
-    51.2,
-    73.0
+    42.0,
+    34.0,
+    52.4,
+    73.6
    ]
   },
   {
@@ -369,15 +360,6 @@
    ]
   },
   {
-   "name": "https://fortex-uae.com/virtual-work/",
-   "v": [
-    4.0,
-    4.0,
-    50.0,
-    29.0
-   ]
-  },
-  {
    "name": "https://fortex-uae.com/ipoteka/?fbclid=ZgZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZBAxNTQ2MzA2NTA5MjExNDYxAEOoxhcBczifbgZtXf1jT25nFikHKtMZ2Me-WrgGL2AccLCV0ayIkBpe4H8cQNAle5U_aem_p7Z1LAoQs6JlhiS23mZ4lg",
    "v": [
     2.0,
@@ -402,6 +384,15 @@
     2.0,
     0.0,
     456.0
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/virtual-work/",
+   "v": [
+    2.0,
+    2.0,
+    0.0,
+    58.0
    ]
   },
   {
@@ -442,15 +433,6 @@
   },
   {
    "name": "https://fortex-uae.com/articles/chto-takoe-wps-v-oae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6b10343a75e4c97df1a06acd",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/articles/medosmotr-i-otpechatki-dlya-emirates-id/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6b0062578273846d47e384b8",
    "v": [
     1.0,
     1.0,
@@ -562,10 +544,10 @@
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    45.0,
-    33.0,
-    40.0,
-    37.7
+    44.0,
+    32.0,
+    40.9,
+    37.5
    ]
   },
   {
@@ -587,21 +569,21 @@
    ]
   },
   {
-   "name": "Russia / None",
-   "v": [
-    7.0,
-    7.0,
-    85.7,
-    34.4
-   ]
-  },
-  {
    "name": "Russia / Moscow",
    "v": [
     7.0,
     7.0,
     14.3,
     27.6
+   ]
+  },
+  {
+   "name": "Russia / None",
+   "v": [
+    6.0,
+    6.0,
+    83.3,
+    40.2
    ]
   },
   {
@@ -633,15 +615,6 @@
   },
   {
    "name": "Ireland / None",
-   "v": [
-    2.0,
-    2.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "Thailand / None",
    "v": [
     2.0,
     2.0,
@@ -807,19 +780,10 @@
   {
    "name": "Direct traffic / Dubai",
    "v": [
-    33.0,
-    22.0,
-    36.4,
-    46.1
-   ]
-  },
-  {
-   "name": "Direct traffic / None",
-   "v": [
-    13.0,
-    13.0,
-    61.5,
-    38.4
+    32.0,
+    21.0,
+    37.5,
+    46.0
    ]
   },
   {
@@ -829,6 +793,15 @@
     1.0,
     15.4,
     539.8
+   ]
+  },
+  {
+   "name": "Direct traffic / None",
+   "v": [
+    12.0,
+    12.0,
+    58.3,
+    41.6
    ]
   },
   {
@@ -861,8 +834,8 @@
   {
    "name": "Recommendation system traffic / None",
    "v": [
-    6.0,
-    6.0,
+    5.0,
+    5.0,
     100.0,
     0.0
    ]
@@ -883,15 +856,6 @@
     2.0,
     50.0,
     7.5
-   ]
-  },
-  {
-   "name": "Internal traffic / None",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -1061,10 +1025,10 @@
   {
    "name": "PC / Google Chrome",
    "v": [
-    26.0,
-    26.0,
-    65.4,
-    15.3
+    24.0,
+    24.0,
+    62.5,
+    16.6
    ]
   },
   {
@@ -1074,24 +1038,6 @@
     4.0,
     25.0,
     105.5
-   ]
-  },
-  {
-   "name": "PC / Firefox",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    24.5
-   ]
-  },
-  {
-   "name": "PC / Safari",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    7.0
    ]
   },
   {
@@ -1110,6 +1056,24 @@
     1.0,
     50.0,
     43.5
+   ]
+  },
+  {
+   "name": "PC / Firefox",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
+   "name": "PC / Safari",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    14.0
    ]
   },
   {
@@ -1259,15 +1223,6 @@
    ]
   },
   {
-   "name": "2026-11-20 / Direct traffic",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    24.5
-   ]
-  },
-  {
    "name": "2026-11-21 / Direct traffic",
    "v": [
     2.0,
@@ -1355,24 +1310,6 @@
     2.0,
     50.0,
     7.5
-   ]
-  },
-  {
-   "name": "2026-11-20 / Internal traffic",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "2026-11-20 / Recommendation system traffic",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -1650,10 +1587,10 @@
   {
    "name": "New users",
    "v": [
-    82.0,
-    82.0,
-    47.6,
-    40.7
+    78.0,
+    78.0,
+    46.2,
+    42.2
    ]
   },
   {

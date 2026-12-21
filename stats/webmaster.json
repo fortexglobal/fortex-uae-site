@@ -1,4 +1,4 @@
 {
- "generated": "2026-12-20T09:20Z",
+ "generated": "2026-12-21T10:29Z",
  "error": "HTTP 403: {\"error_message\":\"Access to this resource is not allowed with scopes available for this application. Required scope: ALL_SCOPES, application scopes: []\",\"error_code\":\"ACCESS_FORBIDDEN\"}"
 }
