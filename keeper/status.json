@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T17:16+04:00",
+ "at": "2026-12-21T17:32+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -92,7 +92,7 @@
    "Traceback (most recent call last):\n  File \"/opt/keeper/keeper.py\", line 416, in step\n    fn()\n  File \"/opt/keeper/keeper.py\", line 217, in pull\n    subprocess.run([\"git\", \"-C\", SITE, \"fetch\", \"-q\", \"--depth\", \"1\", \"origin\", \"main\"], check=True, timeout=60)\n  File \"/usr/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', '-C', '/opt/keeper/site', 'fetch', '-q', '--depth', '1', 'origin', 'main']' returned non-zero exit status 128.\n"
   ]
  ],
- "openrouter_left": 8.2,
+ "openrouter_left": 8.19,
  "apify_left": null,
  "alerts": {
   "llm": "26.10 21:11"
@@ -237,7 +237,7 @@
   "is_provisioning_key": false,
   "limit": 100,
   "limit_reset": null,
-  "limit_remaining": 53.20978175,
+  "limit_remaining": 53.19353375,
   "include_byok_in_limit": false,
   "budgets": [
    {
@@ -245,8 +245,8 @@
     "guardrail_id": null,
     "budget_id": null,
     "limit_usd": 100,
-    "spend_usd": 46.79021825,
-    "remaining_usd": 53.20978175,
+    "spend_usd": 46.80646625,
+    "remaining_usd": 53.19353375,
     "reset_interval": null,
     "resets_at": null,
     "include_byok": false
@@ -257,16 +257,16 @@
    "guardrail_id": null,
    "budget_id": null,
    "limit_usd": 100,
-   "spend_usd": 46.79021825,
-   "remaining_usd": 53.20978175,
+   "spend_usd": 46.80646625,
+   "remaining_usd": 53.19353375,
    "reset_interval": null,
    "resets_at": null,
    "include_byok": false
   },
-  "usage": 46.79021825,
-  "usage_daily": 0.0479667,
-  "usage_weekly": 0.0479667,
-  "usage_monthly": 3.0817885,
+  "usage": 46.80646625,
+  "usage_daily": 0.0642147,
+  "usage_weekly": 0.0642147,
+  "usage_monthly": 3.0980365,
   "byok_usage": 0,
   "byok_usage_daily": 0,
   "byok_usage_weekly": 0,
