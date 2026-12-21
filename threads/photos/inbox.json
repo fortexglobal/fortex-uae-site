@@ -465,7 +465,11 @@
   "caption": "",
   "album": "14380542305943268",
   "at": "2026-12-18T08:23+04:00",
-  "used": false
+  "used": false,
+  "used_by": [
+   "fortex"
+  ],
+  "used_at": "2026-12-21T19:00+04:00"
  },
  {
   "file": "threads/photos/20261218-082315-1680.jpg",
