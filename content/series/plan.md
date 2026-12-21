@@ -64,7 +64,7 @@
 - [x] Ипотека на handover для предпринимателя: как банк считает доход → ipoteka-na-handover-dlya-predprinimatelya
 - [x] Что будет, если не закрыть остаток застройщику при сдаче дома → chto-budet-esli-ne-zakryt-ostatok-zastrojshhiku
 - [x] Ипотека на остаток или продажа квартиры до handover: что выгоднее → ipoteka-na-ostatok-ili-prodazha-kvartiry-do-handover
-- [ ] Какие документы нужны для ипотеки на handover в Дубае
+- [x] Какие документы нужны для ипотеки на handover в Дубае → kakie-dokumenty-nuzhny-dlya-ipoteki-na-handover
 - [ ] Ипотека на handover с российским паспортом
 - [ ] Рабочая виза под ипотеку на handover: как это работает по шагам
 - [ ] Сколько банк даст на остаток при handover: до 60% стоимости
