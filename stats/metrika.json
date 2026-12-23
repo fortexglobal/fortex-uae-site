@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T04:40Z",
+ "generated": "2026-12-23T09:55Z",
  "period": "последние 7 дней",
  "totals": {
   "визиты": 12.0,
@@ -211,10 +211,10 @@
  "date_yesterday": "2026-12-22",
  "today": {
   "totals": {
-   "визиты": 1.0,
-   "посетители": 1.0,
-   "отказы_%": 0.0,
-   "время_на_сайте_сек": 27.0
+   "визиты": 2.0,
+   "посетители": 2.0,
+   "отказы_%": 50.0,
+   "время_на_сайте_сек": 13.5
   },
   "goals": {
    "Заявка с сайта": 1.0,
@@ -231,14 +231,21 @@
    {
     "name": "Direct traffic",
     "values": [
-     1.0,
-     1.0
+     2.0,
+     2.0
     ]
    }
   ],
   "source_details": [],
   "utm": [],
   "pages": [
+   {
+    "name": "/articles/fns-proveryaet-nedvizhimost-oae/",
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
    {
     "name": "/kompaniya-v-dubae/",
     "values": [
@@ -250,10 +257,10 @@
  },
  "audience": {
   "pixel_from": "2026-11-09",
-  "since_pixel": 324,
-  "d30": 86,
-  "d90": 470,
-  "d180": 470,
+  "since_pixel": 325,
+  "d30": 87,
+  "d90": 471,
+  "d180": 471,
   "ipoteka_30d": 35,
   "ipoteka_since_pixel": 86,
   "virtual_work_30d": 4,

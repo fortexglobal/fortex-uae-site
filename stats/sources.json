@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T04:41Z",
+ "generated": "2026-12-23T09:55Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,10 +10,10 @@
   {
    "name": "Direct traffic",
    "v": [
-    84.0,
-    52.0,
-    33.3,
-    120.6
+    85.0,
+    53.0,
+    34.1,
+    119.2
    ]
   },
   {
@@ -441,6 +441,15 @@
    ]
   },
   {
+   "name": "https://fortex-uae.com/articles/fns-proveryaet-nedvizhimost-oae/",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "https://fortex-uae.com/articles/kak-proverit-gotovnost-kompanii-k-e-invoicing/",
    "v": [
     1.0,
@@ -616,10 +625,10 @@
   {
    "name": "United States / None",
    "v": [
-    4.0,
-    4.0,
-    75.0,
-    53.0
+    5.0,
+    5.0,
+    80.0,
+    42.4
    ]
   },
   {
@@ -823,21 +832,21 @@
    ]
   },
   {
+   "name": "Direct traffic / None",
+   "v": [
+    12.0,
+    12.0,
+    58.3,
+    41.6
+   ]
+  },
+  {
    "name": "Direct traffic / Abu Dhabi",
    "v": [
     12.0,
     1.0,
     8.3,
     584.8
-   ]
-  },
-  {
-   "name": "Direct traffic / None",
-   "v": [
-    11.0,
-    11.0,
-    54.5,
-    45.4
    ]
   },
   {
@@ -1131,6 +1140,15 @@
    ]
   },
   {
+   "name": "PC / HeadlessChrome",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "Smartphones / Chrome Mobile",
    "v": [
     1.0,
@@ -1373,6 +1391,15 @@
     2.0,
     0.0,
     16.0
+   ]
+  },
+  {
+   "name": "2026-12-23 / Direct traffic",
+   "v": [
+    2.0,
+    2.0,
+    50.0,
+    13.5
    ]
   },
   {
@@ -1635,25 +1662,16 @@
     100.0,
     0.0
    ]
-  },
-  {
-   "name": "2026-12-23 / Direct traffic",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    27.0
-   ]
   }
  ],
  "new_vs_return": [
   {
    "name": "New users",
    "v": [
-    83.0,
-    83.0,
-    43.4,
-    40.7
+    84.0,
+    84.0,
+    44.0,
+    40.2
    ]
   },
   {
