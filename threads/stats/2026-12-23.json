@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:19+04:00",
+ "generated": "2026-12-23T08:20+04:00",
  "posts": [
   {
    "slug": "t-1209-novyi-god",
@@ -589,7 +589,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 256,
+  "views": 258,
   "likes": 0,
   "replies": 2,
   "reposts": 0,
@@ -597,7 +597,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1302,
+  "views": 1304,
   "likes": 9,
   "replies": 41,
   "reposts": 0,
@@ -635,7 +635,7 @@
   },
   {
    "date": "2026-12-22",
-   "views": 138
+   "views": 140
   }
  ],
  "link_clicks_7d": [
@@ -663,7 +663,7 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 138,
+ "views_1d": 140,
  "link_clicks_7d_total": 0,
  "by_kind": {
   "вопрос": {
