@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-23",
+  "queries": [
+    "жизнь в Дубае",
+    "ипотека Дубай"
+  ],
+  "note": "Один запуск с двумя ключами, вернулось 20 постов, все по «жизнь в Дубае», по «ипотека Дубай» пусто. Про Дубай около 6. Лучше всех зашло сравнение Москва против Дубая по одной бытовой детали (подъезд при той же цене) и однострочная самоирония про работу. Авторов до 3000 подписчиков с 5000+ просмотров: gerasimova_anastasia (17 446).",
+  "top": [
+    {
+      "username": "gerasimova_anastasia",
+      "url": "https://www.threads.com/@gerasimova_anastasia/post/DhPz6Rikf-D",
+      "sut": "квартира за 25 млн: подъезд в Москве против подъезда в Дубае",
+      "priem": "сравнение двух городов по одной детали + вопрос, фото",
+      "length": "короткий",
+      "views": 17446,
+      "replies": 46,
+      "followers": 54
+    },
+    {
+      "username": "vetlak",
+      "url": "https://www.threads.com/@vetlak/post/DhOnBnUCNyj",
+      "sut": "«с меня хватит, я увольняюсь и в офис»",
+      "priem": "перевёрнутая фраза, однострочник",
+      "length": "одна-строка",
+      "views": 2415,
+      "replies": 49,
+      "followers": 293
+    },
+    {
+      "username": "netsdk",
+      "url": "https://www.threads.com/@netsdk/post/DhQdNvECDqN",
+      "sut": "не надо идеализировать жизнь и недвижимость Дубая",
+      "priem": "ответ-спор на вирусный пост",
+      "length": "короткий",
+      "views": 1816,
+      "replies": 1,
+      "followers": 21
+    },
+    {
+      "username": "daniella__are",
+      "url": "https://www.threads.com/@daniella__are/post/DhD14bBozdd",
+      "sut": "знакомство: живу в Дубае, строю бизнес, буду писать про еду и команду",
+      "priem": "пост-знакомство с вопросом",
+      "length": "средний",
+      "views": 1390,
+      "replies": 18,
+      "followers": 56
+    },
+    {
+      "username": "apple_pie_with_orange",
+      "url": "https://www.threads.com/@apple_pie_with_orange/post/DhD2vIoCKqe",
+      "sut": "обычная жизнь в Дубае без гламура: старый Форд за 9000, фриланс",
+      "priem": "антигламур, честный быт",
+      "length": "средний",
+      "views": 776,
+      "replies": 14,
+      "followers": 45
+    },
+    {
+      "username": "malakhova_x",
+      "url": "https://www.threads.com/@malakhova_x/post/DhRKGlMESXi",
+      "sut": "спор: зарабатываю в Дубае, а не в рублях",
+      "priem": "ответ в споре",
+      "length": "короткий",
+      "views": 1,
+      "replies": 0,
+      "followers": 1681
+    }
+  ]
+}
