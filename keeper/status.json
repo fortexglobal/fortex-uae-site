@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T11:45+04:00",
+ "at": "2026-12-23T12:00+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -92,7 +92,7 @@
    "Traceback (most recent call last):\n  File \"/opt/keeper/keeper.py\", line 416, in step\n    fn()\n  File \"/opt/keeper/keeper.py\", line 217, in pull\n    subprocess.run([\"git\", \"-C\", SITE, \"fetch\", \"-q\", \"--depth\", \"1\", \"origin\", \"main\"], check=True, timeout=60)\n  File \"/usr/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', '-C', '/opt/keeper/site', 'fetch', '-q', '--depth', '1', 'origin', 'main']' returned non-zero exit status 128.\n"
   ]
  ],
- "openrouter_left": 8.08,
+ "openrouter_left": 8.07,
  "apify_left": null,
  "alerts": {
   "llm": "26.10 21:11"
@@ -306,7 +306,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2111,
+  "lines": 2114,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
