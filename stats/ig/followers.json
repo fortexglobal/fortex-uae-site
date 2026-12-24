@@ -1,10 +1,5 @@
 [
  {
-  "date": "2026-11-09",
-  "followers": 1,
-  "media": 22
- },
- {
   "date": "2026-11-10",
   "followers": 1,
   "media": 22
@@ -291,6 +286,11 @@
  },
  {
   "date": "2026-12-23",
+  "followers": null,
+  "media": null
+ },
+ {
+  "date": "2026-12-24",
   "followers": null,
   "media": null
  },
