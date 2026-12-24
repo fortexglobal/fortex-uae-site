@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-24T02:41Z",
+ "checked": "2026-12-24T09:27Z",
  "me": {
-  "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current time is Wednesday, 23-Dec-26 18:41:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AJdZVwNqNwEqqo_nnqqxLHn\"}}"
+  "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current time is Thursday, 24-Dec-26 01:27:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AuZJCd0bmpD4Jkcrb59DSjm\"}}"
  },
  "published": []
 }
