@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-24T08:21+04:00",
+ "generated": "2026-12-24T14:49+04:00",
  "posts": [
-  {
-   "slug": "t-1210-kak-ponyat-telefon",
-   "at": "2026-12-10T12:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/Dgwuqp6mwuY",
-   "kind": "юмор",
-   "text": "Как понять по телефону, что ты ДАВНО в Дубае:\n\n1. Навигатор знает дорогу, но ты ЕДЕШЬ ПО-СВОЕМУ\n2. Половина чатов про до",
-   "views": 35,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1210-zrya-privez",
    "at": "2026-12-10T19:00+04:00",
@@ -487,7 +472,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhOBSkooCCo",
    "kind": "консультация",
    "text": "Меня часто спрашивают: зачем мне Emirates ID, если нужен просто СЧЁТ В БАНКЕ ОАЭ?\n\n• Без Emirates ID личный счёт для нер",
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -547,7 +532,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhSM8a0HOhD",
    "kind": "юмор",
    "text": "СТАДИИ, когда резидент Дубая летит ДОМОЙ на праздники:\n\n1. Половина чемодана ПОДАРКИ И ФИНИКИ\n2. Первый день: «Как же я ",
-   "views": 29,
+   "views": 32,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -562,7 +547,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhS5srBlBvX",
    "kind": "вопрос",
    "text": "Дубайчане, где будете смотреть САЛЮТ 31 декабря: у Бурдж Халифы, на Пальме или ДОМА С БАЛКОНА?\n\nОдним словом 👀",
-   "views": 22,
+   "views": 27,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhTK4zcCf_w",
    "kind": "консультация",
    "text": "СТАДИИ ЕЗДЫ ПО ДУБАЮ:\n\n1. Такси везде, «зачем мне машина»\n2. Прокат на выходные, и каждый раз КОПИЯ ПАСПОРТА\n3. Делаешь ",
-   "views": 8,
+   "views": 17,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -585,30 +570,41 @@
    "shares": 0,
    "actions": 0,
    "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1224-tipy-probka",
+   "at": "2026-12-24T12:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhUx0yTm4sG",
+   "kind": "юмор",
+   "text": "ТИПЫ ЛЮДЕЙ в пробке на Шейх Зайде:\n\n1. Новичок: верит навигатору, который обещал «12 МИНУТ»\n2. Таксист: перестраивается ",
+   "views": 18,
+   "likes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 2,
+   "actions_per_1k": 111.1
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 330,
+  "views": 214,
   "likes": 1,
-  "replies": 0,
+  "replies": 2,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1337,
+  "views": 1216,
   "likes": 10,
-  "replies": 41,
+  "replies": 39,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-12-16",
-   "views": 171
-  },
   {
    "date": "2026-12-17",
    "views": 99
@@ -635,7 +631,11 @@
   },
   {
    "date": "2026-12-23",
-   "views": 164
+   "views": 181
+  },
+  {
+   "date": "2026-12-24",
+   "views": 33
   }
  ],
  "link_clicks_7d": [
@@ -663,32 +663,32 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 164,
+ "views_1d": 33,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "юмор": {
-   "posts": 13,
-   "views": 511,
-   "replies": 12,
-   "likes": 1,
-   "avg_views": 39.3,
-   "avg_replies": 0.92
-  },
   "вопрос": {
    "posts": 11,
-   "views": 502,
+   "views": 507,
    "replies": 14,
    "likes": 0,
-   "avg_views": 45.6,
+   "avg_views": 46.1,
    "avg_replies": 1.27
   },
   "консультация": {
    "posts": 11,
-   "views": 342,
+   "views": 352,
    "replies": 4,
    "likes": 0,
-   "avg_views": 31.1,
+   "avg_views": 32.0,
    "avg_replies": 0.36
+  },
+  "юмор": {
+   "posts": 13,
+   "views": 497,
+   "replies": 14,
+   "likes": 1,
+   "avg_views": 38.2,
+   "avg_replies": 1.08
   },
   "знакомства": {
    "posts": 2,
