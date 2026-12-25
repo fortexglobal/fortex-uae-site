@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T03:46+04:00",
+ "at": "2026-12-25T04:01+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -267,7 +267,7 @@
    "include_byok": false
   },
   "usage": 47.02489585,
-  "usage_daily": 0.057897,
+  "usage_daily": 0,
   "usage_weekly": 0.2826443,
   "usage_monthly": 3.3164661,
   "byok_usage": 0,
@@ -306,7 +306,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2205,
+  "lines": 2207,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
