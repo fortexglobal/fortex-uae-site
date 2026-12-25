@@ -1,36 +1,6 @@
 {
- "generated": "2026-12-24T14:49+04:00",
+ "generated": "2026-12-25T08:19+04:00",
  "posts": [
-  {
-   "slug": "t-1210-zrya-privez",
-   "at": "2026-12-10T19:00+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DgxbTXlISP7",
-   "kind": "вопрос",
-   "text": "Дубайчане, какую ВЕЩЬ ИЗ ДОМА вы зря привезли в Дубай?\n\nНачну: ЗИМНЮЮ КУРТКУ, висит в шкафу третий год 👀",
-   "views": 42,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
-  {
-   "slug": "t-1210-vw-kripta-pasport",
-   "at": "2026-12-10T21:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/Dgxsd0Rmhq-",
-   "kind": "консультация",
-   "text": "Криптобиржа и российский паспорт, коротко:\n\n• Без Emirates ID верификация часто упирается в ПАСПОРТ\n• С Emirates ID ты Р",
-   "views": 32,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1211-chek-list-vyhod",
    "at": "2026-12-11T12:30+04:00",
@@ -337,14 +307,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhGSw78keIu",
    "kind": "знакомства",
    "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто чем занимается и СКОЛЬКО ВЫ уже в Дубае?\n\nЯ начну: Алексей, с командой помогаю ",
-   "views": 64,
+   "views": 66,
    "likes": 0,
    "replies": 5,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 5,
-   "actions_per_1k": 78.1
+   "actions_per_1k": 75.8
   },
   {
    "slug": "t-1219-stadii-zima",
@@ -547,7 +517,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhS5srBlBvX",
    "kind": "вопрос",
    "text": "Дубайчане, где будете смотреть САЛЮТ 31 декабря: у Бурдж Халифы, на Пальме или ДОМА С БАЛКОНА?\n\nОдним словом 👀",
-   "views": 27,
+   "views": 28,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -562,7 +532,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhTK4zcCf_w",
    "kind": "консультация",
    "text": "СТАДИИ ЕЗДЫ ПО ДУБАЮ:\n\n1. Такси везде, «зачем мне машина»\n2. Прокат на выходные, и каждый раз КОПИЯ ПАСПОРТА\n3. Делаешь ",
-   "views": 17,
+   "views": 28,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,19 +547,49 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhUx0yTm4sG",
    "kind": "юмор",
    "text": "ТИПЫ ЛЮДЕЙ в пробке на Шейх Зайде:\n\n1. Новичок: верит навигатору, который обещал «12 МИНУТ»\n2. Таксист: перестраивается ",
-   "views": 18,
+   "views": 32,
    "likes": 0,
    "replies": 2,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 2,
-   "actions_per_1k": 111.1
+   "actions_per_1k": 62.5
+  },
+  {
+   "slug": "t-1224-trata-bolshe",
+   "at": "2026-12-24T19:00+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhVedf8Fq_u",
+   "kind": "вопрос",
+   "text": "Дубайчане, на что вы КАЖДЫЙ МЕСЯЦ тратите больше, чем планировали?\n\nНачну: ДОСТАВКА, потому что спуститься в магазин вни",
+   "views": 34,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1224-vw-semya",
+   "at": "2026-12-24T21:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhVvotNFoUO",
+   "kind": "консультация",
+   "text": "Меня часто спрашивают: «А семью я смогу ПЕРЕВЕЗТИ, если у меня Virtual Work?»\n\nДа, можно. Virtual Work это резидентская ",
+   "views": 42,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 214,
+  "views": 336,
   "likes": 1,
   "replies": 2,
   "reposts": 0,
@@ -597,7 +597,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1216,
+  "views": 1338,
   "likes": 10,
   "replies": 39,
   "reposts": 0,
@@ -635,7 +635,7 @@
   },
   {
    "date": "2026-12-24",
-   "views": 33
+   "views": 155
   }
  ],
  "link_clicks_7d": [
@@ -663,40 +663,40 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 33,
+ "views_1d": 155,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "вопрос": {
-   "posts": 11,
-   "views": 507,
-   "replies": 14,
-   "likes": 0,
-   "avg_views": 46.1,
-   "avg_replies": 1.27
-  },
-  "консультация": {
-   "posts": 11,
-   "views": 352,
-   "replies": 4,
-   "likes": 0,
-   "avg_views": 32.0,
-   "avg_replies": 0.36
-  },
   "юмор": {
    "posts": 13,
-   "views": 497,
+   "views": 511,
    "replies": 14,
    "likes": 1,
-   "avg_views": 38.2,
+   "avg_views": 39.3,
    "avg_replies": 1.08
+  },
+  "вопрос": {
+   "posts": 11,
+   "views": 500,
+   "replies": 14,
+   "likes": 0,
+   "avg_views": 45.5,
+   "avg_replies": 1.27
   },
   "знакомства": {
    "posts": 2,
-   "views": 117,
+   "views": 119,
    "replies": 5,
    "likes": 0,
-   "avg_views": 58.5,
+   "avg_views": 59.5,
    "avg_replies": 2.5
+  },
+  "консультация": {
+   "posts": 11,
+   "views": 373,
+   "replies": 4,
+   "likes": 0,
+   "avg_views": 33.9,
+   "avg_replies": 0.36
   },
   "фото": {
    "posts": 2,
