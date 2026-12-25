@@ -65,10 +65,10 @@
 - [x] Что будет, если не закрыть остаток застройщику при сдаче дома → chto-budet-esli-ne-zakryt-ostatok-zastrojshhiku
 - [x] Ипотека на остаток или продажа квартиры до handover: что выгоднее → ipoteka-na-ostatok-ili-prodazha-kvartiry-do-handover
 - [x] Какие документы нужны для ипотеки на handover в Дубае → kakie-dokumenty-nuzhny-dlya-ipoteki-na-handover
-- [ ] Ипотека на handover с российским паспортом
-- [ ] Рабочая виза под ипотеку на handover: как это работает по шагам
-- [ ] Сколько банк даст на остаток при handover: до 60% стоимости
-- [ ] Building completion certificate: когда банк начнёт работать с объектом
+- [x] Ипотека на handover с российским паспортом → дубль ipoteka-v-dubae-s-pasportom-rf
+- [x] Рабочая виза под ипотеку на handover: как это работает по шагам → дубль rabochaya-viza-pod-ipoteku-po-shagam
+- [x] Сколько банк даст на остаток при handover: до 60% стоимости → дубль sdacha-doma-a-deneg-na-ostatok-net
+- [x] Building completion certificate: когда банк начнёт работать с объектом → building-completion-certificate-kogda-bank-nachnet-rabotat-s-obektom
 - [ ] Расходы при handover с ипотекой: что платить кроме остатка
 - [ ] Застройщик перенёс сдачу на 2027: как это влияет на ипотеку
 
