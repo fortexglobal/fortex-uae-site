@@ -89,7 +89,7 @@ cover: /covers/kakie-dokumenty-nuzhny-dlya-ipoteki-na-handover.jpg
 
 ### Шаг 7. После сдачи дома: оценка и финальное одобрение
 
-Что сделать: когда выйдет building completion certificate, банк заказывает оценку объекта и выдаёт финальное одобрение (offer letter).
+Что сделать: когда выйдет [building completion certificate](/articles/building-completion-certificate-kogda-bank-nachnet-rabotat-s-obektom/), банк заказывает оценку объекта и выдаёт финальное одобрение (offer letter).
 
 Как проверить: банк финансирует процент от меньшего из двух значений, цены и оценки. Сверьте сумму в offer letter с остатком из выписки застройщика.
 
