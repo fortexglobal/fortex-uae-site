@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-25T08:20+04:00",
+ "generated": "2026-12-25T14:58+04:00",
  "posts": [
-  {
-   "slug": "t-1211-chek-list-vyhod",
-   "at": "2026-12-11T12:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DgzTduHnBO_",
-   "kind": "юмор",
-   "text": "Дубайский чек-лист перед выходом из дома:\n\n• Телефон\n• Ключи от машины\n• EMIRATES ID, паспорт давно ЛЕЖИТ В ЯЩИКЕ\n• ТОЛС",
-   "views": 53,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1211-doroga-minuty",
    "at": "2026-12-11T19:00+04:00",
@@ -562,7 +547,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhVedf8Fq_u",
    "kind": "вопрос",
    "text": "Дубайчане, на что вы КАЖДЫЙ МЕСЯЦ тратите больше, чем планировали?\n\nНачну: ДОСТАВКА, потому что спуститься в магазин вни",
-   "views": 34,
+   "views": 41,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhVvotNFoUO",
    "kind": "консультация",
    "text": "Меня часто спрашивают: «А семью я смогу ПЕРЕВЕЗТИ, если у меня Virtual Work?»\n\nДа, можно. Virtual Work это резидентская ",
-   "views": 42,
+   "views": 45,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -585,30 +570,41 @@
    "shares": 0,
    "actions": 0,
    "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1225-stadii-pyatnica",
+   "at": "2026-12-25T12:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhXWnskFmb-",
+   "kind": "юмор",
+   "text": "СТАДИИ ПЯТНИЦЫ в Дубае:\n\n1. Утро: «Сегодня отдыхаю и НИКУДА НЕ ЕДУ»\n2. Полдень: бранч «на часик»\n3. Вечер: на входе пока",
+   "views": 36,
+   "likes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 4,
+   "actions_per_1k": 111.1
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 336,
+  "views": 214,
   "likes": 1,
-  "replies": 2,
+  "replies": 4,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1338,
-  "likes": 10,
-  "replies": 39,
+  "views": 1298,
+  "likes": 8,
+  "replies": 37,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-12-17",
-   "views": 99
-  },
   {
    "date": "2026-12-18",
    "views": 160
@@ -635,7 +631,11 @@
   },
   {
    "date": "2026-12-24",
-   "views": 155
+   "views": 164
+  },
+  {
+   "date": "2026-12-25",
+   "views": 50
   }
  ],
  "link_clicks_7d": [
@@ -663,23 +663,15 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 155,
+ "views_1d": 50,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "юмор": {
-   "posts": 13,
-   "views": 511,
-   "replies": 14,
-   "likes": 1,
-   "avg_views": 39.3,
-   "avg_replies": 1.08
-  },
   "вопрос": {
    "posts": 11,
-   "views": 500,
+   "views": 507,
    "replies": 14,
    "likes": 0,
-   "avg_views": 45.5,
+   "avg_views": 46.1,
    "avg_replies": 1.27
   },
   "знакомства": {
@@ -690,12 +682,20 @@
    "avg_views": 59.5,
    "avg_replies": 2.5
   },
+  "юмор": {
+   "posts": 13,
+   "views": 494,
+   "replies": 18,
+   "likes": 1,
+   "avg_views": 38.0,
+   "avg_replies": 1.38
+  },
   "консультация": {
    "posts": 11,
-   "views": 373,
+   "views": 376,
    "replies": 4,
    "likes": 0,
-   "avg_views": 33.9,
+   "avg_views": 34.2,
    "avg_replies": 0.36
   },
   "фото": {
