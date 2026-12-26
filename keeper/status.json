@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T03:50+04:00",
+ "at": "2026-12-26T04:06+04:00",
  "errors": [
   [
    "05.11 20:12",
@@ -267,7 +267,7 @@
    "include_byok": false
   },
   "usage": 47.07953545,
-  "usage_daily": 0.0546396,
+  "usage_daily": 0,
   "usage_weekly": 0.3372839,
   "usage_monthly": 3.3711057,
   "byok_usage": 0,
