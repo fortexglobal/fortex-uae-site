@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:20+04:00",
+ "generated": "2026-12-26T14:30+04:00",
  "posts": [
   {
    "slug": "t-1213-stadii-dostavka",
@@ -547,14 +547,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhXWnskFmb-",
    "kind": "юмор",
    "text": "СТАДИИ ПЯТНИЦЫ в Дубае:\n\n1. Утро: «Сегодня отдыхаю и НИКУДА НЕ ЕДУ»\n2. Полдень: бранч «на часик»\n3. Вечер: на входе пока",
-   "views": 51,
+   "views": 53,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 4,
-   "actions_per_1k": 78.4
+   "actions_per_1k": 75.5
   },
   {
    "slug": "t-1225-pochuvstvoval-doma",
@@ -562,7 +562,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhYDR3Cm2IN",
    "kind": "вопрос",
    "text": "Дубайчане, через СКОЛЬКО ВРЕМЕНИ вы почувствовали себя в Дубае ДОМА?\n\nОдним словом: неделя, год или ЕЩЁ НЕ ПОЧУВСТВОВАЛ ",
-   "views": 34,
+   "views": 37,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,38 +577,49 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhYUbQfIIw-",
    "kind": "знакомства",
    "text": "Дубай, ПОСЛЕДНЯЯ ПЯТНИЦА года, давайте знакомиться: кто чем занимается и что ПЛАНИРУЕТЕ НА 2027?\n\nЯ начну: Алексей, с ко",
-   "views": 30,
+   "views": 46,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 4,
-   "actions_per_1k": 133.3
+   "actions_per_1k": 87.0
+  },
+  {
+   "slug": "t-1226-kak-ponyat-novyi-god",
+   "at": "2026-12-26T12:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhZ7V05lap7",
+   "kind": "юмор",
+   "text": "Как понять, что Новый год ты встречаешь В ДУБАЕ:\n\n1. Ёлка стоит у бассейна, и никого это не смущает\n2. Шапка Деда Мороза",
+   "views": 27,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 338,
-  "likes": 1,
-  "replies": 8,
+  "views": 229,
+  "likes": 0,
+  "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1422,
-  "likes": 8,
-  "replies": 41,
+  "views": 1317,
+  "likes": 4,
+  "replies": 14,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-12-18",
-   "views": 160
-  },
   {
    "date": "2026-12-19",
    "views": 334
@@ -635,7 +646,11 @@
   },
   {
    "date": "2026-12-25",
-   "views": 174
+   "views": 194
+  },
+  {
+   "date": "2026-12-26",
+   "views": 35
   }
  ],
  "link_clicks_7d": [
@@ -663,23 +678,23 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 174,
+ "views_1d": 35,
  "link_clicks_7d_total": 0,
  "by_kind": {
   "юмор": {
-   "posts": 13,
-   "views": 515,
+   "posts": 14,
+   "views": 544,
    "replies": 18,
    "likes": 1,
-   "avg_views": 39.6,
-   "avg_replies": 1.38
+   "avg_views": 38.9,
+   "avg_replies": 1.29
   },
   "вопрос": {
    "posts": 11,
-   "views": 509,
+   "views": 512,
    "replies": 14,
    "likes": 0,
-   "avg_views": 46.3,
+   "avg_views": 46.5,
    "avg_replies": 1.27
   },
   "консультация": {
@@ -700,10 +715,10 @@
   },
   "знакомства": {
    "posts": 2,
-   "views": 96,
+   "views": 112,
    "replies": 9,
    "likes": 0,
-   "avg_views": 48.0,
+   "avg_views": 56.0,
    "avg_replies": 4.5
   }
  }
