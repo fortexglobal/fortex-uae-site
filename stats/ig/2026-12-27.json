@@ -1,0 +1,71 @@
+{
+ "generated": "2026-12-27T14:07+04:00",
+ "period": "последние 7 дней",
+ "account": {
+  "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current time is Sunday, 27-Dec-26 02:07:48 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Absi4Bj5m_xGa0EIcZu9dfC\"}}"
+ },
+ "account_7d": {
+  "reach": {
+   "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current t"
+  },
+  "views": {
+   "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current t"
+  },
+  "accounts_engaged": {
+   "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current t"
+  },
+  "total_interactions": {
+   "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current t"
+  },
+  "profile_links_taps": {
+   "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current t"
+  },
+  "follows_and_unfollows": {
+   "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current t"
+  }
+ },
+ "followers_history": [
+  {
+   "date": "2026-12-23",
+   "followers": null,
+   "media": null
+  },
+  {
+   "date": "2026-12-23",
+   "followers": null,
+   "media": null
+  },
+  {
+   "date": "2026-12-24",
+   "followers": null,
+   "media": null
+  },
+  {
+   "date": "2026-12-24",
+   "followers": null,
+   "media": null
+  },
+  {
+   "date": "2026-12-25",
+   "followers": null,
+   "media": null
+  },
+  {
+   "date": "2026-12-25",
+   "followers": null,
+   "media": null
+  },
+  {
+   "date": "2026-12-26",
+   "followers": null,
+   "media": null
+  },
+  {
+   "date": "2026-12-27",
+   "followers": null,
+   "media": null
+  }
+ ],
+ "media": [],
+ "media_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current time is Sunday, 27-Dec-26 02:07:49 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A-attPDQ_XWu_ITbtXFfFAc\"}}"
+}
