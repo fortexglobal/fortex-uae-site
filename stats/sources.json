@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:53Z",
+ "generated": "2026-12-27T10:13Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,19 +10,19 @@
   {
    "name": "Direct traffic",
    "v": [
-    78.0,
-    49.0,
-    30.8,
-    129.5
+    73.0,
+    48.0,
+    31.5,
+    103.7
    ]
   },
   {
    "name": "Social network traffic",
    "v": [
-    17.0,
     16.0,
-    23.5,
-    129.5
+    15.0,
+    25.0,
+    136.6
    ]
   },
   {
@@ -57,10 +57,10 @@
   {
    "name": "Other social network: identified by tags",
    "v": [
-    11.0,
     10.0,
-    18.2,
-    194.5
+    9.0,
+    20.0,
+    212.4
    ]
   },
   {
@@ -113,10 +113,10 @@
   {
    "name": "threads / social / None",
    "v": [
-    11.0,
     10.0,
-    18.2,
-    194.5
+    9.0,
+    20.0,
+    212.4
    ]
   },
   {
@@ -133,10 +133,10 @@
   {
    "name": "https://l.threads.com/",
    "v": [
-    7.0,
-    7.0,
-    14.3,
-    66.9
+    6.0,
+    6.0,
+    16.7,
+    75.3
    ]
   },
   {
@@ -198,10 +198,10 @@
   {
    "name": "l.threads.com",
    "v": [
-    7.0,
-    7.0,
-    14.3,
-    66.9
+    6.0,
+    6.0,
+    16.7,
+    75.3
    ]
   },
   {
@@ -254,19 +254,19 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    33.0,
-    27.0,
-    51.5,
-    90.8
+    28.0,
+    26.0,
+    57.1,
+    16.8
    ]
   },
   {
    "name": "https://fortex-uae.com/ipoteka/",
    "v": [
-    25.0,
-    25.0,
-    36.0,
-    20.4
+    24.0,
+    24.0,
+    33.3,
+    21.2
    ]
   },
   {
@@ -405,15 +405,6 @@
    ]
   },
   {
-   "name": "https://fortex-uae.com/ipoteka/?fbclid=ZgZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZBAxNTQ2MzA2NTA5MjExNDYxAEOoxhcBDjnPDsnoPKpSSjqASk6wmymyWkKvbUJQstvA-J1iSTceZ1-TeIqgkeLyGVM_aem_YZQKDNAGlrh3ZYmRst5Upw",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    16.0
-   ]
-  },
-  {
    "name": "https://fortex-uae.com/ipoteka/?fbclid=ZgZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZBAzNDE5NjI4MzA1MDI1OTE3AEOoxhcBJ2VsxbH1sSzb2RYCZ2yaRAvlJnmqHGFKCKcA4KcjwIRr1R8FkoRL9t2SI8Y_aem_XDR7OAmHkdFZqRlOncsJJA",
    "v": [
     1.0,
@@ -454,28 +445,28 @@
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    42.0,
-    33.0,
-    35.7,
-    39.6
+    41.0,
+    32.0,
+    36.6,
+    40.2
    ]
   },
   {
    "name": "United Arab Emirates / Abu Dhabi",
    "v": [
-    16.0,
-    5.0,
-    31.2,
-    438.6
+    12.0,
+    4.0,
+    33.3,
+    375.2
    ]
   },
   {
    "name": "United Arab Emirates / Sharjah",
    "v": [
-    11.0,
+    10.0,
     3.0,
-    27.3,
-    168.5
+    30.0,
+    183.9
    ]
   },
   {
@@ -650,15 +641,6 @@
    ]
   },
   {
-   "name": "United Kingdom / Basildon",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
    "name": "United Kingdom / Portree",
    "v": [
     1.0,
@@ -679,15 +661,6 @@
    ]
   },
   {
-   "name": "Direct traffic / Abu Dhabi",
-   "v": [
-    12.0,
-    1.0,
-    8.3,
-    584.8
-   ]
-  },
-  {
    "name": "Direct traffic / None",
    "v": [
     9.0,
@@ -697,12 +670,21 @@
    ]
   },
   {
-   "name": "Direct traffic / Sharjah",
+   "name": "Direct traffic / Abu Dhabi",
    "v": [
     9.0,
     1.0,
-    22.2,
-    87.6
+    11.1,
+    500.2
+   ]
+  },
+  {
+   "name": "Direct traffic / Sharjah",
+   "v": [
+    8.0,
+    1.0,
+    25.0,
+    96.8
    ]
   },
   {
@@ -717,10 +699,10 @@
   {
    "name": "Social network traffic / Dubai",
    "v": [
-    6.0,
     5.0,
-    16.7,
-    24.7
+    4.0,
+    20.0,
+    26.4
    ]
   },
   {
@@ -766,15 +748,6 @@
     1.0,
     0.0,
     15.0
-   ]
-  },
-  {
-   "name": "Direct traffic / Basildon",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -899,10 +872,10 @@
   {
    "name": "Smartphones / Mobile Safari",
    "v": [
-    74.0,
-    45.0,
-    32.4,
-    146.2
+    67.0,
+    42.0,
+    32.8,
+    123.5
    ]
   },
   {
@@ -995,15 +968,6 @@
     5.0,
     16.7,
     26.7
-   ]
-  },
-  {
-   "name": "2026-11-26 / Direct traffic",
-   "v": [
-    5.0,
-    2.0,
-    20.0,
-    505.8
    ]
   },
   {
@@ -1205,24 +1169,6 @@
    ]
   },
   {
-   "name": "2026-11-26 / None",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "2026-11-26 / Social network traffic",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    16.0
-   ]
-  },
-  {
    "name": "2026-11-28 / None",
    "v": [
     1.0,
@@ -1416,19 +1362,19 @@
   {
    "name": "New users",
    "v": [
-    75.0,
-    75.0,
-    42.7,
-    43.8
+    72.0,
+    72.0,
+    41.7,
+    45.4
    ]
   },
   {
    "name": "Returning users",
    "v": [
-    33.0,
+    29.0,
     4.0,
-    24.2,
-    273.7
+    27.6,
+    224.3
    ]
   }
  ]
