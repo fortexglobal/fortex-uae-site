@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-27T08:19+04:00",
+ "generated": "2026-12-27T14:38+04:00",
  "posts": [
-  {
-   "slug": "t-1213-stadii-dostavka",
-   "at": "2026-12-13T12:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/Dg4dD4LFjiW",
-   "kind": "юмор",
-   "text": "СТАДИИ ДОСТАВКИ в Дубае:\n\n1. Первая неделя: «Сам схожу, магазин же РЯДОМ»\n2. Месяц: всё в одном приложении\n3. Сделал EMI",
-   "views": 46,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1213-trata-udivlyaet",
    "at": "2026-12-13T19:00+04:00",
@@ -202,14 +187,14 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhDc50uGxHa",
    "kind": "вопрос",
    "text": "Дубайчане, какое ОДНО ПРИЛОЖЕНИЕ вы бы поставили новичку в Дубае ПЕРВЫМ?\n\nНачну: UAE PASS. А вы что посоветуете? 👀",
-   "views": 47,
+   "views": 48,
    "likes": 0,
    "replies": 4,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 4,
-   "actions_per_1k": 85.1
+   "actions_per_1k": 83.3
   },
   {
    "slug": "t-1217-vw-den-s-pasportom",
@@ -322,7 +307,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhKeq9wlckr",
    "kind": "юмор",
    "text": "СТАДИИ, когда на Новый год в Дубай прилетают родные:\n\n1. Составляешь программу НА КАЖДЫЙ ДЕНЬ\n2. День третий: мама спраш",
-   "views": 18,
+   "views": 19,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -592,7 +577,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhZ7V05lap7",
    "kind": "юмор",
    "text": "Как понять, что Новый год ты встречаешь В ДУБАЕ:\n\n1. Ёлка стоит у бассейна, и никого это не смущает\n2. Шапка Деда Мороза",
-   "views": 37,
+   "views": 41,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -607,7 +592,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhaoFZ1G27L",
    "kind": "вопрос",
    "text": "Дубайчане, какую ПРИВЫЧКУ из Дубая вы забрали бы с собой В ЛЮБУЮ СТРАНУ?\n\nНачну: здороваться с охраной и консьержем КАЖД",
-   "views": 45,
+   "views": 52,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -622,7 +607,22 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dha5QUJFXgv",
    "kind": "консультация",
    "text": "Непопулярное мнение: для криптобиржи в Дубае важнее не паспорт, а EMIRATES ID.\n\nС ним ты РЕЗИДЕНТ ОАЭ и проходишь верифи",
-   "views": 41,
+   "views": 45,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1227-stadii-chemodan",
+   "at": "2026-12-27T12:31+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhcgP6AnseB",
+   "kind": "юмор",
+   "text": "СТАДИИ ЧЕМОДАНА при переезде в Дубай:\n\n1. Везёшь пуховик, «вдруг пригодится»\n2. Пуховик живёт в шкафу ВТОРОЙ ГОД\n3. Папк",
+   "views": 19,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -634,7 +634,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 348,
+  "views": 199,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -642,18 +642,14 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1436,
-  "likes": 4,
-  "replies": 14,
+  "views": 1147,
+  "likes": 3,
+  "replies": 12,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-12-19",
-   "views": 334
-  },
   {
    "date": "2026-12-20",
    "views": 125
@@ -680,7 +676,11 @@
   },
   {
    "date": "2026-12-26",
-   "views": 154
+   "views": 171
+  },
+  {
+   "date": "2026-12-27",
+   "views": 28
   }
  ],
  "link_clicks_7d": [
@@ -708,32 +708,32 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 154,
+ "views_1d": 28,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "юмор": {
-   "posts": 14,
-   "views": 556,
-   "replies": 18,
-   "likes": 1,
-   "avg_views": 39.7,
-   "avg_replies": 1.29
-  },
   "вопрос": {
    "posts": 12,
-   "views": 562,
+   "views": 570,
    "replies": 14,
    "likes": 0,
-   "avg_views": 46.8,
+   "avg_views": 47.5,
    "avg_replies": 1.17
   },
   "консультация": {
    "posts": 12,
-   "views": 430,
+   "views": 434,
    "replies": 4,
    "likes": 0,
-   "avg_views": 35.8,
+   "avg_views": 36.2,
    "avg_replies": 0.33
+  },
+  "юмор": {
+   "posts": 14,
+   "views": 534,
+   "replies": 18,
+   "likes": 0,
+   "avg_views": 38.1,
+   "avg_replies": 1.29
   },
   "фото": {
    "posts": 2,
