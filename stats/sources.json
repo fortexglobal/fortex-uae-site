@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:13Z",
+ "generated": "2026-12-28T11:24Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,10 +10,10 @@
   {
    "name": "Direct traffic",
    "v": [
-    73.0,
-    48.0,
-    31.5,
-    103.7
+    70.0,
+    46.0,
+    32.9,
+    107.7
    ]
   },
   {
@@ -254,10 +254,10 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    28.0,
-    26.0,
-    57.1,
-    16.8
+    24.0,
+    24.0,
+    62.5,
+    18.1
    ]
   },
   {
@@ -423,6 +423,15 @@
    ]
   },
   {
+   "name": "https://fortex-uae.com/lp/ipoteka/",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
+  },
+  {
    "name": "https://fortex-uae.com/virtual-work/?fbclid=ZgZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZBAxNTQ2MzA2NTA5MjExNDYxAEOoxhcBNKMBbGz9E8s2BqUic85G1UnbP30Q5uVOdlsE5Ywu6A7_V8i2O4KmdynlJZg_aem_PqI_zvCMXsH_dYvJ8NHLug",
    "v": [
     1.0,
@@ -445,28 +454,28 @@
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    41.0,
+    42.0,
     32.0,
-    36.6,
-    40.2
+    38.1,
+    39.2
    ]
   },
   {
    "name": "United Arab Emirates / Abu Dhabi",
    "v": [
-    12.0,
+    11.0,
     4.0,
-    33.3,
-    375.2
+    36.4,
+    408.4
    ]
   },
   {
    "name": "United Arab Emirates / Sharjah",
    "v": [
-    10.0,
+    9.0,
     3.0,
-    30.0,
-    183.9
+    33.3,
+    203.3
    ]
   },
   {
@@ -503,15 +512,6 @@
     2.0,
     0.0,
     456.0
-   ]
-  },
-  {
-   "name": "Germany / None",
-   "v": [
-    2.0,
-    2.0,
-    50.0,
-    7.5
    ]
   },
   {
@@ -566,6 +566,15 @@
     1.0,
     0.0,
     15.0
+   ]
+  },
+  {
+   "name": "Germany / None",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
    ]
   },
   {
@@ -632,15 +641,6 @@
    ]
   },
   {
-   "name": "United Kingdom / None",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
    "name": "United Kingdom / Portree",
    "v": [
     1.0,
@@ -654,37 +654,28 @@
   {
    "name": "Direct traffic / Dubai",
    "v": [
-    31.0,
+    32.0,
     23.0,
-    29.0,
-    48.9
-   ]
-  },
-  {
-   "name": "Direct traffic / None",
-   "v": [
-    9.0,
-    9.0,
-    66.7,
-    52.0
+    31.2,
+    47.4
    ]
   },
   {
    "name": "Direct traffic / Abu Dhabi",
    "v": [
-    9.0,
+    8.0,
     1.0,
-    11.1,
-    500.2
+    12.5,
+    561.5
    ]
   },
   {
-   "name": "Direct traffic / Sharjah",
+   "name": "Direct traffic / None",
    "v": [
-    8.0,
-    1.0,
-    25.0,
-    96.8
+    7.0,
+    7.0,
+    71.4,
+    64.7
    ]
   },
   {
@@ -694,6 +685,15 @@
     7.0,
     14.3,
     29.1
+   ]
+  },
+  {
+   "name": "Direct traffic / Sharjah",
+   "v": [
+    7.0,
+    1.0,
+    28.6,
+    109.3
    ]
   },
   {
@@ -872,19 +872,19 @@
   {
    "name": "Smartphones / Mobile Safari",
    "v": [
-    67.0,
+    66.0,
     42.0,
-    32.8,
-    123.5
+    34.8,
+    125.1
    ]
   },
   {
    "name": "PC / Google Chrome",
    "v": [
-    20.0,
-    20.0,
+    18.0,
+    18.0,
     50.0,
-    21.3
+    22.8
    ]
   },
   {
@@ -995,15 +995,6 @@
     2.0,
     20.0,
     215.0
-   ]
-  },
-  {
-   "name": "2026-11-27 / Direct traffic",
-   "v": [
-    4.0,
-    3.0,
-    25.0,
-    8.5
    ]
   },
   {
@@ -1356,25 +1347,34 @@
     100.0,
     0.0
    ]
+  },
+  {
+   "name": "2026-12-27 / Direct traffic",
+   "v": [
+    1.0,
+    1.0,
+    100.0,
+    0.0
+   ]
   }
  ],
  "new_vs_return": [
   {
    "name": "New users",
    "v": [
-    72.0,
-    72.0,
-    41.7,
-    45.4
+    70.0,
+    70.0,
+    41.4,
+    46.5
    ]
   },
   {
    "name": "Returning users",
    "v": [
-    29.0,
+    28.0,
     4.0,
-    27.6,
-    224.3
+    32.1,
+    231.6
    ]
   }
  ]
