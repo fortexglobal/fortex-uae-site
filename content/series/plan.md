@@ -72,7 +72,7 @@
 - [x] Рабочая виза под ипотеку на handover: как это работает по шагам → дубль rabochaya-viza-pod-ipoteku-po-shagam
 - [x] Сколько банк даст на остаток при handover: до 60% стоимости → дубль sdacha-doma-a-deneg-na-ostatok-net
 - [x] Building completion certificate: когда банк начнёт работать с объектом → building-completion-certificate-kogda-bank-nachnet-rabotat-s-obektom
-- [ ] Расходы при handover с ипотекой: что платить кроме остатка
+- [x] Расходы при handover с ипотекой: что платить кроме остатка → rashody-pri-handover-s-ipotekoj
 - [ ] Застройщик перенёс сдачу на 2027: как это влияет на ипотеку
 
 ### [E] E-invoicing ОАЭ (электронные счета-фактуры)
