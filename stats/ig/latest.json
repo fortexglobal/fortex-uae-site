@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T15:15+04:00",
+ "generated": "2026-12-29T08:40+04:00",
  "period": "последние 7 дней",
  "account": {
-  "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current time is Monday, 28-Dec-26 03:15:01 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AYCCYPkckDAWKxDscMAcIOu\"}}"
+  "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current time is Monday, 28-Dec-26 20:40:46 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AxZhd46SK-nPn37R2kHqcfF\"}}"
  },
  "account_7d": {
   "reach": {
@@ -25,11 +25,6 @@
   }
  },
  "followers_history": [
-  {
-   "date": "2026-12-24",
-   "followers": null,
-   "media": null
-  },
   {
    "date": "2026-12-24",
    "followers": null,
@@ -64,8 +59,13 @@
    "date": "2026-12-28",
    "followers": null,
    "media": null
+  },
+  {
+   "date": "2026-12-29",
+   "followers": null,
+   "media": null
   }
  ],
  "media": [],
- "media_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current time is Monday, 28-Dec-26 03:15:02 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AnfJ6qaBYrWd3nTXSLSjM8z\"}}"
+ "media_error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 10:36:04 PST. The current time is Monday, 28-Dec-26 20:40:47 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AukTUNhOyG0It6tnGJcxDfq\"}}"
 }
