@@ -2,6 +2,9 @@
  "slug": "dannye-klientov-i-postavshchikov-k-e-invoicing-kak-proverit-trn",
  "title": "Данные клиентов и поставщиков к e-invoicing в ОАЭ: как проверить TRN",
  "post": "<b>Один неверный TRN, и электронный счёт не дойдёт до клиента 🧾</b>\n\nС 1 июля 2027 счета компаний ОАЭ идут через провайдера ASP в формате XML. Название, TRN, адрес, эмират и номер лицензии из карточки клиента попадают в обязательные поля\n\n<blockquote>В примере из статьи у поставщика стройматериалов 2 400 карточек, активны 1 150, а 70% счетов дают всего 120 клиентов. С них и начните</blockquote>\n\nЧто сделать уже в январе:\n🔹 отобрать контрагентов со счетами за 12 месяцев\n🔹 разнести эмират, город, TIN и лицензию по отдельным полям\n🔹 проверить формулой: TRN ровно 15 цифр, без дублей\n🔹 сверить крупных клиентов с реестром FTA\n\nВ статье 8 шагов, таблица обязательных полей Минфина и сроки для компании с тысячей карточек ✅\n\n<a href=\"https://fortex-uae.com/articles/dannye-klientov-i-postavshchikov-k-e-invoicing-kak-proverit-trn/?utm_source=telegram&amp;utm_campaign=channel\">Читать статью</a> / <a href=\"https://t.me/Fortex_Dubai\">Задать вопрос</a>",
- "status": "approved",
- "approved_at": "2026-12-29T13:52:29+04:00"
+ "status": "published",
+ "approved_at": "2026-12-29T13:52:29+04:00",
+ "published_at": "2026-12-29T19:23+04:00",
+ "url": "https://fortex-uae.com/articles/dannye-klientov-i-postavshchikov-k-e-invoicing-kak-proverit-trn/",
+ "channel_post": "https://t.me/fortex_uae/58"
 }
