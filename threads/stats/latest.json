@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-30T08:20+04:00",
+ "generated": "2026-12-30T15:08+04:00",
  "posts": [
-  {
-   "slug": "t-1216-stadii-moll",
-   "at": "2026-12-16T12:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DhALcZGnBHL",
-   "kind": "юмор",
-   "text": "СТАДИИ ПОХОДА В МОЛЛ в Дубае:\n\n1. «Зайду НА ПЯТЬ МИНУТ, только за носками»\n2. Через час пьёшь кофе и не помнишь, с какой",
-   "views": 56,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1216-kogo-slozhno-nayti",
    "at": "2026-12-16T19:00+04:00",
@@ -532,7 +517,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhdeFC2mAKz",
    "kind": "консультация",
    "text": "Как понять, что ты ПЕРЕПЛАЧИВАЕШЬ за свой Emirates ID:\n\n• Открыл компанию только ради визы\n• Каждый месяц платишь себе З",
-   "views": 66,
+   "views": 70,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -547,7 +532,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhhpuUhlUPa",
    "kind": "юмор",
    "text": "Как понять, что ты в Дубае УЖЕ НЕ ТУРИСТ:\n\n1. На пляж ходишь только ПОСЛЕ ПЯТИ\n2. Из машины в молл попадаешь, ни разу не",
-   "views": 48,
+   "views": 50,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -562,7 +547,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhiWXLklv9T",
    "kind": "вопрос",
    "text": "Дубайчане, какая сумма В МЕСЯЦ для вас в Дубае это «НОРМАЛЬНО ЖИТЬ», без роскоши, но и без экономии на всём?\n\nОдной цифр",
-   "views": 57,
+   "views": 58,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,7 +562,22 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dhinp3jHGzL",
    "kind": "консультация",
    "text": "СТАДИИ получения Emirates ID с фастрэком:\n\n1. Отдаёшь нам ТОЛЬКО ПАСПОРТ И ФОТО\n2. Один день: медосмотр и отпечатки, ВСЁ",
-   "views": 58,
+   "views": 59,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1230-stadii-bashnya",
+   "at": "2026-12-30T12:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhkOlKwHPPi",
+   "kind": "юмор",
+   "text": "СТАДИИ ЖИЗНИ В БАШНЕ в Дубае:\n\n1. «Беру 40-й этаж, ради ВИДА»\n2. Утром ждёшь лифт дольше, чем ЕДЕШЬ В ОФИС\n3. Соседей зн",
+   "views": 18,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -589,7 +589,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 265,
+  "views": 218,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -597,18 +597,14 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1289,
-  "likes": 3,
+  "views": 1153,
+  "likes": 2,
   "replies": 10,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-12-22",
-   "views": 166
-  },
   {
    "date": "2026-12-23",
    "views": 181
@@ -635,7 +631,11 @@
   },
   {
    "date": "2026-12-29",
-   "views": 188
+   "views": 191
+  },
+  {
+   "date": "2026-12-30",
+   "views": 27
   }
  ],
  "link_clicks_7d": [
@@ -663,32 +663,32 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 188,
+ "views_1d": 27,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "юмор": {
-   "posts": 13,
-   "views": 542,
-   "replies": 18,
-   "likes": 5,
-   "avg_views": 41.7,
-   "avg_replies": 1.38
-  },
   "вопрос": {
    "posts": 11,
-   "views": 507,
+   "views": 508,
    "replies": 12,
    "likes": 2,
-   "avg_views": 46.1,
+   "avg_views": 46.2,
    "avg_replies": 1.09
   },
   "консультация": {
    "posts": 11,
-   "views": 448,
+   "views": 453,
    "replies": 2,
    "likes": 0,
-   "avg_views": 40.7,
+   "avg_views": 41.2,
    "avg_replies": 0.18
+  },
+  "юмор": {
+   "posts": 13,
+   "views": 506,
+   "replies": 18,
+   "likes": 5,
+   "avg_views": 38.9,
+   "avg_replies": 1.38
   },
   "знакомства": {
    "posts": 2,
