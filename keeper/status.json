@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T11:46+04:00",
+ "at": "2026-12-30T12:02+04:00",
  "errors": [
   [
    "07.11 03:45",
@@ -96,12 +96,12 @@
  "apify_left": null,
  "site": {
   "code": 404,
-  "body": "Not Found - Request ID: 01MB2Y597GG7PRB02SA6NA3NBR",
-  "fails": 12
+  "body": "Not Found - Request ID: 01MB2Z9YB0S9QMBW57H3VDT11C",
+  "fails": 14
  },
  "alerts": {
   "llm": "26.10 21:11",
-  "site": "30.12 09:51"
+  "site": "30.12 11:58"
  },
  "services": {
   "radar": "active",
@@ -312,7 +312,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2186,
+  "lines": 2191,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
