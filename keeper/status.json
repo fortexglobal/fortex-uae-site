@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T17:59+04:00",
+ "at": "2026-12-30T18:14+04:00",
  "errors": [
   [
    "07.11 03:45",
@@ -245,7 +245,7 @@
   "is_provisioning_key": false,
   "limit": 100,
   "limit_reset": null,
-  "limit_remaining": 52.54932815,
+  "limit_remaining": 52.54619615,
   "include_byok_in_limit": false,
   "budgets": [
    {
@@ -253,8 +253,8 @@
     "guardrail_id": null,
     "budget_id": null,
     "limit_usd": 100,
-    "spend_usd": 47.45067185,
-    "remaining_usd": 52.54932815,
+    "spend_usd": 47.45380385,
+    "remaining_usd": 52.54619615,
     "reset_interval": null,
     "resets_at": null,
     "include_byok": false
@@ -265,16 +265,16 @@
    "guardrail_id": null,
    "budget_id": null,
    "limit_usd": 100,
-   "spend_usd": 47.45067185,
-   "remaining_usd": 52.54932815,
+   "spend_usd": 47.45380385,
+   "remaining_usd": 52.54619615,
    "reset_interval": null,
    "resets_at": null,
    "include_byok": false
   },
-  "usage": 47.45067185,
-  "usage_daily": 0.0555882,
-  "usage_weekly": 0.3550384,
-  "usage_monthly": 3.7422421,
+  "usage": 47.45380385,
+  "usage_daily": 0.0587202,
+  "usage_weekly": 0.3581704,
+  "usage_monthly": 3.7453741,
   "byok_usage": 0,
   "byok_usage_daily": 0,
   "byok_usage_weekly": 0,
@@ -311,7 +311,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2144,
+  "lines": 2146,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
