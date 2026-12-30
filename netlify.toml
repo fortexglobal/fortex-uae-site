@@ -1,6 +1,8 @@
 [build]
-  # собираем только если поменялся сам сайт (экономим кредиты Netlify)
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- build.py content static netlify netlify.toml tools/redesign"
+  # 30.12: выкладка раз в день. Собираем только коммит с меткой [deploy] в сообщении
+  # (её ставит задача статей после обложки). Остальные правки копятся и уходят с ближайшей выкладкой.
+  # Каждая выкладка стоит 15 кредитов Netlify; тариф Personal: 1000 кредитов в месяц.
+  ignore = "if git log -1 --pretty=%B | grep -qF '[deploy]'; then exit 1; else exit 0; fi"
   command = "python3 build.py"
   publish = "public"
   functions = "netlify/functions"
