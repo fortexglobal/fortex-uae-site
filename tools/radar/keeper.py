@@ -7,6 +7,7 @@
 Сообщения: бот радара → владельцу. Одна и та же проблема не чаще раза в 6 часов, о восстановлении пишет отдельно.
 Настройки: /opt/keeper/keeper.env (KEY=VALUE), состояние: /opt/keeper/state.json.
 """
+import re
 import glob, json, os, subprocess, time, traceback, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
@@ -371,7 +372,9 @@ def health():
         except Exception:
             pass
     if every("site", 10):
-        code, _ = http("https://fortex-uae.com/", timeout=20)
+        code, body = http("https://fortex-uae.com/", timeout=20)
+        S["site_code"] = code  # 30.12: код и начало ответа видно в status.json (причина падения: Netlify, домен)
+        S["site_body"] = re.sub(r"\s+", " ", str(body))[:300] if code != 200 else ""
         if code != 200:
             S["site_fail"] = S.get("site_fail", 0) + 1
             if S["site_fail"] >= 2:
@@ -427,6 +430,7 @@ def push_status():
     import base64
     st = {"at": datetime.now(DUBAI).isoformat(timespec="minutes"), "errors": S.get("errors", []),
           "openrouter_left": S.get("openrouter_left"), "apify_left": S.get("apify_left"),
+          "site": {"code": S.get("site_code"), "body": S.get("site_body", ""), "fails": S.get("site_fail", 0)},
           "alerts": {k: datetime.fromtimestamp(v, DUBAI).strftime("%d.%m %H:%M") for k, v in S.get("alerts", {}).items()},
           "services": {svc: subprocess.run(["systemctl", "is-active", svc], capture_output=True, text=True).stdout.strip() for svc in ("radar", "leadbot", "keeper")},
           "radar_files": {f: datetime.fromtimestamp(os.path.getmtime(os.path.join("/opt/radar", os.path.basename(f))), DUBAI).strftime("%d.%m %H:%M") for f in sum(RADAR_FILES.values(), []) if os.path.exists(os.path.join("/opt/radar", os.path.basename(f)))}}
