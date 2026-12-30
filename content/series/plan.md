@@ -111,6 +111,6 @@
 - [x] Почему банк ОАЭ отказал россиянину и что делать дальше → дубль pochemu-banki-oae-otkazyvayut, bank-oae-otkazal-nastoyashchaya-prichina
 - [x] Счёт в ОАЭ для россиянина без резидентства → дубль mozhno-li-otkryt-schet-v-oae-udalenno-s-rossijskim-pasportom
 - [x] Какие документы нужны россиянину для счёта в банке ОАЭ → kakie-dokumenty-nuzhny-rossiyaninu-dlya-scheta-v-banke-oae
-- [ ] Банк ОАЭ заморозил счёт россиянина: причины и что делать
-- [ ] Корпоративный счёт в ОАЭ для компании с владельцем из России
+- [x] Банк ОАЭ заморозил счёт россиянина: причины и что делать → дубль bank-oae-zamorozil-schet
+- [x] Корпоративный счёт в ОАЭ для компании с владельцем из России → korporativnyj-schet-v-oae-dlya-kompanii-s-vladelcem-iz-rossii
 - [ ] Как перевести деньги из России на счёт в ОАЭ легально
