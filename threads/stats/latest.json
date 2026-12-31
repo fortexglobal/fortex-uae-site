@@ -1,21 +1,6 @@
 {
- "generated": "2026-12-31T08:19+04:00",
+ "generated": "2026-12-31T15:27+04:00",
  "posts": [
-  {
-   "slug": "t-1217-stadii-angliyskiy",
-   "at": "2026-12-17T12:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DhCwO1uFnBO",
-   "kind": "юмор",
-   "text": "СТАДИИ АНГЛИЙСКОГО в Дубае:\n\n1. «Сначала подтяну язык, ПОТОМ заговорю»\n2. Месяц: объясняешь мастеру, что течёт кран, ЖЕС",
-   "views": 38,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1217-pervoe-prilozhenie",
    "at": "2026-12-17T19:00+04:00",
@@ -547,7 +532,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhkOlKwHPPi",
    "kind": "юмор",
    "text": "СТАДИИ ЖИЗНИ В БАШНЕ в Дубае:\n\n1. «Беру 40-й этаж, ради ВИДА»\n2. Утром ждёшь лифт дольше, чем ЕДЕШЬ В ОФИС\n3. Соседей зн",
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -562,7 +547,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/Dhk7M_ZkQ6K",
    "kind": "вопрос",
    "text": "Дубайчане, куда вы ПЕРВЫМ ДЕЛОМ ведёте гостей, которые прилетели НА ПРАЗДНИКИ?\n\nНачну: на набережную на закате, там все ",
-   "views": 33,
+   "views": 36,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,7 +562,22 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhlMX_yCZgV",
    "kind": "консультация",
    "text": "Меня часто спрашивают: «А С МОИМ ПАСПОРТОМ Virtual Work можно?»\n\nПодходят: Россия, Украина, Беларусь, Армения, Грузия, Я",
-   "views": 31,
+   "views": 39,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1231-stadii-31-dekabrya",
+   "at": "2026-12-31T12:31+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhmzaDrm7Ft",
+   "kind": "юмор",
+   "text": "СТАДИИ 31 ДЕКАБРЯ в Дубае:\n\n1. Утро: «В этом году встречаем СКРОМНО, дома»\n2. Обед: узнаёшь цену столика С ВИДОМ НА САЛЮ",
+   "views": 25,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -589,7 +589,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 323,
+  "views": 177,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -597,18 +597,14 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1258,
-  "likes": 2,
-  "replies": 10,
+  "views": 1122,
+  "likes": 1,
+  "replies": 8,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-12-23",
-   "views": 181
-  },
   {
    "date": "2026-12-24",
    "views": 164
@@ -635,7 +631,11 @@
   },
   {
    "date": "2026-12-30",
-   "views": 132
+   "views": 136
+  },
+  {
+   "date": "2026-12-31",
+   "views": 41
   }
  ],
  "link_clicks_7d": [
@@ -663,32 +663,32 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 132,
+ "views_1d": 41,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "юмор": {
-   "posts": 13,
-   "views": 514,
-   "replies": 18,
-   "likes": 5,
-   "avg_views": 39.5,
-   "avg_replies": 1.38
-  },
   "вопрос": {
    "posts": 11,
-   "views": 507,
+   "views": 510,
    "replies": 12,
    "likes": 2,
-   "avg_views": 46.1,
+   "avg_views": 46.4,
    "avg_replies": 1.09
   },
   "консультация": {
    "posts": 11,
-   "views": 456,
+   "views": 464,
    "replies": 0,
    "likes": 0,
-   "avg_views": 41.5,
+   "avg_views": 42.2,
    "avg_replies": 0.0
+  },
+  "юмор": {
+   "posts": 13,
+   "views": 502,
+   "replies": 18,
+   "likes": 5,
+   "avg_views": 38.6,
+   "avg_replies": 1.38
   },
   "знакомства": {
    "posts": 2,
