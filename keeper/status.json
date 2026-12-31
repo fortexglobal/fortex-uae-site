@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T22:35+04:00",
+ "at": "2026-12-31T22:51+04:00",
  "errors": [
   [
    "07.11 03:45",
@@ -100,8 +100,7 @@
   "fails": 0
  },
  "alerts": {
-  "llm": "26.10 21:11",
-  "gh-dispatch": "31.12 22:34"
+  "llm": "26.10 21:11"
  },
  "services": {
   "radar": "active",
@@ -312,7 +311,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2044,
+  "lines": 2043,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
