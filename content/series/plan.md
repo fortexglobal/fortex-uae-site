@@ -84,7 +84,7 @@
 - [x] Как проверить готовность компании ОАЭ к e-invoicing: пошаговая диагностика → kak-proverit-gotovnost-kompanii-k-e-invoicing
 - [x] E-invoicing для торговой компании и дистрибьютора в ОАЭ: пошаговый план → e-invoicing-dlya-torgovoj-kompanii-i-distribyutora-v-oae
 - [x] Данные клиентов и поставщиков к e-invoicing в ОАЭ: как проверить TRN и реквизиты → dannye-klientov-i-postavshchikov-k-e-invoicing-kak-proverit-trn
-- [ ] Как подключить ASP к ERP или бухгалтерии компании в ОАЭ
+- [x] Как подключить ASP к ERP или бухгалтерии компании в ОАЭ → kak-podklyuchit-asp-k-erp-ili-buhgalterii-kompanii-v-oae
 - [ ] E-invoicing для логистической компании в ОАЭ: что сделать до 1 июля 2027
 - [ ] Входящие электронные инвойсы в ОАЭ: как автоматизировать приём и проверку
 - [ ] E-invoicing для поставщика стройматериалов в ОАЭ
