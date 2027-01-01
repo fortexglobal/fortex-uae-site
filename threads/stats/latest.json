@@ -1,36 +1,6 @@
 {
- "generated": "2026-12-31T15:27+04:00",
+ "generated": "2027-01-01T08:20+04:00",
  "posts": [
-  {
-   "slug": "t-1217-pervoe-prilozhenie",
-   "at": "2026-12-17T19:00+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DhDc50uGxHa",
-   "kind": "вопрос",
-   "text": "Дубайчане, какое ОДНО ПРИЛОЖЕНИЕ вы бы поставили новичку в Дубае ПЕРВЫМ?\n\nНачну: UAE PASS. А вы что посоветуете? 👀",
-   "views": 53,
-   "likes": 1,
-   "replies": 4,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 4,
-   "actions_per_1k": 75.5
-  },
-  {
-   "slug": "t-1217-vw-den-s-pasportom",
-   "at": "2026-12-17T21:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DhDuEhUmgbB",
-   "kind": "консультация",
-   "text": "Один день в Дубае С ПАСПОРТОМ В КАРМАНЕ:\n\n• Утро, ресепшен: «Ваш документ?»\n• Обед, банк: «А EMIRATES ID есть?»\n• Вечер,",
-   "views": 18,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
   {
    "slug": "t-1218-kak-ponyat-davno",
    "at": "2026-12-18T12:31+04:00",
@@ -487,7 +457,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhhpuUhlUPa",
    "kind": "юмор",
    "text": "Как понять, что ты в Дубае УЖЕ НЕ ТУРИСТ:\n\n1. На пляж ходишь только ПОСЛЕ ПЯТИ\n2. Из машины в молл попадаешь, ни разу не",
-   "views": 50,
+   "views": 51,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -562,7 +532,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhlMX_yCZgV",
    "kind": "консультация",
    "text": "Меня часто спрашивают: «А С МОИМ ПАСПОРТОМ Virtual Work можно?»\n\nПодходят: Россия, Украина, Беларусь, Армения, Грузия, Я",
-   "views": 39,
+   "views": 47,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -577,7 +547,37 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhmzaDrm7Ft",
    "kind": "юмор",
    "text": "СТАДИИ 31 ДЕКАБРЯ в Дубае:\n\n1. Утро: «В этом году встречаем СКРОМНО, дома»\n2. Обед: узнаёшь цену столика С ВИДОМ НА САЛЮ",
-   "views": 25,
+   "views": 34,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1231-dva-raza",
+   "at": "2026-12-31T19:00+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/Dhnf_7RkRU8",
+   "kind": "вопрос",
+   "text": "Дубайчане, честно: Новый год встречаете ДВА РАЗА, по Дубаю и в 01:00 ПО МОСКВЕ?\n\nНачну: да, и второй раз ВСЕГДА ВЕСЕЛЕЕ ",
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-1231-vw-obeshaniya-2027",
+   "at": "2026-12-31T21:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhnxJX5ke8Y",
+   "kind": "консультация",
+   "text": "Обещания себе на 2027 в Дубае:\n\n1. Больше спорта\n2. Меньше доставки\n3. Перестать носить ПАСПОРТ В КАРМАНЕ и сделать EMIR",
+   "views": 57,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -589,7 +589,7 @@
  ],
  "errors": [],
  "account_1d": {
-  "views": 177,
+  "views": 258,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -597,7 +597,7 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1122,
+  "views": 1203,
   "likes": 1,
   "replies": 8,
   "reposts": 0,
@@ -635,7 +635,7 @@
   },
   {
    "date": "2026-12-31",
-   "views": 41
+   "views": 122
   }
  ],
  "link_clicks_7d": [
@@ -663,32 +663,24 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 41,
+ "views_1d": 122,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "вопрос": {
-   "posts": 11,
-   "views": 510,
-   "replies": 12,
-   "likes": 2,
-   "avg_views": 46.4,
-   "avg_replies": 1.09
-  },
-  "консультация": {
-   "posts": 11,
-   "views": 464,
-   "replies": 0,
-   "likes": 0,
-   "avg_views": 42.2,
-   "avg_replies": 0.0
-  },
   "юмор": {
    "posts": 13,
-   "views": 502,
+   "views": 512,
    "replies": 18,
    "likes": 5,
-   "avg_views": 38.6,
+   "avg_views": 39.4,
    "avg_replies": 1.38
+  },
+  "вопрос": {
+   "posts": 11,
+   "views": 461,
+   "replies": 8,
+   "likes": 1,
+   "avg_views": 41.9,
+   "avg_replies": 0.73
   },
   "знакомства": {
    "posts": 2,
@@ -697,6 +689,14 @@
    "likes": 0,
    "avg_views": 60.0,
    "avg_replies": 4.5
+  },
+  "консультация": {
+   "posts": 11,
+   "views": 511,
+   "replies": 0,
+   "likes": 0,
+   "avg_views": 46.5,
+   "avg_replies": 0.0
   },
   "фото": {
    "posts": 2,
