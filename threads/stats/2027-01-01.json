@@ -1,21 +1,6 @@
 {
- "generated": "2027-01-01T08:21+04:00",
+ "generated": "2027-01-01T15:41+04:00",
  "posts": [
-  {
-   "slug": "t-1218-kak-ponyat-davno",
-   "at": "2026-12-18T12:31+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DhFVGBEluyx",
-   "kind": "юмор",
-   "text": "Как понять, что ты в Дубае ДАВНО:\n\n1. Расстояние меряешь в МИНУТАХ, а не в километрах\n2. Дождь на 10 минут, и все планы ",
-   "views": 60,
-   "likes": 2,
-   "replies": 6,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 6,
-   "actions_per_1k": 100.0
-  },
   {
    "slug": "t-1218-klyalis-ne-delat",
    "at": "2026-12-18T19:01+04:00",
@@ -172,7 +157,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhOBSkooCCo",
    "kind": "консультация",
    "text": "Меня часто спрашивают: зачем мне Emirates ID, если нужен просто СЧЁТ В БАНКЕ ОАЭ?\n\n• Без Emirates ID личный счёт для нер",
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -547,7 +532,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhmzaDrm7Ft",
    "kind": "юмор",
    "text": "СТАДИИ 31 ДЕКАБРЯ в Дубае:\n\n1. Утро: «В этом году встречаем СКРОМНО, дома»\n2. Обед: узнаёшь цену столика С ВИДОМ НА САЛЮ",
-   "views": 34,
+   "views": 36,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -585,11 +570,26 @@
    "shares": 0,
    "actions": 0,
    "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-0101-tipy-plyazh-1-yanvarya",
+   "at": "2027-01-01T12:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhpYKmTHLpm",
+   "kind": "юмор",
+   "text": "ТИПЫ ЛЮДЕЙ на пляже 1 января в Дубае:\n\n1. Турист: купается, потому что дома МИНУС ДВАДЦАТЬ\n2. Новичок: шлёт родным фото ",
+   "views": 77,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 258,
+  "views": 202,
   "likes": 0,
   "replies": 0,
   "reposts": 0,
@@ -597,18 +597,14 @@
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1203,
-  "likes": 1,
-  "replies": 8,
+  "views": 1119,
+  "likes": 0,
+  "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-12-24",
-   "views": 164
-  },
   {
    "date": "2026-12-25",
    "views": 194
@@ -635,7 +631,11 @@
   },
   {
    "date": "2026-12-31",
-   "views": 122
+   "views": 124
+  },
+  {
+   "date": "2027-01-01",
+   "views": 78
   }
  ],
  "link_clicks_7d": [
@@ -663,17 +663,9 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 122,
+ "views_1d": 78,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "юмор": {
-   "posts": 13,
-   "views": 512,
-   "replies": 18,
-   "likes": 5,
-   "avg_views": 39.4,
-   "avg_replies": 1.38
-  },
   "вопрос": {
    "posts": 11,
    "views": 461,
@@ -690,9 +682,17 @@
    "avg_views": 60.0,
    "avg_replies": 4.5
   },
+  "юмор": {
+   "posts": 13,
+   "views": 531,
+   "replies": 12,
+   "likes": 3,
+   "avg_views": 40.8,
+   "avg_replies": 0.92
+  },
   "консультация": {
    "posts": 11,
-   "views": 511,
+   "views": 512,
    "replies": 0,
    "likes": 0,
    "avg_views": 46.5,
