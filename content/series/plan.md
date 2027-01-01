@@ -73,7 +73,7 @@
 - [x] Сколько банк даст на остаток при handover: до 60% стоимости → дубль sdacha-doma-a-deneg-na-ostatok-net
 - [x] Building completion certificate: когда банк начнёт работать с объектом → building-completion-certificate-kogda-bank-nachnet-rabotat-s-obektom
 - [x] Расходы при handover с ипотекой: что платить кроме остатка → rashody-pri-handover-s-ipotekoj
-- [ ] Застройщик перенёс сдачу на 2027: как это влияет на ипотеку
+- [x] Застройщик перенёс сдачу на 2027: как это влияет на ипотеку → zastrojshhik-perenes-sdachu-kak-eto-vliyaet-na-ipoteku
 
 ### [E] E-invoicing ОАЭ (электронные счета-фактуры)
 - [x] E-invoicing в ОАЭ 2027: что должен сделать малый бизнес → e-invoicing-v-oae-2027-malyj-biznes
