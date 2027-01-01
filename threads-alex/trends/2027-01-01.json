@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-01",
+ "queries": [
+  "аренда Дубай",
+  "переезд в Дубай"
+ ],
+ "note": "Один запуск (первый упал из-за неверного поля ввода, 0 $). Вернулось 20 постов, все по «аренда Дубай», 7 из них одинаковая реклама недвижимости. Заходит простой личный вопрос «Дубай, кто ещё…» от маленьких аккаунтов (15 и 125 подписчиков, 1 895 и 305 просмотров, 9-12 ответов) и полезная новость дня (цены на бензин 1 января, 5 986 просмотров). Авторов до 3000 подписчиков с 5000+ просмотров нет.",
+ "top": [
+  {
+   "username": "cabriolifedubai",
+   "url": "https://www.threads.com/@cabriolifedubai/post/DhoCkiuozDF",
+   "sut": "первые новости 2027: новые цены на бензин списком",
+   "priem": "полезная новость дня, цифры было/стало",
+   "dlina": "список",
+   "views": 5986,
+   "replies": 2
+  },
+  {
+   "username": "naatalllia_",
+   "url": "https://www.threads.com/@naatalllia_/post/DhlZZJmoP8T",
+   "sut": "Дубай, где отмечать Новый год? или остаться дома",
+   "priem": "прямой вопрос всему Дубаю с самоиронией",
+   "dlina": "короткий",
+   "views": 1895,
+   "replies": 9
+  },
+  {
+   "username": "ddnnnzh",
+   "url": "https://www.threads.com/@ddnnnzh/post/DhnKclbEYXi",
+   "sut": "где встречаете Новый год в Дубае",
+   "priem": "вопрос одной строкой",
+   "dlina": "одна-строка",
+   "views": 636,
+   "replies": 3
+  },
+  {
+   "username": "leadingbyadream",
+   "url": "https://www.threads.com/@leadingbyadream/post/DhnOCQEI9pV",
+   "sut": "кто тоже празднует Новый год один",
+   "priem": "уязвимый личный вопрос, поиск своих",
+   "dlina": "одна-строка",
+   "views": 305,
+   "replies": 12
+  },
+  {
+   "username": "setun.car.rental",
+   "url": "https://www.threads.com/@setun.car.rental/post/DhmoQRMoA2G",
+   "sut": "тест: что грозит за бокал за рулём в ОАЭ",
+   "priem": "викторина с ответом в ветке",
+   "dlina": "средний",
+   "views": 189,
+   "replies": 0
+  },
+  {
+   "username": "barakhlo_dubai",
+   "url": "https://www.threads.com/@barakhlo_dubai/post/Dhnc12OCOJb",
+   "sut": "покупатель в Марине, шкаф в Мирдифе: кто платит за фургон",
+   "priem": "бытовой спор с районами",
+   "dlina": "короткий",
+   "views": 21,
+   "replies": 1
+  },
+  {
+   "username": "pochemtam",
+   "url": "https://www.threads.com/@pochemtam/post/DhnS4igGP9j",
+   "sut": "доля зарплаты на аренду 1-спальни по городам, Дубай 58%",
+   "priem": "рейтинг городов цифрами",
+   "dlina": "список",
+   "views": 40,
+   "replies": 0
+  },
+  {
+   "username": "storums.ai",
+   "url": "https://www.threads.com/@storums.ai/post/Dhm70FVnhw8",
+   "sut": "поздравление рантье: закрываем Excel до января",
+   "priem": "праздничный юмор для ниши",
+   "dlina": "средний",
+   "views": 2,
+   "replies": 0
+  }
+ ]
+}
