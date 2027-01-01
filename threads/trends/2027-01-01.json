@@ -1,0 +1,140 @@
+{
+ "date": "2027-01-01",
+ "queries": [
+  "жизнь в Дубае",
+  "аренда Дубай"
+ ],
+ "note": "Apify: вход keywords (массив), не search_query. Из 40 постов отобраны русские про Дубай без рекламы. Лидер: вопрос «кто приехал на неделю и остался» (34 ответа, 3294 просмотра), совпадает с нашим эталоном. Следующий запуск ~08.01: Emirates ID, переезд в Дубай.",
+ "posts": [
+  {
+   "username": "karina_bulanova_",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@karina_bulanova_/post/DhXxUDao6Wn",
+   "gist": "Вопрос городу: кто приехал на неделю и остался",
+   "device": "вопрос-признание, узнаваемая ситуация",
+   "format": "вопрос",
+   "length": 103,
+   "views": 3294,
+   "replies": 34,
+   "likes": 136,
+   "score": 238
+  },
+  {
+   "username": "cabriolifedubai",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@cabriolifedubai/post/DhoCkiuozDF",
+   "gist": "Новые цены на бензин с 1 января",
+   "device": "полезная новость с цифрами",
+   "format": "список",
+   "length": 177,
+   "views": 5681,
+   "replies": 2,
+   "likes": 39,
+   "score": 45
+  },
+  {
+   "username": "leadingbyadream",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@leadingbyadream/post/DhnOCQEI9pV",
+   "gist": "Кто тоже празднует Новый год один в Дубае",
+   "device": "вопрос-поиск своих",
+   "format": "вопрос",
+   "length": 65,
+   "views": 295,
+   "replies": 11,
+   "likes": 6,
+   "score": 39
+  },
+  {
+   "username": "dr.irinakovalenko",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@dr.irinakovalenko/post/DhdltybFbGX",
+   "gist": "Личное: перестала считать в рублях, про страх денег",
+   "device": "исповедь + провокация",
+   "format": "мнение",
+   "length": 471,
+   "views": 654,
+   "replies": 10,
+   "likes": 7,
+   "score": 37
+  },
+  {
+   "username": "k.ai_96",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@k.ai_96/post/DhnxtnZDgn0",
+   "gist": "Кто встречает Новый год в Дубае, отмечайтесь",
+   "device": "перекличка",
+   "format": "вопрос",
+   "length": 48,
+   "views": 304,
+   "replies": 10,
+   "likes": 3,
+   "score": 33
+  },
+  {
+   "username": "gevstar",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@gevstar/post/DhX4skqDAny",
+   "gist": "4 года в Дубае: главное пережить первое лето",
+   "device": "личный итог + панчлайн",
+   "format": "мнение",
+   "length": 200,
+   "views": 382,
+   "replies": 1,
+   "likes": 7,
+   "score": 10
+  },
+  {
+   "username": "muslim_akbulatov",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@muslim_akbulatov/post/DhoDGVbDD3f",
+   "gist": "Мой первый НГ в Дубае, ощущения странные",
+   "device": "короткое чувство",
+   "format": "одна строка",
+   "length": 52,
+   "views": 340,
+   "replies": 1,
+   "likes": 6,
+   "score": 9
+  },
+  {
+   "username": "mis_katerina",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@mis_katerina/post/DhoI9BKmqE_",
+   "gist": "Наш Новый год в Дубае, салют",
+   "device": "эмоция + фото",
+   "format": "фото",
+   "length": 221,
+   "views": 129,
+   "replies": 1,
+   "likes": 4,
+   "score": 7
+  },
+  {
+   "username": "ragalba",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@ragalba/post/DhmuKtJiIYW",
+   "gist": "Как вам изменения в Дубае за десятилетия",
+   "device": "вопрос-мнение",
+   "format": "вопрос",
+   "length": 108,
+   "views": 219,
+   "replies": 0,
+   "likes": 3,
+   "score": 3
+  },
+  {
+   "username": "afedotovaaa",
+   "followers": "нет данных",
+   "url": "https://www.threads.com/@afedotovaaa/post/Dho7L0DiHsh",
+   "gist": "Ёлка без новогоднего настроения в Дубае",
+   "device": "самоирония",
+   "format": "фото",
+   "length": 66,
+   "views": null,
+   "replies": 0,
+   "likes": 0,
+   "score": 0
+  }
+ ]
+}

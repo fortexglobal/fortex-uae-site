@@ -4,7 +4,7 @@
   "kind": "знакомства",
   "format": "вопрос",
   "cta": "шапка",
-  "business": false,
+  "business": true,
   "theme": "работа",
   "inspired_by": "эталон",
   "status": "approved",
