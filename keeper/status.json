@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T18:02+04:00",
+ "at": "2027-01-01T18:18+04:00",
  "errors": [
   [
    "07.11 03:45",
@@ -245,7 +245,7 @@
   "is_provisioning_key": false,
   "limit": 100,
   "limit_reset": null,
-  "limit_remaining": 52.40574705,
+  "limit_remaining": 52.40240805,
   "include_byok_in_limit": false,
   "budgets": [
    {
@@ -253,8 +253,8 @@
     "guardrail_id": null,
     "budget_id": null,
     "limit_usd": 100,
-    "spend_usd": 47.59425295,
-    "remaining_usd": 52.40574705,
+    "spend_usd": 47.59759195,
+    "remaining_usd": 52.40240805,
     "reset_interval": null,
     "resets_at": null,
     "include_byok": false
@@ -265,16 +265,16 @@
    "guardrail_id": null,
    "budget_id": null,
    "limit_usd": 100,
-   "spend_usd": 47.59425295,
-   "remaining_usd": 52.40574705,
+   "spend_usd": 47.59759195,
+   "remaining_usd": 52.40240805,
    "reset_interval": null,
    "resets_at": null,
    "include_byok": false
   },
-  "usage": 47.59425295,
-  "usage_daily": 0.0387492,
-  "usage_weekly": 0.4986195,
-  "usage_monthly": 0.0387492,
+  "usage": 47.59759195,
+  "usage_daily": 0.0420882,
+  "usage_weekly": 0.5019585,
+  "usage_monthly": 0.0420882,
   "byok_usage": 0,
   "byok_usage_daily": 0,
   "byok_usage_weekly": 0,
