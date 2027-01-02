@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:00Z",
+ "generated": "2027-01-02T10:18Z",
  "cols": [
   "визиты",
   "посетители",
@@ -10,26 +10,26 @@
   {
    "name": "Direct traffic",
    "v": [
-    62.0,
-    40.0,
-    35.5,
-    118.5
+    59.0,
+    37.0,
+    35.6,
+    124.1
    ]
   },
   {
    "name": "Social network traffic",
    "v": [
-    12.0,
-    12.0,
-    25.0,
-    172.4
+    11.0,
+    11.0,
+    27.3,
+    186.7
    ]
   },
   {
    "name": "Recommendation system traffic",
    "v": [
-    3.0,
-    3.0,
+    2.0,
+    2.0,
     100.0,
     0.0
    ]
@@ -75,19 +75,10 @@
   {
    "name": "Yandex Zen",
    "v": [
-    3.0,
-    3.0,
+    2.0,
+    2.0,
     100.0,
     0.0
-   ]
-  },
-  {
-   "name": "instagram.com",
-   "v": [
-    2.0,
-    2.0,
-    0.0,
-    15.0
    ]
   },
   {
@@ -107,6 +98,15 @@
     0.0,
     16.0
    ]
+  },
+  {
+   "name": "instagram.com",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    15.0
+   ]
   }
  ],
  "utm": [
@@ -122,8 +122,8 @@
   {
    "name": "telegram / None / channel",
    "v": [
-    3.0,
-    3.0,
+    2.0,
+    2.0,
     100.0,
     0.0
    ]
@@ -146,24 +146,6 @@
     4.0,
     25.0,
     105.5
-   ]
-  },
-  {
-   "name": "https://l.instagram.com/",
-   "v": [
-    2.0,
-    2.0,
-    0.0,
-    15.0
-   ]
-  },
-  {
-   "name": "https://dzen.ru/media/id/6ad91fc01796c105c296d0fd/6b10343a75e4c97df1a06acd",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -191,6 +173,15 @@
     1.0,
     0.0,
     16.0
+   ]
+  },
+  {
+   "name": "https://l.instagram.com/",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    15.0
    ]
   },
   {
@@ -225,19 +216,10 @@
   {
    "name": "dzen.ru",
    "v": [
-    3.0,
-    3.0,
+    2.0,
+    2.0,
     100.0,
     0.0
-   ]
-  },
-  {
-   "name": "l.instagram.com",
-   "v": [
-    2.0,
-    2.0,
-    0.0,
-    15.0
    ]
   },
   {
@@ -247,6 +229,15 @@
     1.0,
     0.0,
     16.0
+   ]
+  },
+  {
+   "name": "l.instagram.com",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    15.0
    ]
   },
   {
@@ -263,19 +254,10 @@
   {
    "name": "https://fortex-uae.com/",
    "v": [
-    22.0,
-    21.0,
-    68.2,
-    15.5
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/ipoteka/",
-   "v": [
     20.0,
-    20.0,
-    30.0,
-    23.2
+    19.0,
+    70.0,
+    16.2
    ]
   },
   {
@@ -285,6 +267,15 @@
     1.0,
     30.0,
     316.6
+   ]
+  },
+  {
+   "name": "https://fortex-uae.com/ipoteka/",
+   "v": [
+    19.0,
+    19.0,
+    31.6,
+    23.7
    ]
   },
   {
@@ -315,15 +306,6 @@
    ]
   },
   {
-   "name": "https://fortex-uae.com/virtual-work/",
-   "v": [
-    2.0,
-    2.0,
-    0.0,
-    58.0
-   ]
-  },
-  {
    "name": "https://fortex-uae.com/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-s7GE85_NYqvGVpeg7dQ8wh-z8-CE4obxWoDiWLjXFsYp_vP0qzHEAlTHnjw_aem_F1MUpK9pI-UcT_C41AM_LA",
    "v": [
     1.0,
@@ -343,15 +325,6 @@
   },
   {
    "name": "https://fortex-uae.com/articles/chto-takoe-asp-e-invoicing-oae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6b1ac02ef511827da84495e9",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
-   "name": "https://fortex-uae.com/articles/chto-takoe-wps-v-oae/?utm_referrer=https:%2F%2Fdzen.ru%2Fmedia%2Fid%2F6ad91fc01796c105c296d0fd%2F6b10343a75e4c97df1a06acd",
    "v": [
     1.0,
     1.0,
@@ -439,16 +412,25 @@
     100.0,
     0.0
    ]
+  },
+  {
+   "name": "https://fortex-uae.com/virtual-work/",
+   "v": [
+    1.0,
+    1.0,
+    0.0,
+    101.0
+   ]
   }
  ],
  "country_city": [
   {
    "name": "United Arab Emirates / Dubai",
    "v": [
-    34.0,
-    25.0,
-    38.2,
-    43.7
+    32.0,
+    23.0,
+    40.6,
+    45.5
    ]
   },
   {
@@ -490,10 +472,10 @@
   {
    "name": "Russia / None",
    "v": [
-    4.0,
-    4.0,
-    75.0,
-    60.2
+    3.0,
+    3.0,
+    66.7,
+    80.3
    ]
   },
   {
@@ -569,24 +551,6 @@
    ]
   },
   {
-   "name": "Germany / Berlin",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    15.0
-   ]
-  },
-  {
-   "name": "Israel / Tel Aviv",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
    "name": "Poland / Krakow",
    "v": [
     1.0,
@@ -627,10 +591,10 @@
   {
    "name": "Direct traffic / Dubai",
    "v": [
-    29.0,
-    20.0,
-    31.0,
-    50.8
+    27.0,
+    18.0,
+    33.3,
+    53.4
    ]
   },
   {
@@ -679,15 +643,6 @@
    ]
   },
   {
-   "name": "Recommendation system traffic / None",
-   "v": [
-    3.0,
-    3.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
    "name": "Direct traffic / Hanoi",
    "v": [
     2.0,
@@ -703,6 +658,15 @@
     2.0,
     0.0,
     16.0
+   ]
+  },
+  {
+   "name": "Recommendation system traffic / None",
+   "v": [
+    2.0,
+    2.0,
+    100.0,
+    0.0
    ]
   },
   {
@@ -742,15 +706,6 @@
    ]
   },
   {
-   "name": "Direct traffic / Tel Aviv",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
-   ]
-  },
-  {
    "name": "Link traffic / Dubai",
    "v": [
     1.0,
@@ -766,15 +721,6 @@
     1.0,
     0.0,
     16.0
-   ]
-  },
-  {
-   "name": "Social network traffic / Berlin",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    15.0
    ]
   },
   {
@@ -827,19 +773,19 @@
   {
    "name": "Smartphones / Mobile Safari",
    "v": [
-    58.0,
-    36.0,
-    36.2,
-    139.3
+    56.0,
+    34.0,
+    37.5,
+    143.7
    ]
   },
   {
    "name": "PC / Google Chrome",
    "v": [
-    17.0,
-    17.0,
-    52.9,
-    23.3
+    14.0,
+    14.0,
+    50.0,
+    27.2
    ]
   },
   {
@@ -953,15 +899,6 @@
    ]
   },
   {
-   "name": "2026-12-02 / Direct traffic",
-   "v": [
-    3.0,
-    3.0,
-    33.3,
-    10.0
-   ]
-  },
-  {
    "name": "2026-12-11 / Direct traffic",
    "v": [
     3.0,
@@ -1067,24 +1004,6 @@
     2.0,
     50.0,
     7.5
-   ]
-  },
-  {
-   "name": "2026-12-02 / Social network traffic",
-   "v": [
-    1.0,
-    1.0,
-    0.0,
-    15.0
-   ]
-  },
-  {
-   "name": "2026-12-02 / Recommendation system traffic",
-   "v": [
-    1.0,
-    1.0,
-    100.0,
-    0.0
    ]
   },
   {
@@ -1263,10 +1182,10 @@
   {
    "name": "New users",
    "v": [
-    62.0,
-    62.0,
-    43.5,
-    49.8
+    57.0,
+    57.0,
+    43.9,
+    53.4
    ]
   },
   {
