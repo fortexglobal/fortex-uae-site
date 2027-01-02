@@ -1,21 +1,6 @@
 {
- "generated": "2027-01-02T08:20+04:00",
+ "generated": "2027-01-02T14:43+04:00",
  "posts": [
-  {
-   "slug": "t-1219-stadii-zima",
-   "at": "2026-12-19T12:31+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DhH54J6Eb79",
-   "kind": "юмор",
-   "text": "СТАДИИ ЗИМЫ в Дубае:\n\n1. +28: «Наконец-то НЕ ЖАРКО»\n2. +24: достаёшь толстовку, которую привёз «на всякий случай»\n3. +21",
-   "views": 64,
-   "likes": 1,
-   "replies": 6,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 6,
-   "actions_per_1k": 93.8
-  },
   {
    "slug": "t-1219-rayon-zanovo",
    "at": "2026-12-19T19:01+04:00",
@@ -577,27 +562,42 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhqV8R5CRKS",
    "kind": "знакомства",
    "text": "Дубай, ПЕРВАЯ ПЯТНИЦА 2027, давайте знакомиться: кто чем занимается и ИЗ КАКОГО ГОРОДА переехали?\n\nЯ начну: Алексей, с к",
-   "views": 27,
+   "views": 44,
    "likes": 1,
    "replies": 2,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
    "actions": 2,
-   "actions_per_1k": 74.1
+   "actions_per_1k": 45.5
+  },
+  {
+   "slug": "t-0102-stadii-2-yanvarya",
+   "at": "2027-01-02T12:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/Dhr8865loWw",
+   "kind": "юмор",
+   "text": "СТАДИИ 2 ЯНВАРЯ в Дубае:\n\n1. Дома ещё НЕДЕЛЯ праздников, а ты уже думаешь про понедельник\n2. Гости улетели, в квартире Т",
+   "views": 38,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 308,
-  "likes": 1,
-  "replies": 2,
+  "views": 246,
+  "likes": 0,
+  "replies": 0,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1225,
+  "views": 1093,
   "likes": 1,
   "replies": 2,
   "reposts": 0,
@@ -605,10 +605,6 @@
   "followers_count": 6
  },
  "views_by_day": [
-  {
-   "date": "2026-12-25",
-   "views": 194
-  },
   {
    "date": "2026-12-26",
    "views": 171
@@ -635,7 +631,11 @@
   },
   {
    "date": "2027-01-01",
-   "views": 184
+   "views": 201
+  },
+  {
+   "date": "2027-01-02",
+   "views": 45
   }
  ],
  "link_clicks_7d": [
@@ -663,17 +663,9 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 184,
+ "views_1d": 45,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "юмор": {
-   "posts": 13,
-   "views": 531,
-   "replies": 12,
-   "likes": 3,
-   "avg_views": 40.8,
-   "avg_replies": 0.92
-  },
   "вопрос": {
    "posts": 11,
    "views": 496,
@@ -690,6 +682,14 @@
    "avg_views": 46.6,
    "avg_replies": 0.0
   },
+  "юмор": {
+   "posts": 13,
+   "views": 505,
+   "replies": 6,
+   "likes": 2,
+   "avg_views": 38.8,
+   "avg_replies": 0.46
+  },
   "фото": {
    "posts": 2,
    "views": 94,
@@ -700,10 +700,10 @@
   },
   "знакомства": {
    "posts": 2,
-   "views": 81,
+   "views": 98,
    "replies": 6,
    "likes": 1,
-   "avg_views": 40.5,
+   "avg_views": 49.0,
    "avg_replies": 3.0
   }
  }
