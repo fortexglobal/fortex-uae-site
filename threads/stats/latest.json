@@ -1,36 +1,6 @@
 {
- "generated": "2027-01-01T15:41+04:00",
+ "generated": "2027-01-02T08:19+04:00",
  "posts": [
-  {
-   "slug": "t-1218-klyalis-ne-delat",
-   "at": "2026-12-18T19:01+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DhGBt6jkWp7",
-   "kind": "вопрос",
-   "text": "Дубайчане, что вы КЛЯЛИСЬ никогда не делать в Дубае, а теперь делаете КАЖДУЮ НЕДЕЛЮ?\n\nНачну: брать такси, чтобы проехать",
-   "views": 41,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 0,
-   "actions_per_1k": 0.0
-  },
-  {
-   "slug": "t-1218-znakomstva",
-   "at": "2026-12-18T21:30+04:00",
-   "url": "https://www.threads.com/@ronin.dubai/post/DhGSw78keIu",
-   "kind": "знакомства",
-   "text": "Дубай, пятница, давайте ЗНАКОМИТЬСЯ: кто чем занимается и СКОЛЬКО ВЫ уже в Дубае?\n\nЯ начну: Алексей, с командой помогаю ",
-   "views": 66,
-   "likes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "actions": 5,
-   "actions_per_1k": 75.8
-  },
   {
    "slug": "t-1219-stadii-zima",
    "at": "2026-12-19T12:31+04:00",
@@ -517,7 +487,7 @@
    "url": "https://www.threads.com/@ronin.dubai/post/DhlMX_yCZgV",
    "kind": "консультация",
    "text": "Меня часто спрашивают: «А С МОИМ ПАСПОРТОМ Virtual Work можно?»\n\nПодходят: Россия, Украина, Беларусь, Армения, Грузия, Я",
-   "views": 47,
+   "views": 48,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -585,21 +555,51 @@
    "shares": 0,
    "actions": 0,
    "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-0101-plyazh-ili-olive",
+   "at": "2027-01-01T19:00+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhqExu3FsGJ",
+   "kind": "вопрос",
+   "text": "Дубайчане, 1 января: вы уже НА ПЛЯЖЕ или ещё доедаете ОЛИВЬЕ?\n\nОдним словом 👀",
+   "views": 76,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 0,
+   "actions_per_1k": 0.0
+  },
+  {
+   "slug": "t-0101-znakomstva",
+   "at": "2027-01-01T21:30+04:00",
+   "url": "https://www.threads.com/@ronin.dubai/post/DhqV8R5CRKS",
+   "kind": "знакомства",
+   "text": "Дубай, ПЕРВАЯ ПЯТНИЦА 2027, давайте знакомиться: кто чем занимается и ИЗ КАКОГО ГОРОДА переехали?\n\nЯ начну: Алексей, с к",
+   "views": 27,
+   "likes": 1,
+   "replies": 2,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "actions": 2,
+   "actions_per_1k": 74.1
   }
  ],
  "errors": [],
  "account_1d": {
-  "views": 202,
-  "likes": 0,
-  "replies": 0,
+  "views": 308,
+  "likes": 1,
+  "replies": 2,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
  },
  "account_7d": {
-  "views": 1119,
-  "likes": 0,
-  "replies": 0,
+  "views": 1225,
+  "likes": 1,
+  "replies": 2,
   "reposts": 0,
   "quotes": 0,
   "followers_count": 6
@@ -635,7 +635,7 @@
   },
   {
    "date": "2027-01-01",
-   "views": 78
+   "views": 184
   }
  ],
  "link_clicks_7d": [
@@ -663,25 +663,9 @@
  ],
  "followers_gain_1d": 0,
  "followers_gain_7d": 0,
- "views_1d": 78,
+ "views_1d": 184,
  "link_clicks_7d_total": 0,
  "by_kind": {
-  "вопрос": {
-   "posts": 11,
-   "views": 461,
-   "replies": 8,
-   "likes": 1,
-   "avg_views": 41.9,
-   "avg_replies": 0.73
-  },
-  "знакомства": {
-   "posts": 2,
-   "views": 120,
-   "replies": 9,
-   "likes": 0,
-   "avg_views": 60.0,
-   "avg_replies": 4.5
-  },
   "юмор": {
    "posts": 13,
    "views": 531,
@@ -690,12 +674,20 @@
    "avg_views": 40.8,
    "avg_replies": 0.92
   },
+  "вопрос": {
+   "posts": 11,
+   "views": 496,
+   "replies": 8,
+   "likes": 1,
+   "avg_views": 45.1,
+   "avg_replies": 0.73
+  },
   "консультация": {
    "posts": 11,
-   "views": 512,
+   "views": 513,
    "replies": 0,
    "likes": 0,
-   "avg_views": 46.5,
+   "avg_views": 46.6,
    "avg_replies": 0.0
   },
   "фото": {
@@ -705,6 +697,14 @@
    "likes": 0,
    "avg_views": 47.0,
    "avg_replies": 0.0
+  },
+  "знакомства": {
+   "posts": 2,
+   "views": 81,
+   "replies": 6,
+   "likes": 1,
+   "avg_views": 40.5,
+   "avg_replies": 3.0
   }
  }
 }
