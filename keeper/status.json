@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T19:46+04:00",
+ "at": "2027-01-02T20:02+04:00",
  "errors": [
   [
    "07.11 03:45",
@@ -114,7 +114,7 @@
   "igdm.py": "15.12 09:14",
   "reactions.py": "24.10 22:02",
   "newsfeed.py": "09.12 18:53",
-  "kb.md": "31.12 13:48",
+  "kb.md": "02.01 19:51",
   "server/radar.py": "23.11 18:46",
   "leadbot.py": "26.10 09:36",
   "habibi.py": "18.11 21:06",
@@ -311,7 +311,7 @@
  },
  "openrouter_activity": "403 {\"error\":{\"message\":\"Only management keys can fetch activity for an account\",\"code\":403}}",
  "radar_log_24h": {
-  "lines": 2262,
+  "lines": 2272,
   "llm_warn": 0,
   "wealth": 0,
   "scan_model": 0,
